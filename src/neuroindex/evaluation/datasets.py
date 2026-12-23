@@ -4,9 +4,9 @@ Splits live in eval_sets/splits.json, which is committed. Tuning code may only a
 "train" or "dev"; asking for "test" needs final=True, so touching test data is
 always a visible, deliberate act.
 
-SciFact caution: BEIR's 300 "test" queries carry public labels, while SciFact's own test
-labels are private. They are therefore the claims of SciFact's *dev* file, so stage 4 must
-not tune the verifier on SciFact dev.
+SciFact caution: BEIR's 300 "test" queries are exactly SciFact's 300 public *dev* claims
+(checked in tests/test_splits.py). Stage 4 must therefore tune the verifier on SciFact train
+only, never on SciFact dev.
 
 Shared-document caution for stage 2: 147 of SciFact's 300 test queries, and all 323 of
 NFCorpus's, have a relevant document that is also relevant to an official training query.

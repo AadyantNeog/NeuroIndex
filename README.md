@@ -139,8 +139,16 @@ query -> embedding search ---/
 
 ## Reproduce
 
+Everything in order, resuming from cached downloads and embeddings:
+
 ```
 uv sync
+uv run python scripts/reproduce.py
+```
+
+Or step by step:
+
+```
 uv run python -m neuroindex.ingest.download        # about 4 GB, pinned revisions
 uv run python -m neuroindex.ingest.arxiv           # clean and store 500,000 papers
 uv run python scripts/benchmark.py tune            # dev splits, writes configs/stage1.yaml
@@ -169,8 +177,8 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
 - The corpus is a random 500,000 of 862,916 usable papers whose primary category is `cs.*` or
   `stat.ML`, so some well-known papers are missing.
 - The benchmarks are not arXiv. SciFact and NFCorpus are biomedical; LitSearch is the closest.
-- BEIR's SciFact test queries appear to be SciFact's public dev claims, so the claim verifier must
-  not be tuned on SciFact dev.
+- BEIR's 300 SciFact test queries are exactly SciFact's 300 public dev claims (checked by a test),
+  so the claim verifier must not be tuned on SciFact dev.
 - 147 of 300 SciFact test queries, and all 323 NFCorpus ones, share a relevant document with an
   official training query. This must be handled before training the reranker.
 - What HNSW costs is measured as agreement with exact search, not relevance. The effect on

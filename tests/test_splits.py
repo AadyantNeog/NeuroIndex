@@ -1,6 +1,7 @@
 """Leak checks on the frozen splits. These need the downloaded benchmarks."""
 
 import itertools
+import json
 
 import pytest
 
@@ -45,3 +46,12 @@ def test_every_judged_document_is_in_the_corpus(name):
 def test_official_test_sets_are_unchanged():
     for name in ("scifact", "nfcorpus"):
         assert ds.load_splits()[name]["test"] == ds._load_all(name)[2]["test"]
+
+
+@pytest.mark.skipif(not (ds.RAW / "scifact-claims").exists(), reason="claims not downloaded")
+def test_beir_scifact_test_is_scifact_dev():
+    """Documents why stage 4 must never tune on SciFact dev."""
+    queries, _, official = ds._load_all("scifact")
+    lines = (ds.RAW / "scifact-claims" / "claims_dev.jsonl").read_text(encoding="utf-8")
+    dev = {str(row["id"]): row["claim"] for row in map(json.loads, lines.splitlines())}
+    assert {q: queries[q] for q in official["test"]} == dev

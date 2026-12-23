@@ -1,0 +1,113 @@
+{
+  "config": {
+    "model": "ms-marco-MiniLM-L6-v2",
+    "depths": [
+      10,
+      20,
+      50,
+      100
+    ]
+  },
+  "results": {
+    "scifact": {
+      "hybrid": 0.7907,
+      "rerank_10": 0.7819,
+      "rerank_10_change": [
+        -0.0088,
+        -0.0333,
+        0.0148
+      ],
+      "rerank_20": 0.7712,
+      "rerank_20_change": [
+        -0.0195,
+        -0.0484,
+        0.0081
+      ],
+      "rerank_50": 0.7669,
+      "rerank_50_change": [
+        -0.0239,
+        -0.0543,
+        0.0049
+      ],
+      "rerank_100": 0.763,
+      "rerank_100_change": [
+        -0.0278,
+        -0.0594,
+        0.0023
+      ]
+    },
+    "nfcorpus": {
+      "hybrid": 0.3399,
+      "rerank_10": 0.3383,
+      "rerank_10_change": [
+        -0.0017,
+        -0.0078,
+        0.0043
+      ],
+      "rerank_20": 0.3375,
+      "rerank_20_change": [
+        -0.0025,
+        -0.0136,
+        0.0087
+      ],
+      "rerank_50": 0.3317,
+      "rerank_50_change": [
+        -0.0083,
+        -0.0213,
+        0.0045
+      ],
+      "rerank_100": 0.3297,
+      "rerank_100_change": [
+        -0.0102,
+        -0.024,
+        0.0032
+      ]
+    },
+    "litsearch": {
+      "hybrid": 0.5104,
+      "rerank_10": 0.4847,
+      "rerank_10_change": [
+        -0.0258,
+        -0.0632,
+        0.0105
+      ],
+      "rerank_20": 0.47,
+      "rerank_20_change": [
+        -0.0404,
+        -0.0829,
+        0.0024
+      ],
+      "rerank_50": 0.4601,
+      "rerank_50_change": [
+        -0.0504,
+        -0.0967,
+        -0.0039
+      ],
+      "rerank_100": 0.4584,
+      "rerank_100_change": [
+        -0.052,
+        -0.1055,
+        0.0028
+      ]
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T17:10:24+00:00",
+    "commit": "ed3dfd8fbc183d7aebbce2fc218a736decbda34b",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

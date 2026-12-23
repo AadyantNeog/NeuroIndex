@@ -1,0 +1,286 @@
+{
+  "config": {
+    "final": {
+      "model": "distill-lr5e-5-ep2",
+      "depth": 20,
+      "weight": 2.0,
+      "untuned": {
+        "depth": 10,
+        "weight": 1.0
+      }
+    },
+    "options": {
+      "untuned": {
+        "depth": 10,
+        "weight": 1.0
+      },
+      "label_trained": {
+        "depth": 20,
+        "weight": 1.0
+      },
+      "final": {
+        "depth": 20,
+        "weight": 2.0
+      },
+      "teacher": {
+        "depth": 20,
+        "weight": 2.0
+      }
+    }
+  },
+  "results": {
+    "scifact": {
+      "systems": {
+        "hybrid": {
+          "nDCG@10": 0.726,
+          "Recall@10": 0.8462,
+          "MRR@10": 0.6945,
+          "Recall@100": 0.9683
+        },
+        "untuned": {
+          "nDCG@10": 0.7187,
+          "Recall@10": 0.8462,
+          "MRR@10": 0.6835,
+          "Recall@100": 0.9683
+        },
+        "untuned_alone": {
+          "nDCG@10": 0.7031,
+          "Recall@10": 0.8462,
+          "MRR@10": 0.6644,
+          "Recall@100": 0.9683
+        },
+        "label_trained": {
+          "nDCG@10": 0.7267,
+          "Recall@10": 0.8619,
+          "MRR@10": 0.689,
+          "Recall@100": 0.9683
+        },
+        "final": {
+          "nDCG@10": 0.73,
+          "Recall@10": 0.8602,
+          "MRR@10": 0.6936,
+          "Recall@100": 0.9683
+        },
+        "teacher": {
+          "nDCG@10": 0.7434,
+          "Recall@10": 0.8686,
+          "MRR@10": 0.7094,
+          "Recall@100": 0.9683
+        }
+      },
+      "ndcg10_change": {
+        "final vs hybrid": {
+          "diff": 0.00400464804489502,
+          "low": -0.016914441692467783,
+          "high": 0.024449571846822598,
+          "significant": false
+        },
+        "final vs untuned": {
+          "diff": 0.01133612874353275,
+          "low": -0.007352172614864617,
+          "high": 0.02976219301924745,
+          "significant": false
+        },
+        "final vs label_trained": {
+          "diff": 0.0033281943598448636,
+          "low": -0.01155532222976739,
+          "high": 0.017617649922680452,
+          "significant": false
+        },
+        "label_trained vs hybrid": {
+          "diff": 0.0006764536850501564,
+          "low": -0.014972071056999627,
+          "high": 0.015993228880937745,
+          "significant": false
+        },
+        "teacher vs hybrid": {
+          "diff": 0.017342149426327336,
+          "low": -0.0006755467796308956,
+          "high": 0.03589159434222546,
+          "significant": false
+        },
+        "teacher vs final": {
+          "diff": 0.013337501381432313,
+          "low": -0.001201609582167903,
+          "high": 0.029034002041263694,
+          "significant": false
+        }
+      }
+    },
+    "nfcorpus": {
+      "systems": {
+        "hybrid": {
+          "nDCG@10": 0.3602,
+          "Recall@10": 0.1678,
+          "MRR@10": 0.5612,
+          "Recall@100": 0.3218
+        },
+        "untuned": {
+          "nDCG@10": 0.3589,
+          "Recall@10": 0.1678,
+          "MRR@10": 0.5575,
+          "Recall@100": 0.3218
+        },
+        "untuned_alone": {
+          "nDCG@10": 0.3598,
+          "Recall@10": 0.1678,
+          "MRR@10": 0.5718,
+          "Recall@100": 0.3218
+        },
+        "label_trained": {
+          "nDCG@10": 0.3592,
+          "Recall@10": 0.1686,
+          "MRR@10": 0.5589,
+          "Recall@100": 0.3218
+        },
+        "final": {
+          "nDCG@10": 0.3612,
+          "Recall@10": 0.1726,
+          "MRR@10": 0.5608,
+          "Recall@100": 0.3218
+        },
+        "teacher": {
+          "nDCG@10": 0.3603,
+          "Recall@10": 0.1741,
+          "MRR@10": 0.555,
+          "Recall@100": 0.3218
+        }
+      },
+      "ndcg10_change": {
+        "final vs hybrid": {
+          "diff": 0.0009872393246052275,
+          "low": -0.008476520753631225,
+          "high": 0.009680281313529333,
+          "significant": false
+        },
+        "final vs untuned": {
+          "diff": 0.002266479201202819,
+          "low": -0.004682737622428387,
+          "high": 0.009171318255461048,
+          "significant": false
+        },
+        "final vs label_trained": {
+          "diff": 0.002003381605201922,
+          "low": -0.0038114975103594254,
+          "high": 0.00788060639266268,
+          "significant": false
+        },
+        "label_trained vs hybrid": {
+          "diff": -0.001016142280596694,
+          "low": -0.008696037457124021,
+          "high": 0.005966497735652303,
+          "significant": false
+        },
+        "teacher vs hybrid": {
+          "diff": 5.141244481719279e-05,
+          "low": -0.01081393106986866,
+          "high": 0.010522818112725658,
+          "significant": false
+        },
+        "teacher vs final": {
+          "diff": -0.0009358268797880346,
+          "low": -0.009575710729618294,
+          "high": 0.007446338025764943,
+          "significant": false
+        }
+      }
+    },
+    "litsearch": {
+      "systems": {
+        "hybrid": {
+          "nDCG@10": 0.4874,
+          "Recall@10": 0.6219,
+          "MRR@10": 0.4479,
+          "Recall@100": 0.821
+        },
+        "untuned": {
+          "nDCG@10": 0.5005,
+          "Recall@10": 0.6219,
+          "MRR@10": 0.4646,
+          "Recall@100": 0.821
+        },
+        "untuned_alone": {
+          "nDCG@10": 0.4858,
+          "Recall@10": 0.6219,
+          "MRR@10": 0.4451,
+          "Recall@100": 0.821
+        },
+        "label_trained": {
+          "nDCG@10": 0.5222,
+          "Recall@10": 0.6655,
+          "MRR@10": 0.4798,
+          "Recall@100": 0.821
+        },
+        "final": {
+          "nDCG@10": 0.537,
+          "Recall@10": 0.66,
+          "MRR@10": 0.501,
+          "Recall@100": 0.821
+        },
+        "teacher": {
+          "nDCG@10": 0.5419,
+          "Recall@10": 0.6588,
+          "MRR@10": 0.5073,
+          "Recall@100": 0.821
+        }
+      },
+      "ndcg10_change": {
+        "final vs hybrid": {
+          "diff": 0.04965493997885381,
+          "low": 0.03205112662382939,
+          "high": 0.06749693121789979,
+          "significant": true
+        },
+        "final vs untuned": {
+          "diff": 0.03650566213568857,
+          "low": 0.020725166373392744,
+          "high": 0.05226315938980399,
+          "significant": true
+        },
+        "final vs label_trained": {
+          "diff": 0.014815755085144636,
+          "low": 0.0024015086832059047,
+          "high": 0.027586808800687788,
+          "significant": true
+        },
+        "label_trained vs hybrid": {
+          "diff": 0.03483918489370918,
+          "low": 0.0198327086782423,
+          "high": 0.05003429166134485,
+          "significant": true
+        },
+        "teacher vs hybrid": {
+          "diff": 0.054476650051130386,
+          "low": 0.035560251368100156,
+          "high": 0.07375881602843876,
+          "significant": true
+        },
+        "teacher vs final": {
+          "diff": 0.004821710072276567,
+          "low": -0.009673947805348712,
+          "high": 0.01941417044859725,
+          "significant": false
+        }
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T20:15:35+00:00",
+    "commit": "4771de1d08b4ec9711c6ccd85279079a13e5f2b2",
+    "uncommitted_changes": false,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

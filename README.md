@@ -1,11 +1,12 @@
 # NeuroIndex
 
-Hybrid search over 500,000 arXiv computer science and ML abstracts, built stage by stage with
-every stage measured. Later stages add a fine-tuned reranker and check each generated sentence
-against the papers it cites.
+Hybrid search over 500,000 arXiv computer science and ML abstracts with a fine-tuned reranker,
+built stage by stage with every stage measured. The next stage generates cited answers and checks
+each sentence against the papers it cites.
 
-**Status:** stage 1 (search and evaluation) is built and measured. The arXiv question set is
-labelled by an AI model, not by hand, and a human check of a sample is still to be done.
+**Status:** stages 1 (search and evaluation) and 2 (reranker) are built and measured. The reranker
+is not yet connected to the 500,000-paper search. The arXiv question set is labelled by an AI model,
+not by hand.
 
 ## Results
 
@@ -46,6 +47,45 @@ gap could be chance.
 - **Negative result:** tuning the merge settings gave no reliable gain over the usual default.
 - **Negative result:** dense search alone is not clearly better than BM25 on NFCorpus or
   LitSearch.
+
+### Reranker on test splits
+
+Test nDCG@10. For the reranker the test splits were read once, after every setting was fixed on
+dev data. "Blended" combines the reranker's order with the search order; all rows below it are blended.
+
+| | SciFact | NFCorpus | LitSearch |
+|---|---|---|---|
+| Hybrid search, no reranker | 0.726 | 0.360 | 0.487 |
+| Untuned MiniLM, alone | 0.703 | 0.360 | 0.486 |
+| Untuned MiniLM, blended | 0.719 | 0.359 | 0.501 |
+| Fine-tuned on right/wrong labels | 0.727 | 0.359 | 0.522 |
+| **Fine-tuned by distillation (final)** | 0.730 | 0.361 | **0.537** |
+| Teacher, bge-reranker-v2-m3 (25x larger) | 0.743 | 0.360 | 0.542 |
+
+| Change in nDCG@10, 95% interval | SciFact | NFCorpus | LitSearch |
+|---|---|---|---|
+| Final vs no reranker | +0.004 [-0.017, +0.024] | +0.001 [-0.009, +0.010] | **+0.050 [+0.032, +0.068]** |
+| Final vs untuned | +0.011 [-0.007, +0.030] | +0.002 [-0.005, +0.009] | **+0.037 [+0.021, +0.052]** |
+| Distillation vs right/wrong labels | +0.003 [-0.012, +0.018] | +0.002 [-0.004, +0.008] | **+0.015 [+0.002, +0.028]** |
+
+- **On LitSearch, the benchmark closest to this project, fine-tuning helped and distillation helped
+  again.** The small model shows no clear difference from a teacher 25 times its size.
+- **Negative result:** on SciFact and NFCorpus the reranker makes no clear difference. Both are
+  biomedical, most of its training queries are about computer science, and NFCorpus was left out of
+  training on purpose. The original target, beating both baselines everywhere, is not met.
+- **Negative result:** an off-the-shelf reranker used the usual way does not beat hybrid search on
+  any of the three.
+- **A warning about dev data:** the teacher's gain on NFCorpus was significant on dev (+0.014) and
+  vanished on test (+0.000).
+
+| Reranking 20 papers | p95, back to back | p95, 1 s pauses | Same first result as PyTorch |
+|---|---|---|---|
+| GPU, PyTorch | 21.7 ms | 226 ms | |
+| CPU, ONNX float32 (92 MB) | 1,018 ms | 1,010 ms | 100% |
+| CPU, ONNX int8 (24 MB) | 711 ms | 711 ms | 96% |
+
+The GPU slows down after a pause here too. Paused figures use 30 queries, so their p95 is rough.
+int8 keeps the exact top 10 order for only 33% of queries; its effect on nDCG was not measured.
 
 ### Search quality on arXiv (10,000 papers, AI-labelled)
 
@@ -114,9 +154,23 @@ an unrelated job was using most of the RAM.
 
 ```
 query -> BM25 (keywords) ----\
-                              merge by rank (RRF) -> top results
+                              merge by rank (RRF) -> rerank top 20 -> top results
 query -> embedding search ---/
 ```
+
+### How the reranker was trained
+
+1. **Training queries.** A local model (Qwen 3.5 4B) wrote 11,785 usable queries for 4,000 arXiv
+   papers. Papers that are in LitSearch or in the arXiv question set were excluded, and only the 402
+   SciFact training claims that share no relevant paper with dev or test were used.
+2. **Hard negatives.** Each query was paired with papers the search ranked highly that were not its
+   source paper.
+3. **An error found on dev.** Requests such as "have any research papers suggested..." pulled in
+   papers *about* research papers, so 40% of arXiv queries were rephrased as requests.
+4. **Distillation.** "One right answer" was often wrong: for plain-language queries the teacher
+   preferred a different paper 49% of the time. The final model learns the teacher's graded scores.
+5. **Blending.** The final order combines the reranker's ranks with the search ranks, which worked
+   better on dev than letting the reranker decide alone.
 
 | Choice | Reason |
 |---|---|
@@ -149,11 +203,19 @@ uv run python scripts/reproduce.py
 Or step by step:
 
 ```
-uv run python -m neuroindex.ingest.download        # about 4 GB, pinned revisions
+uv run python -m neuroindex.ingest.download        # about 6.5 GB, pinned revisions
 uv run python -m neuroindex.ingest.arxiv           # clean and store 500,000 papers
 uv run python scripts/benchmark.py tune            # dev splits, writes configs/stage1.yaml
 uv run python scripts/benchmark.py test            # the tables above
 uv run python scripts/index_arxiv.py 500000        # also 10000 and 100000
+uv run python scripts/rerank_baseline.py           # untuned reranker, dev
+uv run python -m neuroindex.rerank.synthetic       # training queries, needs Ollama and qwen3.5:4b
+uv run python -m neuroindex.rerank.mine            # hard negatives
+uv run python -m neuroindex.rerank.distill check   # teacher on dev
+uv run python -m neuroindex.rerank.distill score   # teacher scores, about 35 minutes
+uv run python scripts/rerank_tune.py distill-lr5e-5-ep2 choose
+uv run python scripts/rerank_test.py               # refuses if results/rerank_test.json exists
+uv run python -m neuroindex.rerank.export          # ONNX
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
 uv run python scripts/hnsw_effect.py 500000
 uv run python scripts/compare_vector_search.py 500000
@@ -180,9 +242,17 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
 - BEIR's 300 SciFact test queries are exactly SciFact's 300 public dev claims (checked by a test),
   so the claim verifier must not be tuned on SciFact dev.
 - 147 of 300 SciFact test queries, and all 323 NFCorpus ones, share a relevant document with an
-  official training query. This must be handled before training the reranker.
+  official training query. Those training queries were left out of reranker training.
 - What HNSW costs is measured as agreement with exact search, not relevance. The effect on
   relevance at 500,000 papers needs labels at that size; they exist only for 10,000 so far.
+- LitSearch marks about 1.1 papers per query as relevant (dev split), so ranking another good
+  paper first counts as an error. This understates every system.
+- The teacher's training data is not fully listed, so it may have seen these benchmarks, and
+  distillation could pass that on.
+- Five reranker variants were compared on dev, so dev scores are slightly flattering. Test scores are
+  not affected by that choice.
+- ONNX Runtime on the GPU was dropped: its memory use grew with varied text lengths until the
+  card was full.
 - The best BM25 `k1` (2.0) was at the edge of the range tried. The whole range differed by only
   0.011 on dev, so it was not extended.
 - bge-small's training data is not fully listed, so overlap with these benchmarks can't be ruled out.

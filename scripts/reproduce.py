@@ -1,6 +1,7 @@
 """Rebuild every measured result in order. Stops at the first failure.
 
 Downloads, embeddings and indexes are cached under data/, so a second run is much quicker.
+The reranker steps need Ollama running with qwen3.5:4b, and take a few hours in total.
 Latency steps refuse to run on a busy machine; close other programs first.
 """
 
@@ -27,14 +28,29 @@ STEPS: list[list[str]] = [
     *[["scripts/latency.py", "500000", "--search", search, "--pause", pause]
       for search in ("cpu", "cuda", "hnsw") for pause in ("0", "1")],
     ["scripts/latency.py", "500000", "--encode", "cpu", "--pause", "1"],
+    ["scripts/rerank_baseline.py"],
+    ["-m", "neuroindex.rerank.synthetic"],
+    ["-m", "neuroindex.rerank.mine"],
+    ["-m", "neuroindex.rerank.distill", "check"],
+    ["-m", "neuroindex.rerank.distill", "score"],
+    ["scripts/rerank_tune.py", "untuned", "base-lr2e-5-ep1", "wrapped-lr2e-5-ep2",
+     "wrapped-lr5e-5-ep2", "distill-lr5e-5-ep2", "distill-lr1e-4-ep3"],
+    ["scripts/rerank_tune.py", "choose"],
+    ["scripts/rerank_test.py"],
+    ["-m", "neuroindex.rerank.export"],
+    ["scripts/rerank_parity.py", "parity"],
+    ["scripts/rerank_parity.py", "timing"],
     ["-m", "pytest", "-q"],
 ]
+# A step is skipped when its output exists, because it refuses to overwrite it.
+SKIP_IF = {"neuroindex.ingest.arxiv": ROOT / "data" / "arxiv.sqlite",
+           "scripts/rerank_test.py": ROOT / "results" / "rerank_test.json"}
 
 
 def main() -> None:
     for number, step in enumerate(STEPS, 1):
-        if step[-1] == "neuroindex.ingest.arxiv" and (ROOT / "data" / "arxiv.sqlite").exists():
-            print(f"[{number}/{len(STEPS)}] arXiv database already built, skipping")
+        if step[-1] in SKIP_IF and SKIP_IF[step[-1]].exists():
+            print(f"[{number}/{len(STEPS)}] {step[-1]}: output exists, skipping")
             continue
         print(f"\n[{number}/{len(STEPS)}] {' '.join(step)}", flush=True)
         began = time.perf_counter()

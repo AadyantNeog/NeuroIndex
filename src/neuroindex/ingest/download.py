@@ -39,6 +39,9 @@ SOURCES: dict[str, tuple[str, str, str, list[str]]] = {
     "reranker-teacher": ("BAAI/bge-reranker-v2-m3", "model",
                          "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
                          ["*.json", "sentencepiece.bpe.model", "model.safetensors"]),
+    "nli-base": ("cross-encoder/nli-deberta-v3-small", "model",
+                 "fa2804872c3b4bd748f38c0185cc85775361e735",
+                 ["*.json", "spm.model", "model.safetensors"]),
     "arxiv": ("librarian-bots/arxiv-metadata-snapshot", "dataset",
               "c428226b689a0e17db2cd55265133b9eca15d97f", ["data/*"]),
 }

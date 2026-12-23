@@ -1,0 +1,235 @@
+{
+  "config": {
+    "model": "nli-deberta-v3-small",
+    "pairs": 227
+  },
+  "results": {
+    "always the commonest label": {
+      "supported": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "count": 102
+      },
+      "contradicted": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "count": 52
+      },
+      "not_enough": {
+        "precision": 0.3216,
+        "recall": 1.0,
+        "f1": 0.4867,
+        "count": 73
+      },
+      "macro_f1": 0.1622,
+      "accuracy": 0.3216,
+      "intervals": {
+        "macro_f1": [
+          0.1362,
+          0.1869
+        ],
+        "contradicted_f1": [
+          0.0,
+          0.0
+        ]
+      },
+      "confusion": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_enough": 102
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_enough": 52
+        },
+        "not_enough": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_enough": 73
+        }
+      }
+    },
+    "whole abstract": {
+      "supported": {
+        "precision": 0.8148,
+        "recall": 0.2157,
+        "f1": 0.3411,
+        "count": 102
+      },
+      "contradicted": {
+        "precision": 0.6552,
+        "recall": 0.3654,
+        "f1": 0.4691,
+        "count": 52
+      },
+      "not_enough": {
+        "precision": 0.386,
+        "recall": 0.9041,
+        "f1": 0.541,
+        "count": 73
+      },
+      "macro_f1": 0.4504,
+      "accuracy": 0.4714,
+      "intervals": {
+        "macro_f1": [
+          0.372,
+          0.5195
+        ],
+        "contradicted_f1": [
+          0.3038,
+          0.6068
+        ],
+        "macro_f1_minus_always the commonest label": [
+          0.2093,
+          0.3571
+        ]
+      },
+      "confusion": {
+        "supported": {
+          "supported": 22,
+          "contradicted": 5,
+          "not_enough": 75
+        },
+        "contradicted": {
+          "supported": 3,
+          "contradicted": 19,
+          "not_enough": 30
+        },
+        "not_enough": {
+          "supported": 2,
+          "contradicted": 5,
+          "not_enough": 66
+        }
+      }
+    },
+    "1 sentence": {
+      "supported": {
+        "precision": 0.9143,
+        "recall": 0.3137,
+        "f1": 0.4672,
+        "count": 102
+      },
+      "contradicted": {
+        "precision": 0.3492,
+        "recall": 0.8462,
+        "f1": 0.4944,
+        "count": 52
+      },
+      "not_enough": {
+        "precision": 0.6212,
+        "recall": 0.5616,
+        "f1": 0.5899,
+        "count": 73
+      },
+      "macro_f1": 0.5172,
+      "accuracy": 0.5154,
+      "intervals": {
+        "macro_f1": [
+          0.4471,
+          0.5861
+        ],
+        "contradicted_f1": [
+          0.3874,
+          0.5918
+        ],
+        "macro_f1_minus_always the commonest label": [
+          0.2823,
+          0.4247
+        ]
+      },
+      "confusion": {
+        "supported": {
+          "supported": 32,
+          "contradicted": 51,
+          "not_enough": 19
+        },
+        "contradicted": {
+          "supported": 2,
+          "contradicted": 44,
+          "not_enough": 6
+        },
+        "not_enough": {
+          "supported": 1,
+          "contradicted": 31,
+          "not_enough": 41
+        }
+      }
+    },
+    "3 sentences": {
+      "supported": {
+        "precision": 0.8108,
+        "recall": 0.2941,
+        "f1": 0.4317,
+        "count": 102
+      },
+      "contradicted": {
+        "precision": 0.4057,
+        "recall": 0.8269,
+        "f1": 0.5443,
+        "count": 52
+      },
+      "not_enough": {
+        "precision": 0.5238,
+        "recall": 0.6027,
+        "f1": 0.5605,
+        "count": 73
+      },
+      "macro_f1": 0.5122,
+      "accuracy": 0.5154,
+      "intervals": {
+        "macro_f1": [
+          0.4446,
+          0.573
+        ],
+        "contradicted_f1": [
+          0.4359,
+          0.6374
+        ],
+        "macro_f1_minus_always the commonest label": [
+          0.2805,
+          0.4095
+        ]
+      },
+      "confusion": {
+        "supported": {
+          "supported": 30,
+          "contradicted": 37,
+          "not_enough": 35
+        },
+        "contradicted": {
+          "supported": 4,
+          "contradicted": 43,
+          "not_enough": 5
+        },
+        "not_enough": {
+          "supported": 3,
+          "contradicted": 26,
+          "not_enough": 44
+        }
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T20:58:31+00:00",
+    "commit": "012257a908eac67f835dff867f41b73c0a7519de",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

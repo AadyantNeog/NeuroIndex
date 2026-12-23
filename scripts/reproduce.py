@@ -41,11 +41,17 @@ STEPS: list[list[str]] = [
     ["scripts/rerank_parity.py", "parity"],
     ["scripts/rerank_parity.py", "timing"],
     ["scripts/latency_search.py"],
+    ["scripts/verify_baseline.py"],
+    ["scripts/verify_tune.py", "plain", "evidence", "evidence-hard"],
+    ["scripts/verify_tune.py", "choose"],
+    ["scripts/verify_test.py"],
+    ["scripts/verify_shortcut.py"],
     ["-m", "pytest", "-q"],
 ]
 # A step is skipped when its output exists, because it refuses to overwrite it.
 SKIP_IF = {"neuroindex.ingest.arxiv": ROOT / "data" / "arxiv.sqlite",
-           "scripts/rerank_test.py": ROOT / "results" / "rerank_test.json"}
+           "scripts/rerank_test.py": ROOT / "results" / "rerank_test.json",
+           "scripts/verify_test.py": ROOT / "results" / "verify_test.json"}
 
 
 def main() -> None:

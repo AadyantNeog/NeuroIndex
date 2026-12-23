@@ -1,11 +1,13 @@
 # NeuroIndex
 
 Hybrid search over 500,000 arXiv computer science and ML abstracts with a fine-tuned reranker,
-built stage by stage with every stage measured. The next stage generates cited answers and checks
-each sentence against the papers it cites.
+and a checker that decides whether an abstract supports a claim. Built stage by stage, with every
+stage measured. Generating cited answers and checking each sentence comes next.
 
 **Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
-terminal. The arXiv question set is labelled by an AI model, not by hand.
+terminal. From stage 4, the claim checker is built and measured, but not yet connected to generated
+answers. Stage 3 (compression) comes later. The arXiv question set is labelled by an AI model, not by
+hand.
 
 ## Try it
 
@@ -96,6 +98,34 @@ dev data. "Blended" combines the reranker's order with the search order; all row
 
 The GPU slows down after a pause here too. Paused figures use 30 queries, so their p95 is rough.
 int8 keeps the exact top 10 order for only 33% of queries; its effect on nDCG was not measured.
+
+### Claim checking on SciFact
+
+Given a claim and an abstract, label the claim supported, contradicted or not enough evidence. The
+final test was run once: 300 claims and 339 pairs, none used in training or tuning.
+
+| Macro F1 (95% interval) | All pairs | Abstract never seen (123 pairs) |
+|---|---|---|
+| Off-the-shelf NLI model, whole abstract | 0.428 [0.374, 0.484] | 0.407 [0.304, 0.498] |
+| Off-the-shelf, one sentence at a time | 0.505 [0.447, 0.562] | 0.457 [0.353, 0.550] |
+| **Fine-tuned (final)** | **0.725 [0.677, 0.770]** | **0.662 [0.575, 0.742]** |
+
+| Final model, all pairs | Precision | Recall | F1 |
+|---|---|---|---|
+| Supported | 0.784 | 0.761 | 0.772 |
+| Contradicted | 0.563 | 0.634 | 0.596 |
+| Not enough evidence | 0.824 | 0.792 | 0.808 |
+
+- **Fine-tuning helped a lot:** +0.30 macro F1 over the same model untuned [+0.24, +0.36].
+- **0.662 is the fairer figure for new text.** 216 of the 339 pairs use an abstract that also appears in
+  training or dev with a different claim, and the model does better on those (0.760).
+- **Contradictions are the weak spot.** 44% of its "contradicted" labels are wrong, and 16 of 71 real
+  contradictions were called supported, the most harmful kind of mistake here.
+- **Negative result:** two richer training recipes did not help on dev, averaged over three seeds.
+  Adding annotated evidence sentences changed nothing (0.753 against 0.753). Adding abstracts with the
+  evidence removed made it worse (0.699).
+- **It reads the abstract rather than guessing from the claim:** given unrelated abstracts, it answers
+  "not enough evidence" 93% of the time. It still calls 3% supported.
 
 ### Full search time at 500,000 papers
 
@@ -226,7 +256,7 @@ uv run python scripts/reproduce.py
 Or step by step:
 
 ```
-uv run python -m neuroindex.ingest.download        # about 6.5 GB, pinned revisions
+uv run python -m neuroindex.ingest.download        # about 7 GB, pinned revisions
 uv run python -m neuroindex.ingest.arxiv           # clean and store 500,000 papers
 uv run python scripts/benchmark.py tune            # dev splits, writes configs/stage1.yaml
 uv run python scripts/benchmark.py test            # the tables above
@@ -239,6 +269,10 @@ uv run python -m neuroindex.rerank.distill score   # teacher scores, about 35 mi
 uv run python scripts/rerank_tune.py distill-lr5e-5-ep2 choose
 uv run python scripts/rerank_test.py               # refuses if results/rerank_test.json exists
 uv run python -m neuroindex.rerank.export          # ONNX
+uv run python scripts/verify_baseline.py           # claim checker before fine-tuning, dev
+uv run python scripts/verify_tune.py plain         # also evidence, evidence-hard
+uv run python scripts/verify_test.py               # refuses if results/verify_test.json exists
+uv run python scripts/verify_shortcut.py           # unrelated abstracts, dev
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
 uv run python scripts/hnsw_effect.py 500000
 uv run python scripts/compare_vector_search.py 500000
@@ -278,6 +312,11 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
   card was full.
 - The reranker's effect on the arXiv corpus itself has not been measured: it brings in papers that
   the arXiv question set has no labels for.
+- The claim checker was trained and tested on biomedical claims written by people. How it does on
+  computer science papers, or on sentences written by a language model, is not yet known.
+- It judges whether the abstract backs the claim, not whether the claim is true.
+- The checker was trained on 690 pairs and tuned on 227, so small differences between recipes mean
+  little.
 - There is no "nothing relevant found" cutoff. A nonsense query still returns papers.
 - Indirect wording is still hard. For "making a big model teach a smaller one", five of the first ten
   papers are about knowledge distillation, but the first result is the reverse idea.

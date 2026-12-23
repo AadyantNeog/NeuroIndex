@@ -1,0 +1,220 @@
+{
+  "config": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.6
+    },
+    "rrf": {
+      "k": 30,
+      "dense_weight": 2.0
+    },
+    "depth": 100
+  },
+  "results": {
+    "scifact": {
+      "queries": 300,
+      "documents": 5183,
+      "systems": {
+        "bm25_anserini_settings": {
+          "nDCG@10": 0.6762,
+          "Recall@10": 0.8013,
+          "MRR@10": 0.6413,
+          "Recall@100": 0.9127
+        },
+        "bm25": {
+          "nDCG@10": 0.6773,
+          "Recall@10": 0.8093,
+          "MRR@10": 0.6407,
+          "Recall@100": 0.916
+        },
+        "dense": {
+          "nDCG@10": 0.7118,
+          "Recall@10": 0.8329,
+          "MRR@10": 0.682,
+          "Recall@100": 0.9417
+        },
+        "hybrid_plain_rrf": {
+          "nDCG@10": 0.7187,
+          "Recall@10": 0.8529,
+          "MRR@10": 0.6821,
+          "Recall@100": 0.9617
+        },
+        "hybrid": {
+          "nDCG@10": 0.726,
+          "Recall@10": 0.8462,
+          "MRR@10": 0.6945,
+          "Recall@100": 0.9683
+        }
+      },
+      "ndcg10_change": {
+        "dense vs bm25": {
+          "diff": 0.03441859999678658,
+          "low": 0.0036042230825362046,
+          "high": 0.06441783874326802,
+          "significant": true
+        },
+        "hybrid vs bm25": {
+          "diff": 0.048681470200939776,
+          "low": 0.022660661633094253,
+          "high": 0.07460043643741757,
+          "significant": true
+        },
+        "hybrid vs dense": {
+          "diff": 0.014262870204153203,
+          "low": -0.0014047892631544301,
+          "high": 0.030691135079025902,
+          "significant": false
+        },
+        "hybrid vs hybrid_plain_rrf": {
+          "diff": 0.00732731676983232,
+          "low": -0.005257949113561408,
+          "high": 0.019896620903306798,
+          "significant": false
+        }
+      }
+    },
+    "nfcorpus": {
+      "queries": 323,
+      "documents": 3633,
+      "systems": {
+        "bm25_anserini_settings": {
+          "nDCG@10": 0.3177,
+          "Recall@10": 0.1446,
+          "MRR@10": 0.5221,
+          "Recall@100": 0.2457
+        },
+        "bm25": {
+          "nDCG@10": 0.3235,
+          "Recall@10": 0.1474,
+          "MRR@10": 0.5352,
+          "Recall@100": 0.2466
+        },
+        "dense": {
+          "nDCG@10": 0.3428,
+          "Recall@10": 0.1619,
+          "MRR@10": 0.5302,
+          "Recall@100": 0.3111
+        },
+        "hybrid_plain_rrf": {
+          "nDCG@10": 0.3611,
+          "Recall@10": 0.1718,
+          "MRR@10": 0.5601,
+          "Recall@100": 0.3125
+        },
+        "hybrid": {
+          "nDCG@10": 0.3602,
+          "Recall@10": 0.1678,
+          "MRR@10": 0.5612,
+          "Recall@100": 0.3218
+        }
+      },
+      "ndcg10_change": {
+        "dense vs bm25": {
+          "diff": 0.019233176575715733,
+          "low": -0.0006228487300744991,
+          "high": 0.03911615086102753,
+          "significant": false
+        },
+        "hybrid vs bm25": {
+          "diff": 0.03668666315027756,
+          "low": 0.020153942909386578,
+          "high": 0.05359371503101539,
+          "significant": true
+        },
+        "hybrid vs dense": {
+          "diff": 0.017453486574561826,
+          "low": 0.00697689309223956,
+          "high": 0.02902902250515203,
+          "significant": true
+        },
+        "hybrid vs hybrid_plain_rrf": {
+          "diff": -0.0008677166010433786,
+          "low": -0.00820795296151029,
+          "high": 0.006274199844831639,
+          "significant": false
+        }
+      }
+    },
+    "litsearch": {
+      "queries": 447,
+      "documents": 64183,
+      "systems": {
+        "bm25_anserini_settings": {
+          "nDCG@10": 0.4129,
+          "Recall@10": 0.5503,
+          "MRR@10": 0.3718,
+          "Recall@100": 0.7595
+        },
+        "bm25": {
+          "nDCG@10": 0.4158,
+          "Recall@10": 0.5559,
+          "MRR@10": 0.3742,
+          "Recall@100": 0.7808
+        },
+        "dense": {
+          "nDCG@10": 0.4284,
+          "Recall@10": 0.5649,
+          "MRR@10": 0.3885,
+          "Recall@100": 0.7752
+        },
+        "hybrid_plain_rrf": {
+          "nDCG@10": 0.4842,
+          "Recall@10": 0.6331,
+          "MRR@10": 0.4375,
+          "Recall@100": 0.8255
+        },
+        "hybrid": {
+          "nDCG@10": 0.4874,
+          "Recall@10": 0.6219,
+          "MRR@10": 0.4479,
+          "Recall@100": 0.821
+        }
+      },
+      "ndcg10_change": {
+        "dense vs bm25": {
+          "diff": 0.012536500885126447,
+          "low": -0.022962770440051537,
+          "high": 0.048712182914476154,
+          "significant": false
+        },
+        "hybrid vs bm25": {
+          "diff": 0.07155383750657883,
+          "low": 0.04276741576116898,
+          "high": 0.09941985689208975,
+          "significant": true
+        },
+        "hybrid vs dense": {
+          "diff": 0.059017336621452386,
+          "low": 0.038659817497060496,
+          "high": 0.0794694604032893,
+          "significant": true
+        },
+        "hybrid vs hybrid_plain_rrf": {
+          "diff": 0.0032201924322957697,
+          "low": -0.009226956352783573,
+          "high": 0.0150713034161204,
+          "significant": false
+        }
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T14:33:49+00:00",
+    "commit": null,
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

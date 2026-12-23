@@ -1,0 +1,77 @@
+{
+  "config": {
+    "bm25": {
+      "k1": 2.0,
+      "b": 0.6
+    },
+    "rrf": {
+      "k": 30,
+      "dense_weight": 2.0
+    },
+    "depth": 100,
+    "papers": 10000,
+    "query_encoder": "cuda",
+    "vector_search": "hnsw",
+    "pause_s": 0.0
+  },
+  "results": {
+    "embed": {
+      "p50": 7.534749998740153,
+      "p95": 10.182059999897318,
+      "mean": 7.96317979997184,
+      "n": 1000
+    },
+    "dense": {
+      "p50": 0.7334999991144286,
+      "p95": 0.9051999981238622,
+      "mean": 0.7452800000428397,
+      "n": 1000
+    },
+    "bm25": {
+      "p50": 0.1947999990079552,
+      "p95": 0.2564000023994595,
+      "mean": 0.20132149992423365,
+      "n": 1000
+    },
+    "merge": {
+      "p50": 0.09990000035031699,
+      "p95": 0.1278100016861572,
+      "mean": 0.10477410007297294,
+      "n": 1000
+    },
+    "total": {
+      "p50": 8.6085999973875,
+      "p95": 11.284829999203794,
+      "mean": 9.014555400011886,
+      "n": 1000
+    },
+    "total_p95_each_repeat": [
+      11.08,
+      11.28,
+      11.35
+    ],
+    "machine_before": {
+      "cpu_percent": 4.2,
+      "free_gb": 9.0
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T16:26:03+00:00",
+    "commit": null,
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

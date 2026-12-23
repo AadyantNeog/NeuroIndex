@@ -1,0 +1,53 @@
+# 50 questions, one per line. Lines starting with # are ignored.
+# Written by Claude Haiku from general knowledge, before any search was run on them.
+# About half use technical terms and half describe the idea in plain words.
+How can a vision-language model point to the image region behind each answer it gives
+monocular depth estimation from a single RGB image
+pixel labeling for driving scenes
+open-vocabulary object detection with CLIP embeddings
+spotting fake photos made by image generators
+video action recognition with spatiotemporal transformers
+tracking the same person across several security cameras
+few-shot image classification with prototypical networks
+turning a few photos into a 3D scene viewable from new angles
+3D object detection from LiDAR point clouds
+knowledge distillation from a large teacher to a small student network
+training a model when many of the labels are wrong
+parameter-efficient fine-tuning with low-rank adapters
+automatic tuning of learning settings for neural networks
+mixture of experts routing load balancing
+making a neural network's confidence scores trustworthy
+graph neural networks for node classification and over-smoothing
+detecting when a model's inputs look unlike its training data
+contrastive self-supervised pretraining with momentum encoders
+training one model on many tasks at once so they help each other
+retrieval-augmented generation for open-domain question answering
+why language models invent facts and how to stop it
+instruction tuning with reinforcement learning from human feedback
+reading long documents without losing track of details
+BERT fine-tuning for named entity recognition
+translating between languages that have little training text
+subword tokenization effects on multilingual models
+summarizing a long meeting transcript into key points
+aspect-based sentiment analysis of product reviews
+letting a language model check and fix its own answers
+Monte Carlo tree search for game-playing agents
+getting a model to solve logic puzzles step by step
+automated theorem proving with neural guidance
+teaching a robot arm to grasp objects it has never seen
+sim-to-real transfer for legged locomotion
+robot learning from a few human demonstrations
+vision-language-action models for robot manipulation
+polar codes for channel coding
+keeping a wireless network efficient when many devices share the channel
+TCP congestion control on lossy links
+training models without leaking individual people's records
+adversarial examples defense for image classifiers
+stealing a machine learning model by querying its API
+automated program repair with large language models
+finding bugs by throwing random inputs at programs
+suggesting items a user will like from their past clicks
+sequential recommendation with transformer models
+studying how people use chatbots in everyday work
+approximation algorithms for the traveling salesman problem
+turning spoken words into text in noisy rooms

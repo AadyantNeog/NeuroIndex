@@ -1,0 +1,86 @@
+{
+  "config": {
+    "papers": 500000,
+    "depth": 100,
+    "hnsw_M": 32,
+    "machine_before": {
+      "cpu_percent": 3.3,
+      "free_gb": 9.1
+    }
+  },
+  "results": {
+    "exact_cpu": {
+      "p50": 31.739800000650575,
+      "p95": 36.38570999792137,
+      "mean": 32.2244581999621,
+      "n": 500
+    },
+    "exact_gpu_fp32": {
+      "p50": 3.360049999173498,
+      "p95": 3.448579998803325,
+      "mean": 3.363128799952392,
+      "n": 500,
+      "agreement@10": 1.0,
+      "agreement@100": 1.0,
+      "index_mb": 768
+    },
+    "exact_gpu_fp16": {
+      "p50": 1.7672499998298008,
+      "p95": 1.8562050005130004,
+      "mean": 1.7694418000100995,
+      "n": 500,
+      "agreement@10": 0.9885,
+      "agreement@100": 0.9921,
+      "index_mb": 384
+    },
+    "hnsw_ef100": {
+      "p50": 0.4223500000080094,
+      "p95": 0.5880350023289793,
+      "mean": 0.4323562000208767,
+      "n": 500,
+      "agreement@10": 0.9583,
+      "agreement@100": 0.8826,
+      "build_s": 54.0,
+      "index_mb": 896
+    },
+    "hnsw_ef200": {
+      "p50": 0.7149000011850148,
+      "p95": 0.9344649975901118,
+      "mean": 0.7245956000188016,
+      "n": 500,
+      "agreement@10": 0.9812,
+      "agreement@100": 0.9429,
+      "build_s": 54.0,
+      "index_mb": 896
+    },
+    "hnsw_ef400": {
+      "p50": 1.3627000007545575,
+      "p95": 1.7313800017291212,
+      "mean": 1.3629306001676014,
+      "n": 500,
+      "agreement@10": 0.9922,
+      "agreement@100": 0.9748,
+      "build_s": 54.0,
+      "index_mb": 896
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T16:07:59+00:00",
+    "commit": null,
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

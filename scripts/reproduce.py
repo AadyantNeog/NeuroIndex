@@ -40,6 +40,7 @@ STEPS: list[list[str]] = [
     ["-m", "neuroindex.rerank.export"],
     ["scripts/rerank_parity.py", "parity"],
     ["scripts/rerank_parity.py", "timing"],
+    ["scripts/latency_search.py"],
     ["-m", "pytest", "-q"],
 ]
 # A step is skipped when its output exists, because it refuses to overwrite it.

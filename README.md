@@ -4,9 +4,19 @@ Hybrid search over 500,000 arXiv computer science and ML abstracts with a fine-t
 built stage by stage with every stage measured. The next stage generates cited answers and checks
 each sentence against the papers it cites.
 
-**Status:** stages 1 (search and evaluation) and 2 (reranker) are built and measured. The reranker
-is not yet connected to the 500,000-paper search. The arXiv question set is labelled by an AI model,
-not by hand.
+**Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
+terminal. The arXiv question set is labelled by an AI model, not by hand.
+
+## Try it
+
+```
+uv run python scripts/search.py                      # type questions one after another
+uv run python scripts/search.py "polar code decoding"
+```
+
+Each result shows where keyword search and meaning-based search ranked it, and its position before
+reranking. This needs the data and the trained reranker from the steps under Reproduce; add
+`--no-rerank` to search without the reranker.
 
 ## Results
 
@@ -86,6 +96,19 @@ dev data. "Blended" combines the reranker's order with the search order; all row
 
 The GPU slows down after a pause here too. Paused figures use 30 queries, so their p95 is rough.
 int8 keeps the exact top 10 order for only 33% of queries; its effect on nDCG was not measured.
+
+### Full search time at 500,000 papers
+
+What a user waits for, from query text to the final list, including fetching the papers.
+
+| p50 / p95 | Back to back | 1 s pauses | 5 s pauses |
+|---|---|---|---|
+| Search only | 12 / 15 ms | 21 / 25 ms | 21 / 25 ms |
+| Search and rerank 20 | 31 / 34 ms | 107 / 221 ms | 220 / 255 ms |
+
+Search alone stays inside the 50 ms target. Reranking takes about 18 ms on a busy GPU and about
+200 ms on one that has gone idle, so a real user waits around a quarter of a second. The 5 s row
+uses 20 queries, so its p95 is rough.
 
 ### Search quality on arXiv (10,000 papers, AI-labelled)
 
@@ -253,6 +276,11 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
   not affected by that choice.
 - ONNX Runtime on the GPU was dropped: its memory use grew with varied text lengths until the
   card was full.
+- The reranker's effect on the arXiv corpus itself has not been measured: it brings in papers that
+  the arXiv question set has no labels for.
+- There is no "nothing relevant found" cutoff. A nonsense query still returns papers.
+- Indirect wording is still hard. For "making a big model teach a smaller one", five of the first ten
+  papers are about knowledge distillation, but the first result is the reverse idea.
 - The best BM25 `k1` (2.0) was at the edge of the range tried. The whole range differed by only
   0.011 on dev, so it was not extended.
 - bge-small's training data is not fully listed, so overlap with these benchmarks can't be ruled out.

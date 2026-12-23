@@ -1,0 +1,207 @@
+{
+  "config": {
+    "model": "distill-lr1e-4-ep3",
+    "datasets": [
+      "scifact",
+      "nfcorpus",
+      "litsearch"
+    ]
+  },
+  "results": {
+    "training": {
+      "settings": {
+        "name": "distill-lr1e-4-ep3",
+        "sources": [
+          "arxiv",
+          "scifact"
+        ],
+        "learning_rate": 0.0001,
+        "epochs": 3,
+        "negatives": 7,
+        "groups_per_step": 8,
+        "max_tokens": 320,
+        "warmup": 0.1,
+        "wrap_share": 0.4,
+        "seed": 13,
+        "teacher": true,
+        "temperature": 1.0
+      },
+      "groups": 10355,
+      "steps": 3882,
+      "loss_first_100": 1.426,
+      "loss_last_100": 1.039,
+      "seconds": 655
+    },
+    "options": [
+      {
+        "depth": 50,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7986,
+          0.3402,
+          0.5396
+        ],
+        "mean": 0.5595
+      },
+      {
+        "depth": 50,
+        "weight": 1.0,
+        "ndcg10": [
+          0.7976,
+          0.3429,
+          0.5312
+        ],
+        "mean": 0.5572
+      },
+      {
+        "depth": 20,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7955,
+          0.3405,
+          0.5326
+        ],
+        "mean": 0.5562
+      },
+      {
+        "depth": 50,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7919,
+          0.3379,
+          0.5362
+        ],
+        "mean": 0.5553
+      },
+      {
+        "depth": 10,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7967,
+          0.3384,
+          0.5297
+        ],
+        "mean": 0.5549
+      },
+      {
+        "depth": 50,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7942,
+          0.3403,
+          0.5303
+        ],
+        "mean": 0.5549
+      },
+      {
+        "depth": 10,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7935,
+          0.3394,
+          0.5301
+        ],
+        "mean": 0.5543
+      },
+      {
+        "depth": 20,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7963,
+          0.3411,
+          0.5248
+        ],
+        "mean": 0.5541
+      },
+      {
+        "depth": 20,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7919,
+          0.3398,
+          0.5305
+        ],
+        "mean": 0.5541
+      },
+      {
+        "depth": 20,
+        "weight": 1.0,
+        "ndcg10": [
+          0.795,
+          0.3433,
+          0.5225
+        ],
+        "mean": 0.5536
+      },
+      {
+        "depth": 10,
+        "weight": 1.0,
+        "ndcg10": [
+          0.7957,
+          0.3402,
+          0.5225
+        ],
+        "mean": 0.5528
+      },
+      {
+        "depth": 10,
+        "weight": null,
+        "ndcg10": [
+          0.7925,
+          0.3374,
+          0.5246
+        ],
+        "mean": 0.5515
+      },
+      {
+        "depth": 10,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7961,
+          0.3398,
+          0.5173
+        ],
+        "mean": 0.5511
+      },
+      {
+        "depth": 20,
+        "weight": null,
+        "ndcg10": [
+          0.7888,
+          0.3364,
+          0.5143
+        ],
+        "mean": 0.5465
+      },
+      {
+        "depth": 50,
+        "weight": null,
+        "ndcg10": [
+          0.7831,
+          0.3296,
+          0.5207
+        ],
+        "mean": 0.5445
+      }
+    ]
+  },
+  "environment": {
+    "time_utc": "2026-12-23T20:09:00+00:00",
+    "commit": "4ce39e394c1b25fd858692fdad3bd475d9537bb3",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

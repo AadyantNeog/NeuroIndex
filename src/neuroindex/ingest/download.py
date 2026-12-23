@@ -36,6 +36,9 @@ SOURCES: dict[str, tuple[str, str, str, list[str]]] = {
     "reranker-base": ("cross-encoder/ms-marco-MiniLM-L6-v2", "model",
                       "233902d25c440f23af6f7d6e94d2946bac0bee0a",
                       ["*.json", "vocab.txt", "model.safetensors"]),
+    "reranker-teacher": ("BAAI/bge-reranker-v2-m3", "model",
+                         "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+                         ["*.json", "sentencepiece.bpe.model", "model.safetensors"]),
     "arxiv": ("librarian-bots/arxiv-metadata-snapshot", "dataset",
               "c428226b689a0e17db2cd55265133b9eca15d97f", ["data/*"]),
 }

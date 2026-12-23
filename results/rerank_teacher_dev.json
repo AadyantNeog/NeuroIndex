@@ -1,0 +1,135 @@
+{
+  "config": {
+    "teacher": "bge-reranker-v2-m3",
+    "depth": 20
+  },
+  "results": {
+    "scifact": {
+      "hybrid": 0.7907,
+      "pairs_per_s": 71,
+      "alone": {
+        "ndcg10": 0.7938,
+        "change": [
+          0.0031,
+          -0.0239,
+          0.0298
+        ]
+      },
+      "blend_1": {
+        "ndcg10": 0.7978,
+        "change": [
+          0.007,
+          -0.006,
+          0.0198
+        ]
+      },
+      "blend_2": {
+        "ndcg10": 0.8125,
+        "change": [
+          0.0218,
+          0.0005,
+          0.0429
+        ]
+      },
+      "blend_4": {
+        "ndcg10": 0.809,
+        "change": [
+          0.0182,
+          -0.0057,
+          0.0418
+        ]
+      }
+    },
+    "nfcorpus": {
+      "hybrid": 0.3399,
+      "pairs_per_s": 67,
+      "alone": {
+        "ndcg10": 0.3468,
+        "change": [
+          0.0069,
+          -0.005,
+          0.0189
+        ]
+      },
+      "blend_1": {
+        "ndcg10": 0.3505,
+        "change": [
+          0.0106,
+          0.0038,
+          0.0174
+        ]
+      },
+      "blend_2": {
+        "ndcg10": 0.3539,
+        "change": [
+          0.0139,
+          0.0048,
+          0.0232
+        ]
+      },
+      "blend_4": {
+        "ndcg10": 0.3516,
+        "change": [
+          0.0117,
+          0.0009,
+          0.0224
+        ]
+      }
+    },
+    "litsearch": {
+      "hybrid": 0.5104,
+      "pairs_per_s": 90,
+      "alone": {
+        "ndcg10": 0.5104,
+        "change": [
+          -0.0,
+          -0.0378,
+          0.0369
+        ]
+      },
+      "blend_1": {
+        "ndcg10": 0.5284,
+        "change": [
+          0.018,
+          -0.0047,
+          0.041
+        ]
+      },
+      "blend_2": {
+        "ndcg10": 0.5205,
+        "change": [
+          0.01,
+          -0.0201,
+          0.0412
+        ]
+      },
+      "blend_4": {
+        "ndcg10": 0.5203,
+        "change": [
+          0.0099,
+          -0.025,
+          0.0449
+        ]
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-23T19:14:40+00:00",
+    "commit": "4ce39e394c1b25fd858692fdad3bd475d9537bb3",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

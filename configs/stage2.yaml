@@ -1,7 +1,7 @@
 # Chosen on dev splits by scripts/rerank_tune.py choose. Do not edit by hand.
-model: wrapped-lr5e-5-ep2
+model: distill-lr5e-5-ep2
 depth: 20
-weight: 1.0
+weight: 2.0
 untuned:
   depth: 10
   weight: 1.0

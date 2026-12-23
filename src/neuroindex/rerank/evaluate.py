@@ -48,10 +48,10 @@ class Task:
             name, self.corpus.texts, self.queries,
             ROOT / "data" / "rerank" / f"candidates_{name}_{split}.npy")
 
-    def score_candidates(self, model) -> np.ndarray:
+    def score_candidates(self, model, **options) -> np.ndarray:
         rows, cols = np.nonzero(self.candidates >= 0)
         flat = model.score([self.queries[r] for r in rows],
-                           [self.corpus.texts[self.candidates[r, c]] for r, c in zip(rows, cols)])
+                           [self.corpus.texts[self.candidates[r, c]] for r, c in zip(rows, cols)], **options)
         scores = np.full(self.candidates.shape, -np.inf, dtype=np.float32)
         scores[rows, cols] = flat
         return scores

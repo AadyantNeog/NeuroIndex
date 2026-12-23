@@ -2,7 +2,8 @@
 
 The loss asks the model to score the right paper above the wrong ones in the same group (softmax
 cross-entropy). That matches the job, which is ordering, better than asking for a yes or no on
-each paper alone.
+each paper alone. With a teacher, the target is the teacher's spread of preference over the group
+instead of all the weight on one paper.
 """
 
 from __future__ import annotations
@@ -54,6 +55,8 @@ class Settings:
     warmup: float = 0.1
     wrap_share: float = 0.0  # share of arXiv queries phrased as a request
     seed: int = 13
+    teacher: bool = False  # learn from teacher scores (see distill.py) instead of 1 right, 7 wrong
+    temperature: float = 1.0  # higher spreads the teacher's preference over more papers
 
 
 def load_groups(sources: tuple[str, ...]) -> list[dict]:
@@ -74,6 +77,26 @@ def make_group(group: dict, negatives: int, rng: random.Random,
                    *rng.sample(group["negatives"], negatives)]
 
 
+def load_teacher_groups(sources: tuple[str, ...]) -> list[dict]:
+    from neuroindex.rerank.distill import LISTS, texts_for
+
+    rows = [json.loads(line) for line in LISTS.read_text(encoding="utf-8").splitlines()]
+    cache: dict[str, list[str]] = {}
+    return [{"source": r["source"], "query": r["query"], "scores": r["scores"],
+             "texts": [texts_for(r["source"], cache)[d] for d in r["docs"]]}
+            for r in rows if r["source"].split("-")[0] in sources]
+
+
+def make_teacher_group(group: dict, size: int, rng: random.Random,
+                       wrap_share: float = 0.0) -> tuple[str, list[str], list[float]]:
+    """A random handful of the scored papers, so each epoch compares different ones."""
+    picked = rng.sample(range(len(group["texts"])), size)
+    query = group["query"]
+    if wrap_share and group["source"].startswith("arxiv") and rng.random() < wrap_share:
+        query = wrap(query, group["source"], rng)
+    return query, [group["texts"][i] for i in picked], [group["scores"][i] for i in picked]
+
+
 def train(settings: Settings) -> tuple[Path, dict]:
     random.seed(settings.seed)
     np.random.seed(settings.seed)
@@ -81,25 +104,36 @@ def train(settings: Settings) -> tuple[Path, dict]:
     rng = random.Random(settings.seed)
     encoder = CrossEncoder()
     model, tokenizer = encoder.model.float().train(), encoder.tokenizer
-    groups = [g for g in load_groups(settings.sources) if len(g["negatives"]) >= settings.negatives]
+    width = settings.negatives + 1
+    if settings.teacher:
+        groups = [g for g in load_teacher_groups(settings.sources) if len(g["texts"]) >= width]
+    else:
+        groups = [g for g in load_groups(settings.sources)
+                  if len(g["negatives"]) >= settings.negatives]
     steps = settings.epochs * (len(groups) // settings.groups_per_step)
     optimiser = torch.optim.AdamW(model.parameters(), lr=settings.learning_rate, weight_decay=0.01)
     warm = max(1, int(steps * settings.warmup))
     schedule = torch.optim.lr_scheduler.LambdaLR(
         optimiser, lambda s: min((s + 1) / warm, max(0.0, (steps - s) / max(1, steps - warm))))
-    width, step, losses, began = settings.negatives + 1, 0, [], time.perf_counter()
+    step, losses, began = 0, [], time.perf_counter()
     for _ in range(settings.epochs):
         rng.shuffle(groups)
         for start in range(0, len(groups) - settings.groups_per_step + 1, settings.groups_per_step):
-            made = [make_group(g, settings.negatives, rng, settings.wrap_share)
-                    for g in groups[start:start + settings.groups_per_step]]
+            chosen = groups[start:start + settings.groups_per_step]
+            if settings.teacher:
+                full = [make_teacher_group(g, width, rng, settings.wrap_share) for g in chosen]
+                made = [(query, texts) for query, texts, _ in full]
+                target = torch.softmax(torch.tensor([t for _, _, t in full], device="cuda")
+                                       / settings.temperature, dim=1)
+            else:
+                made = [make_group(g, settings.negatives, rng, settings.wrap_share) for g in chosen]
+                target = torch.zeros(len(made), dtype=torch.long, device="cuda")
             batch = tokenizer([q for q, texts in made for _ in texts],
                               [t for _, texts in made for t in texts], padding=True,
                               truncation="only_second", max_length=settings.max_tokens,
                               return_tensors="pt").to("cuda")
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 scores = model(**batch).logits.view(-1, width)
-            target = torch.zeros(len(scores), dtype=torch.long, device="cuda")
             loss = torch.nn.functional.cross_entropy(scores.float(), target)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)

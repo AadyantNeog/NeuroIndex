@@ -24,10 +24,14 @@ from neuroindex.rerank.train import Settings, train
 
 ROOT = Path(__file__).resolve().parents[1]
 DEPTHS, WEIGHTS = (10, 20, 50), (None, 0.5, 1.0, 2.0, 4.0)
+# Reranking time grows with depth, so take the shallowest depth within this much of the best mean.
+DEPTH_TOLERANCE = 0.002
 VARIANTS = {s.name: s for s in (
     Settings("base-lr2e-5-ep1"),
     Settings("wrapped-lr2e-5-ep2", epochs=2, wrap_share=0.4),
     Settings("wrapped-lr5e-5-ep2", learning_rate=5e-5, epochs=2, wrap_share=0.4),
+    Settings("distill-lr5e-5-ep2", learning_rate=5e-5, epochs=2, wrap_share=0.4, teacher=True),
+    Settings("distill-lr1e-4-ep3", learning_rate=1e-4, epochs=3, wrap_share=0.4, teacher=True),
 )}
 
 
@@ -50,6 +54,11 @@ def evaluate(path: Path, tasks: list[Task]) -> dict:
     return sorted(rows, key=lambda r: -r["mean"])
 
 
+def cheapest_good_option(options: list[dict]) -> dict:
+    floor = max(o["mean"] for o in options) - DEPTH_TOLERANCE - 1e-9
+    return min((o for o in options if o["mean"] >= floor), key=lambda o: (o["depth"], -o["mean"]))
+
+
 def choose() -> None:
     best = None
     for path in sorted((ROOT / "results").glob("rerank_dev_*.json")):
@@ -57,15 +66,16 @@ def choose() -> None:
         name, top = content["config"]["model"], content["results"]["options"][0]
         print(f"{name:18}", top)
         if name != "untuned" and (best is None or top["mean"] > best[1]["mean"]):
-            best = (name, top)
+            best = (name, top, content["results"]["options"])
         if name == "untuned":
             untuned = top
+    option = cheapest_good_option(best[2])
     (ROOT / "configs" / "stage2.yaml").write_text(
         "# Chosen on dev splits by scripts/rerank_tune.py choose. Do not edit by hand.\n"
-        + yaml.safe_dump({"model": best[0], "depth": best[1]["depth"], "weight": best[1]["weight"],
+        + yaml.safe_dump({"model": best[0], "depth": option["depth"], "weight": option["weight"],
                           "untuned": {"depth": untuned["depth"], "weight": untuned["weight"]}},
                          sort_keys=False))
-    print("chosen:", best)
+    print("chosen:", best[0], option)
 
 
 def main() -> None:

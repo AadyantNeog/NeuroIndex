@@ -1,0 +1,13 @@
+{
+  "arxiv": {
+    "queries": 11785,
+    "not_found_in_top_100": 1832,
+    "kept": 9953
+  },
+  "scifact": {
+    "train_queries": 607,
+    "kept": 402
+  },
+  "skip_top": 3,
+  "max_similarity": 0.85
+}

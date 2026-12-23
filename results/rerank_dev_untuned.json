@@ -1,0 +1,184 @@
+{
+  "config": {
+    "model": "untuned",
+    "datasets": [
+      "scifact",
+      "nfcorpus",
+      "litsearch"
+    ]
+  },
+  "results": {
+    "training": {},
+    "options": [
+      {
+        "depth": 10,
+        "weight": 1.0,
+        "ndcg10": [
+          0.7918,
+          0.3408,
+          0.5108
+        ],
+        "mean": 0.5478
+      },
+      {
+        "depth": 20,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7934,
+          0.3405,
+          0.5095
+        ],
+        "mean": 0.5478
+      },
+      {
+        "depth": 20,
+        "weight": 1.0,
+        "ndcg10": [
+          0.7883,
+          0.343,
+          0.5116
+        ],
+        "mean": 0.5476
+      },
+      {
+        "depth": 50,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7915,
+          0.3403,
+          0.5111
+        ],
+        "mean": 0.5476
+      },
+      {
+        "depth": 10,
+        "weight": 0.5,
+        "ndcg10": [
+          0.7939,
+          0.3377,
+          0.5092
+        ],
+        "mean": 0.5469
+      },
+      {
+        "depth": 50,
+        "weight": 1.0,
+        "ndcg10": [
+          0.7875,
+          0.3408,
+          0.5113
+        ],
+        "mean": 0.5465
+      },
+      {
+        "depth": 10,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7909,
+          0.3406,
+          0.5073
+        ],
+        "mean": 0.5463
+      },
+      {
+        "depth": 50,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7854,
+          0.3413,
+          0.5022
+        ],
+        "mean": 0.543
+      },
+      {
+        "depth": 20,
+        "weight": 2.0,
+        "ndcg10": [
+          0.7849,
+          0.3425,
+          0.4967
+        ],
+        "mean": 0.5414
+      },
+      {
+        "depth": 10,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7854,
+          0.3385,
+          0.4899
+        ],
+        "mean": 0.5379
+      },
+      {
+        "depth": 10,
+        "weight": null,
+        "ndcg10": [
+          0.7819,
+          0.3383,
+          0.4847
+        ],
+        "mean": 0.535
+      },
+      {
+        "depth": 20,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7789,
+          0.3387,
+          0.4829
+        ],
+        "mean": 0.5335
+      },
+      {
+        "depth": 50,
+        "weight": 4.0,
+        "ndcg10": [
+          0.7749,
+          0.3362,
+          0.4847
+        ],
+        "mean": 0.532
+      },
+      {
+        "depth": 20,
+        "weight": null,
+        "ndcg10": [
+          0.7712,
+          0.3375,
+          0.47
+        ],
+        "mean": 0.5262
+      },
+      {
+        "depth": 50,
+        "weight": null,
+        "ndcg10": [
+          0.7669,
+          0.3317,
+          0.4601
+        ],
+        "mean": 0.5195
+      }
+    ]
+  },
+  "environment": {
+    "time_utc": "2026-12-23T17:57:52+00:00",
+    "commit": "7f0a6d5e8c336993652493a6c4a30736abdc92cb",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

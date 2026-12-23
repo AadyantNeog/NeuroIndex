@@ -27,6 +27,10 @@ class CrossEncoder:
         self.model.to(device).eval()
 
     @torch.inference_mode()
+    def _forward(self, batch: dict[str, np.ndarray]) -> np.ndarray:
+        tensors = {k: torch.from_numpy(v).to(self.device) for k, v in batch.items()}
+        return self.model(**tensors).logits[:, 0].float().cpu().numpy()
+
     def score(self, queries: list[str], texts: list[str], batch_size: int = 128) -> np.ndarray:
         """One relevance score per (query, text) pair. Higher is better; the scale is arbitrary."""
         # Similar lengths together, so short pairs are not padded to match long ones.
@@ -36,9 +40,32 @@ class CrossEncoder:
             rows = order[start:start + batch_size]
             batch = self.tokenizer([queries[i] for i in rows], [texts[i] for i in rows],
                                    truncation="only_second", max_length=MAX_TOKENS, padding=True,
-                                   return_tensors="pt").to(self.device)
-            out[rows] = self.model(**batch).logits[:, 0].float().cpu().numpy()
+                                   return_tensors="np")
+            out[rows] = self._forward({k: v.astype(np.int64) for k, v in batch.items()})
         return out
+
+
+class OnnxCrossEncoder(CrossEncoder):
+    """The same model on the CPU through ONNX Runtime, which needs no PyTorch or GPU to serve.
+
+    ONNX Runtime's GPU backend was tried and dropped: with varying text lengths its memory use
+    grew until it filled the card. PyTorch covers the GPU.
+    """
+
+    def __init__(self, folder: Path, file: str = "model.onnx", threads: int = 6) -> None:
+        import onnxruntime as ort
+
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = threads  # the CPU has 6 fast cores; slow ones hold it back
+        self.session = ort.InferenceSession(str(folder / file), options,
+                                            providers=["CPUExecutionProvider"])
+        self.tokenizer = AutoTokenizer.from_pretrained(folder)
+
+    def score(self, queries: list[str], texts: list[str], batch_size: int = 32) -> np.ndarray:
+        return super().score(queries, texts, batch_size)
+
+    def _forward(self, batch: dict[str, np.ndarray]) -> np.ndarray:
+        return self.session.run(["logits"], batch)[0][:, 0]
 
 
 def rerank(candidates: np.ndarray, scores: np.ndarray, depth: int) -> np.ndarray:
@@ -47,3 +74,19 @@ def rerank(candidates: np.ndarray, scores: np.ndarray, depth: int) -> np.ndarray
     order = np.argsort(-head, axis=1, kind="stable")
     return np.concatenate([np.take_along_axis(candidates[:, :depth], order, axis=1),
                            candidates[:, depth:]], axis=1)
+
+
+def blend(candidates: np.ndarray, scores: np.ndarray, depth: int, weight: float | None,
+          k: int = 30) -> np.ndarray:
+    """Combine the search order with the reranker's order instead of trusting either alone.
+
+    Uses the same rank-based merging as the hybrid search. weight is how much the reranker counts
+    relative to the search order; None means the reranker decides alone.
+    """
+    if weight is None:
+        return rerank(candidates, scores, depth)
+    head = np.where(candidates[:, :depth] >= 0, scores[:, :depth], -np.inf)
+    rank = np.argsort(np.argsort(-head, axis=1, kind="stable"), axis=1, kind="stable") + 1
+    position = np.arange(1, head.shape[1] + 1)
+    merged = np.where(candidates[:, :depth] >= 0, 1 / (k + position) + weight / (k + rank), -np.inf)
+    return rerank(candidates, merged, depth)

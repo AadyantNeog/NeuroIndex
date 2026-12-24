@@ -935,3 +935,1020 @@
 {"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2312.01361", "grade": 1, "labeller": "human"}
 {"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2609.09595", "grade": 2, "labeller": "human"}
 {"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2510.00329", "grade": 1, "labeller": "human"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2109.06860", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2602.01530", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2609.13228", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "1905.06139", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "1511.07394", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2607.24651", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2401.17862", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2512.04686", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "1608.08974", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2610.18729", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2605.17826", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "1804.00775", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2403.02325", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2603.00667", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2507.12441", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2408.03834", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2608.06571", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2404.07214", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2609.27408", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2608.28707", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2610.22610", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2503.13792", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "d69c99be84", "question": "How can a vision-language model point to the image region behind each answer it gives", "arxiv_id": "2310.05861", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2404.00373", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2011.04123", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2306.05682", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1806.00585", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2609.01172", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1610.01706", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2001.05036", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2406.19675", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1803.02612", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2212.11363", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2305.06179", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2609.30987", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1805.01328", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1812.01402", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1808.07528", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1901.09402", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1908.05540", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "1904.05822", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "c666405a1f", "question": "monocular depth estimation from a single RGB image", "arxiv_id": "2304.12849", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2005.10091", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1807.07284", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2202.09002", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2404.17961", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2206.04879", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2003.04671", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2510.16790", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2601.14438", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1511.02680", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1607.00971", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2603.16083", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2404.11127", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1811.10200", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2312.13646", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2103.05445", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1808.08603", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "2201.01953", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b6b2e694e", "question": "pixel labeling for driving scenes", "arxiv_id": "1608.05104", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2205.06160", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2211.14843", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2512.01427", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2505.06663", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2510.00681", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2210.04150", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2412.18273", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2312.07266", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2303.13076", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2404.09447", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2207.03482", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2206.01986", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2603.05962", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2309.00227", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2404.03539", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2405.10053", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2310.01403", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a697652285", "question": "open-vocabulary object detection with CLIP embeddings", "arxiv_id": "2606.06978", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2412.09715", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2402.01123", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2312.08880", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "1901.02212", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2210.06998", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2008.11363", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2004.09484", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2405.17136", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2509.21864", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2403.16513", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2008.10588", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2010.15886", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2304.13023", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2412.09961", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2502.10803", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "1912.11035", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "1911.12069", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2103.14212", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "76f7858d18", "question": "spotting fake photos made by image generators", "arxiv_id": "2302.10174", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2302.03024", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2208.12940", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2202.07925", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2112.01514", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2603.26336", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "1903.01038", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2207.10448", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2303.17228", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2209.05700", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2405.08204", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "1903.07067", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2207.13259", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2507.12426", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2111.09641", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2203.05156", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "1902.09928", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2012.08097", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "2008.13759", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16ac231f99", "question": "video action recognition with spatiotemporal transformers", "arxiv_id": "1908.02486", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2209.01274", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2309.13387", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2301.07805", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1502.03532", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2008.07204", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1704.02781", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2305.05062", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1809.04427", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2104.04662", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2403.20225", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2111.15157", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1805.08717", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2301.00190", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1811.06582", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1709.07065", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "1811.04091", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "016871b4ac", "question": "tracking the same person across several security cameras", "arxiv_id": "2004.03531", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2109.13027", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2006.12739", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2507.11845", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2504.19074", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2104.03496", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2104.09216", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1706.03466", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1909.02729", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1906.00820", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2311.07871", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1903.02164", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2211.12479", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2103.11384", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1708.02735", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2207.11685", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2502.06632", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "1703.05175", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bd8ddfc2ae", "question": "few-shot image classification with prototypical networks", "arxiv_id": "2401.11724", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2403.08768", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2112.00169", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2512.08535", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2212.04492", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2110.12975", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2605.30318", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2405.17136", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2510.23880", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2207.06899", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2008.12298", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2211.14823", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2304.11161", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2303.14297", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2511.18559", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "1602.00328", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2501.06431", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "1505.04873", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2401.03275", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2406.07472", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2306.01344", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2207.00757", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "43e00b3888", "question": "turning a few photos into a 3D scene viewable from new angles", "arxiv_id": "2604.22714", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2508.00169", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2005.02132", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2602.06406", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "1903.09847", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2009.04554", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2408.03790", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2107.11470", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2203.11139", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2603.07593", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2308.05478", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2003.00888", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2405.13202", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2408.15643", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2007.12392", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2301.12519", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2312.15377", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "2004.11465", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "1711.06396", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7b7cf110e", "question": "3D object detection from LiDAR point clouds", "arxiv_id": "1907.03670", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "1907.09643", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "1910.03723", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2503.17494", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2103.13811", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "1902.03393", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "1805.07170", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2304.04615", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2103.04062", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2311.07052", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2111.11747", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2109.12507", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2112.13642", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "1910.01348", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2207.05409", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2110.00329", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2302.11472", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2001.11612", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2103.16844", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2106.05945", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4074a3b58b", "question": "knowledge distillation from a large teacher to a small student network", "arxiv_id": "2112.10047", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2010.03773", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2608.26121", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2402.03715", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2112.02960", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2204.09462", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2211.13895", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "1811.10947", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2304.01804", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2607.00152", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2604.13326", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "1802.02679", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2103.14749", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2201.05797", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2208.08464", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2103.00813", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2010.09066", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2403.10190", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2610.21128", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "607804bc45", "question": "training a model when many of the labels are wrong", "arxiv_id": "2502.14281", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2106.03164", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2410.17881", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2609.37027", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2504.00460", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2508.00230", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2605.15916", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2408.03290", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2503.00572", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2607.29601", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2606.04325", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2601.07507", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2605.29317", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2411.04358", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2509.18585", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2501.15377", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2501.08008", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2605.19018", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2407.17029", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2609.25058", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2106.04647", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2610.19700", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2405.17357", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2405.05493", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bf60957313", "question": "parameter-efficient fine-tuning with low-rank adapters", "arxiv_id": "2502.03884", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1611.01714", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2401.10220", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2501.00725", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2105.10762", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2007.01054", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2103.12623", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2502.09969", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2201.06834", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2404.06043", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1611.07743", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1905.06010", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1907.13359", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2605.12944", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2509.26300", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1803.07445", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2110.07602", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2104.07389", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2303.10720", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2303.02577", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1412.3714", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1804.07824", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2009.08928", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "2205.10937", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "857a437720", "question": "automatic tuning of learning settings for neural networks", "arxiv_id": "1206.2944", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2502.15451", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2212.05191", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2605.15403", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2610.22353", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2609.36724", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2604.07298", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2605.12476", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2505.16056", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2602.11686", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2601.03425", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2602.19938", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2609.36301", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2608.08650", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2506.21328", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2601.17111", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2202.09368", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2408.15664", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1019deb3f3", "question": "mixture of experts routing load balancing", "arxiv_id": "2511.10971", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2303.05729", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2512.19472", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2509.14386", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2411.02454", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2407.05919", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2608.09768", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2308.03172", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "1809.10877", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2604.13271", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2409.10733", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2011.02272", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "1805.11783", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2301.08839", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2506.00437", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2511.20586", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2211.13991", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2401.02062", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2012.10923", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2606.20264", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2110.14019", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2009.14701", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2412.14737", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "4db32d8bae", "question": "making a neural network's confidence scores trustworthy", "arxiv_id": "2202.05957", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2308.16516", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2210.08251", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2112.00499", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2206.08181", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2303.10993", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "1909.03211", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2507.05263", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2308.16800", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2410.14604", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2205.05348", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2309.06645", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2301.02924", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2312.08221", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2008.12578", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2202.12508", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2210.17224", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "58714cfce8", "question": "graph neural networks for node classification and over-smoothing", "arxiv_id": "2007.09296", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2504.01010", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2201.06938", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2006.08278", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2212.09107", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2407.03961", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "1704.03822", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2509.06868", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2102.12781", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2601.06938", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2404.14006", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2003.03716", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2208.11436", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2111.12545", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2601.07965", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2309.15187", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "1810.10850", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2101.06069", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2005.03442", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2110.03092", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "2110.12899", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bfe592da30", "question": "detecting when a model's inputs look unlike its training data", "arxiv_id": "1810.00869", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2208.12262", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "1911.05722", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2011.00362", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2210.11815", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2105.05837", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2211.05636", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2211.09861", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2512.02438", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2106.05139", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2208.05744", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2206.04676", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2407.10935", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2009.00104", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2308.11448", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2106.15499", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2607.21970", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2108.12226", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2211.06012", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2110.14805", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "38f871265a", "question": "contrastive self-supervised pretraining with momentum encoders", "arxiv_id": "2012.13154", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "1706.05137", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2010.11828", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2201.09534", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2509.02108", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2610.17771", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2609.35814", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2609.39702", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2108.11353", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "1810.05724", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2110.13264", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2308.14719", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "1905.07553", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2305.07019", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2404.03558", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2301.13683", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2509.23383", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2504.09812", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2207.11912", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "1809.04474", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2506.01758", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3b80fdbda3", "question": "training one model on many tasks at once so they help each other", "arxiv_id": "2406.15479", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2204.07496", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2601.07054", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2406.14277", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2007.01282", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2502.17839", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2604.07985", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2404.02022", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2512.05863", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2402.16457", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2512.05430", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2210.06345", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2307.05915", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2009.08553", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "1911.03868", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2210.02627", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2507.04069", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2411.16133", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "adee9553dd", "question": "retrieval-augmented generation for open-domain question answering", "arxiv_id": "2402.17497", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2507.11809", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2209.07053", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2506.16912", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2006.10413", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2310.15910", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "1609.05152", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2310.14564", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2310.05177", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2410.21750", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "1408.3382", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "1412.3137", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "1901.03136", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2111.13654", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "1005.1516", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2607.11020", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2610.07798", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2403.05189", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2202.12837", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2605.16528", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2311.14648", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2203.16747", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2006.04102", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2503.21676", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "022ae37a69", "question": "why language models invent facts and how to stop it", "arxiv_id": "2207.06897", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2203.02155", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2208.02932", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2504.12501", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2006.14804", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2410.14926", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2506.17219", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2506.12636", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2512.23457", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2407.00087", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2212.09710", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2106.05091", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2311.03486", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2307.16039", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2310.13385", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2409.14254", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2302.05206", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2402.13659", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2411.11761", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b62a941fe8", "question": "instruction tuning with reinforcement learning from human feedback", "arxiv_id": "2504.14732", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2601.05255", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "1504.02092", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2512.17179", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2402.09727", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2602.16895", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2310.14802", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "1806.03529", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2407.01523", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2608.07527", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2610.04047", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "1909.00319", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2403.05004", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2105.09297", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "0909.2185", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2305.15053", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2610.26401", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2610.02880", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2109.04780", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2504.03101", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2411.06176", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2205.08475", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2112.01660", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6f32d0f5db", "question": "reading long documents without losing track of details", "arxiv_id": "2409.19454", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "1911.03918", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2003.05473", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2203.06925", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2205.11799", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2502.16312", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2303.05388", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2505.01868", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2606.21890", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "1909.00426", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2609.29682", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2111.15622", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2006.01563", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2003.08875", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2605.18462", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2005.07604", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2211.14360", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2004.04564", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2002.08902", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3150465ae", "question": "BERT fine-tuning for named entity recognition", "arxiv_id": "2109.11308", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "1904.04742", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2201.00075", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2511.22482", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2210.07313", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2501.00045", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "1809.00357", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2409.01217", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2104.10441", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2004.02077", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2203.08850", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2105.13065", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2108.03739", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2309.11566", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2506.23340", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2306.07198", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2205.11116", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2211.05015", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2306.04996", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2404.08259", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2503.24102", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "1507.02012", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2501.05629", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2107.11353", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2109.00486", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bbb66ded51", "question": "translating between languages that have little training text", "arxiv_id": "2105.07476", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2509.18750", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2502.06468", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2406.11687", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2410.11627", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2512.21933", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2210.07111", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2502.15343", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2608.07727", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2211.15965", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2511.03237", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2506.03149", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2508.06533", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2403.20157", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2406.15358", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2604.27263", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2106.12672", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2512.20757", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "16bf08995b", "question": "subword tokenization effects on multilingual models", "arxiv_id": "2505.16868", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2305.07988", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2402.16986", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2309.05272", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2104.12324", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2011.00692", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "1609.07033", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2208.04163", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2303.13939", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2104.05938", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2309.02105", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2108.13629", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2405.06669", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2305.17529", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f3e9fba53e", "question": "summarizing a long meeting transcript into key points", "arxiv_id": "2007.15296", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2010.11731", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1902.08342", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2111.02194", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1210.3926", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1808.08858", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2408.13202", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1812.07805", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2607.05259", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2310.04865", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1609.06578", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1209.2352", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1511.09128", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2606.24188", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1712.03430", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2307.15920", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1804.08666", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2501.08974", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2203.01054", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1405.7519", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "2111.06070", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "d760cf91d5", "question": "aspect-based sentiment analysis of product reviews", "arxiv_id": "1401.6422", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2210.12217", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2207.05221", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2310.01798", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2006.04102", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2608.29307", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2609.32622", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2305.11334", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2503.08681", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2308.03188", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2305.11738", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2511.22173", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2308.00436", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2211.03318", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2610.04699", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2609.33037", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2605.27752", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2210.08726", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2608.26121", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2607.14552", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2503.08815", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "1811.08134", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2508.03682", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2012.00955", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2609.33179", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b6389679c7", "question": "letting a language model check and fix its own answers", "arxiv_id": "2607.08028", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2406.09242", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2011.14246", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2205.15126", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1102.1580", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1704.06942", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2109.12112", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2303.08060", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1905.13521", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1208.4692", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2410.11642", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2103.04931", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2010.11523", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2005.11335", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2404.13150", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1704.07075", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1704.07069", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2305.13206", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2005.07156", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "2111.13770", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "a7be4c7a6a", "question": "Monte Carlo tree search for game-playing agents", "arxiv_id": "1904.03646", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2407.03956", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2505.16135", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2309.13044", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2304.01771", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2402.11291", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2511.10436", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "1112.0631", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "1812.06778", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "1108.3850", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2502.16906", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2409.10502", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2609.14473", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2407.14790", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2006.06343", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2306.12255", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "1910.06636", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2406.12172", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2506.04821", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2506.08294", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "b1f8394daf", "question": "getting a model to solve logic puzzles step by step", "arxiv_id": "2110.00558", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2103.03798", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2102.03529", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "1911.02065", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "1903.03182", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2002.07019", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "1412.5980", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "1811.00796", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2312.14188", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2403.04017", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2305.08676", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "1807.08204", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2108.10821", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2601.18944", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2602.18767", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "ab6c54ba28", "question": "automated theorem proving with neural guidance", "arxiv_id": "2502.17840", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2410.01702", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1607.03366", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1908.04293", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2403.10187", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2310.17923", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2009.09813", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2303.10195", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2205.08189", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2606.30474", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2206.00432", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1810.07967", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2510.12866", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1907.06053", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2412.04052", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1910.00343", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2009.01439", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "1904.02530", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2203.10498", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2205.12992", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2404.15001", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2106.01866", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2402.16836", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2209.03511", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2503.08358", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "f83658ab43", "question": "teaching a robot arm to grasp objects it has never seen", "arxiv_id": "2012.13620", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2511.06465", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "1903.01390", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2011.01387", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2504.15414", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2212.07740", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2504.06585", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2404.02887", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2609.15770", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2204.04340", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2604.11090", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2409.17992", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2104.09771", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2204.03897", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2411.02189", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2509.06342", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6faaee2666", "question": "sim-to-real transfer for legged locomotion", "arxiv_id": "2502.09436", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2409.03166", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2111.07447", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2602.19184", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2303.00423", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2310.17596", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2110.04633", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2207.03395", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2210.10899", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2108.03298", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2303.14188", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "1710.08789", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2203.14741", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2107.01995", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2312.15346", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2212.04359", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2305.09551", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2103.17098", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2104.08631", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2109.14078", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2312.02419", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2407.21244", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2006.09107", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e39b4507a5", "question": "robot learning from a few human demonstrations", "arxiv_id": "2203.00251", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2507.12440", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2410.05191", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2603.09542", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2311.01378", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2609.38078", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2511.02239", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2508.13073", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2511.17199", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2410.11758", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2409.12514", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2508.07626", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2603.10158", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2605.30280", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2610.20223", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2608.05738", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2507.23682", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2411.19650", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2507.10672", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2505.08548", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2603.00926", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "bb97fcc291", "question": "vision-language-action models for robot manipulation", "arxiv_id": "2509.11417", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "0807.3917", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1407.5483", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1606.00737", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1307.7495", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1312.5990", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "2507.19695", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1311.4941", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1301.6150", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1611.04203", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1801.02860", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "2506.11535", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1412.4261", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1001.2545", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1002.3521", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1912.08995", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "2311.02625", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1805.09378", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1307.7223", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1204.6106", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1601.04967", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "00eed724ed", "question": "polar codes for channel coding", "arxiv_id": "1201.1462", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1211.2487", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1411.6685", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1910.12678", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1301.7515", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "0809.4325", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "2408.01286", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "2304.11881", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "2111.10570", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1412.0929", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1411.6791", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1905.03089", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1604.07182", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "cs/0611075", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1008.0053", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1808.01021", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "2410.23424", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "2405.03045", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1403.5871", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1305.0866", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1410.1901", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "0907.4743", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "e06bef77df", "question": "keeping a wireless network efficient when many devices share the channel", "arxiv_id": "1805.00428", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1812.03210", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1609.00653", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "0908.1090", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1207.1098", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "0911.5667", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "0809.5022", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1408.2626", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1208.3212", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1008.0420", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1209.2507", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "2002.06284", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "0806.1089", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1801.02741", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "cs/9910018", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1707.07218", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "0810.1513", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "2012.14996", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "3df925b6df", "question": "TCP congestion control on lossy links", "arxiv_id": "1411.3742", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1112.1038", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2101.04898", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2407.12069", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1703.00380", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2403.18144", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1908.10558", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2310.04145", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2302.09483", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1402.3125", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1610.05820", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2506.00201", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2609.07641", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2106.09779", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2506.06486", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "1312.5225", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2507.04771", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2210.08911", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2508.18671", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2408.00030", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2004.07568", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2502.12976", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2601.15595", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2402.09316", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2508.15127", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2962993377", "question": "training models without leaking individual people's records", "arxiv_id": "2503.06732", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1901.09963", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2011.10867", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1805.07894", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2009.03728", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1805.06605", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2212.05630", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1712.09196", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1911.09665", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1611.01236", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1909.07558", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1610.04563", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2008.04094", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1911.11219", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1705.08378", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1904.02884", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2003.08937", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2010.09633", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1911.05268", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2103.07595", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1901.10513", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2306.00353", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "2107.11630", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "496695b1e0", "question": "adversarial examples defense for image classifiers", "arxiv_id": "1907.05587", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2009.09560", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "1812.02766", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2310.08571", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2104.10706", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2609.37972", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2406.18540", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2310.01959", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2206.08451", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "1805.02628", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2508.21654", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2206.14157", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2204.11022", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2502.15567", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "1806.00054", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2404.00108", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "1207f9dd28", "question": "stealing a machine learning model by querying its API", "arxiv_id": "2005.05823", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2503.22512", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2211.12104", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2608.13292", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2404.11595", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2407.08958", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2405.01466", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2601.18044", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2506.13186", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2509.16701", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2312.15698", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2607.06748", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2507.03659", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2509.01947", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2606.22647", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2610.15894", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2403.00448", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2401.07994", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2506.23100", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2304.07840", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "1603.03165", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "9845e10eb4", "question": "automated program repair with large language models", "arxiv_id": "2405.08848", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "1803.01307", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2506.23281", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "1201.4719", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2507.21318", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2109.02245", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2212.09004", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2307.08885", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2105.12787", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2304.02103", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "1906.00307", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2503.20332", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2004.14375", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "1403.4813", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2012.10662", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2507.22065", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2112.00858", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2208.11088", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2209.06615", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2510.07834", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2401.06653", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2308.12267", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "2df15c1057", "question": "finding bugs by throwing random inputs at programs", "arxiv_id": "2112.05567", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1812.04407", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2209.13426", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2107.12455", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1110.0026", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1808.06414", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2310.20453", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2209.04589", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2002.00741", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2410.21487", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2111.03340", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1909.04276", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1706.06716", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2308.09966", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2411.01843", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1608.00147", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2109.02398", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2005.04456", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2206.01894", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2112.06460", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2202.02698", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "2305.00857", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "009174d8e1", "question": "suggesting items a user will like from their past clicks", "arxiv_id": "1611.01974", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2304.08158", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2312.10325", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2308.02925", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2408.05606", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2108.07505", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2207.07483", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2105.00522", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2407.21191", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2407.19239", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2605.07125", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2601.03479", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2309.10435", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2602.23471", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2307.14450", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2412.07585", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2208.03895", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2312.06165", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "2c7bbb3378", "question": "sequential recommendation with transformer models", "arxiv_id": "2205.00265", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2411.17157", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2006.13883", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2111.01400", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2602.17850", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2601.06092", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2607.04547", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2506.04419", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2603.20211", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2605.07896", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2601.12589", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2606.19286", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2609.28990", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2309.05680", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2602.04017", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2302.00397", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2605.23958", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2507.05030", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2607.02313", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2604.13381", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "1905.10700", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "e54c9a9a03", "question": "studying how people use chatbots in everyday work", "arxiv_id": "2512.12413", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2609.19537", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1001.0236", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1412.2437", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1708.04215", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1302.2551", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1806.09285", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "0910.0553", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1705.09058", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2405.12876", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1401.6267", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1303.6659", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2310.14713", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1401.3670", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2503.03642", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2012.14079", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2010.02583", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2005.10800", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "0905.4444", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "2004.02437", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "6710f919ae", "question": "approximation algorithms for the traveling salesman problem", "arxiv_id": "1405.1781", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2212.02745", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2211.03152", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1903.12238", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2507.06530", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2609.04452", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2602.12783", "grade": 2, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2112.08844", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2606.23176", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2610.07647", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1911.10876", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2310.03518", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2402.12786", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2504.03302", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1809.00388", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2310.16746", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1801.09746", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2412.05101", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2112.06743", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1908.02914", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2408.04029", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1810.12566", "grade": 1, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "2410.06348", "grade": 0, "labeller": "claude-haiku"}
+{"question_id": "de9fbeb089", "question": "turning spoken words into text in noisy rooms", "arxiv_id": "1807.08089", "grade": 1, "labeller": "claude-haiku"}

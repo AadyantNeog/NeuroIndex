@@ -1,0 +1,126 @@
+{
+  "config": {
+    "papers": 500000,
+    "pool_depth": 10
+  },
+  "results": {
+    "labels_by": {
+      "claude-haiku": 1854,
+      "human": 50
+    },
+    "questions_without_a_relevant_paper": 0,
+    "graded": {
+      "questions": 50,
+      "systems": {
+        "bm25": {
+          "nDCG@10": 0.7637,
+          "MRR@10": 0.9333
+        },
+        "dense": {
+          "nDCG@10": 0.8243,
+          "MRR@10": 0.99
+        },
+        "hybrid": {
+          "nDCG@10": 0.8589,
+          "MRR@10": 1.0
+        },
+        "reranked": {
+          "nDCG@10": 0.8807,
+          "MRR@10": 1.0
+        }
+      },
+      "ndcg10_change": {
+        "dense vs bm25": {
+          "diff": 0.06051973367909175,
+          "low": 0.01246972529617137,
+          "high": 0.11216912018114363,
+          "significant": true
+        },
+        "hybrid vs bm25": {
+          "diff": 0.09512563182061323,
+          "low": 0.0532493430832968,
+          "high": 0.14146386118744828,
+          "significant": true
+        },
+        "hybrid vs dense": {
+          "diff": 0.03460589814152149,
+          "low": 0.01482848676197558,
+          "high": 0.054969324446553856,
+          "significant": true
+        },
+        "reranked vs hybrid": {
+          "diff": 0.021780123622607873,
+          "low": 0.007128450046571869,
+          "high": 0.03614535747080548,
+          "significant": true
+        }
+      }
+    },
+    "strict": {
+      "questions": 50,
+      "systems": {
+        "bm25": {
+          "nDCG@10": 0.6263,
+          "MRR@10": 0.8533
+        },
+        "dense": {
+          "nDCG@10": 0.6945,
+          "MRR@10": 0.8667
+        },
+        "hybrid": {
+          "nDCG@10": 0.7459,
+          "MRR@10": 0.899
+        },
+        "reranked": {
+          "nDCG@10": 0.7821,
+          "MRR@10": 0.914
+        }
+      },
+      "ndcg10_change": {
+        "dense vs bm25": {
+          "diff": 0.06821862277656714,
+          "low": -0.00102985119034069,
+          "high": 0.13711233496606753,
+          "significant": false
+        },
+        "hybrid vs bm25": {
+          "diff": 0.11965521537484157,
+          "low": 0.061919866698737176,
+          "high": 0.17848706650795285,
+          "significant": true
+        },
+        "hybrid vs dense": {
+          "diff": 0.051436592598274454,
+          "low": 0.017021741891400783,
+          "high": 0.08716737976717323,
+          "significant": true
+        },
+        "reranked vs hybrid": {
+          "diff": 0.036194472732586386,
+          "low": 0.010284941312805315,
+          "high": 0.06197872730776136,
+          "significant": true
+        }
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T06:16:18+00:00",
+    "commit": "e7facfc396034a4bd9565d888e83c720542cbba3",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

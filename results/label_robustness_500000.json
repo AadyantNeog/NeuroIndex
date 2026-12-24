@@ -1,0 +1,60 @@
+{
+  "config": {
+    "draws": 500
+  },
+  "results": {
+    "pairs_judged_by_both": 50,
+    "directly_relevant_or_not": {
+      "agreement": 0.7,
+      "kappa": 0.34
+    },
+    "partly_or_better": {
+      "agreement": 0.62,
+      "kappa": 0.05
+    },
+    "human_and_model_grades": {
+      "human 0, model 0": 2,
+      "human 0, model 1": 1,
+      "human 0, model 2": 1,
+      "human 1, model 0": 13,
+      "human 1, model 1": 10,
+      "human 1, model 2": 3,
+      "human 2, model 0": 4,
+      "human 2, model 1": 7,
+      "human 2, model 2": 9
+    },
+    "redrawn_labels": {
+      "hybrid vs bm25": {
+        "share_of_draws_with_the_same_winner": 0.844,
+        "median_change": 0.0164
+      },
+      "hybrid vs dense": {
+        "share_of_draws_with_the_same_winner": 0.718,
+        "median_change": 0.0064
+      },
+      "reranked vs hybrid": {
+        "share_of_draws_with_the_same_winner": 0.686,
+        "median_change": 0.0054
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T06:18:01+00:00",
+    "commit": "e7facfc396034a4bd9565d888e83c720542cbba3",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

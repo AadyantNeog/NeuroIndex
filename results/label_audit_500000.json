@@ -1,0 +1,259 @@
+{
+ "note": "Random 40 of 1017 pairs, graded by Claude Opus before it saw the Claude Haiku grades, from the title and first 560 characters of the abstract. Both are AI models; this is not a human check.",
+ "agreement_and_kappa": {
+  "exact": [
+   0.825,
+   0.73
+  ],
+  "relevant_or_not": [
+   0.925,
+   0.85
+  ],
+  "partly_or_better": [
+   0.9,
+   0.72
+  ]
+ },
+ "pairs": [
+  {
+   "question_id": "d69c99be84",
+   "arxiv_id": "2403.02325",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "6f32d0f5db",
+   "arxiv_id": "2205.08475",
+   "opus": 0,
+   "haiku": 1
+  },
+  {
+   "question_id": "16ac231f99",
+   "arxiv_id": "1908.02486",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "e06bef77df",
+   "arxiv_id": "2405.03045",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "adee9553dd",
+   "arxiv_id": "2007.01282",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bd8ddfc2ae",
+   "arxiv_id": "2211.12479",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "6faaee2666",
+   "arxiv_id": "2502.09436",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "3b6b2e694e",
+   "arxiv_id": "2202.09002",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bd8ddfc2ae",
+   "arxiv_id": "2311.07871",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "e54c9a9a03",
+   "arxiv_id": "2512.12413",
+   "opus": 1,
+   "haiku": 2
+  },
+  {
+   "question_id": "f3e9fba53e",
+   "arxiv_id": "2104.12324",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bf60957313",
+   "arxiv_id": "2408.03290",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bb97fcc291",
+   "arxiv_id": "2609.38078",
+   "opus": 1,
+   "haiku": 2
+  },
+  {
+   "question_id": "e06bef77df",
+   "arxiv_id": "1411.6791",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "bd8ddfc2ae",
+   "arxiv_id": "2401.11724",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "de9fbeb089",
+   "arxiv_id": "2402.12786",
+   "opus": 0,
+   "haiku": 1
+  },
+  {
+   "question_id": "00eed724ed",
+   "arxiv_id": "1002.3521",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "c666405a1f",
+   "arxiv_id": "2305.06179",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "f83658ab43",
+   "arxiv_id": "2205.12992",
+   "opus": 0,
+   "haiku": 1
+  },
+  {
+   "question_id": "a697652285",
+   "arxiv_id": "2512.01427",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "bd8ddfc2ae",
+   "arxiv_id": "1706.03466",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "bf60957313",
+   "arxiv_id": "2605.15916",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "00eed724ed",
+   "arxiv_id": "1312.5990",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "b62a941fe8",
+   "arxiv_id": "2411.11761",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "16bf08995b",
+   "arxiv_id": "2508.06533",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "022ae37a69",
+   "arxiv_id": "1609.05152",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "4074a3b58b",
+   "arxiv_id": "2103.16844",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "a7be4c7a6a",
+   "arxiv_id": "2205.15126",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "76f7858d18",
+   "arxiv_id": "2103.14212",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "016871b4ac",
+   "arxiv_id": "2008.07204",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "d69c99be84",
+   "arxiv_id": "2610.22610",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "3df925b6df",
+   "arxiv_id": "1812.03210",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "e54c9a9a03",
+   "arxiv_id": "2601.12589",
+   "opus": 0,
+   "haiku": 1
+  },
+  {
+   "question_id": "2df15c1057",
+   "arxiv_id": "2209.06615",
+   "opus": 1,
+   "haiku": 1
+  },
+  {
+   "question_id": "adee9553dd",
+   "arxiv_id": "1911.03868",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bfe592da30",
+   "arxiv_id": "2111.12545",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "4074a3b58b",
+   "arxiv_id": "2112.13642",
+   "opus": 2,
+   "haiku": 1
+  },
+  {
+   "question_id": "4074a3b58b",
+   "arxiv_id": "2106.05945",
+   "opus": 2,
+   "haiku": 2
+  },
+  {
+   "question_id": "bfe592da30",
+   "arxiv_id": "2201.06938",
+   "opus": 0,
+   "haiku": 0
+  },
+  {
+   "question_id": "adee9553dd",
+   "arxiv_id": "2406.14277",
+   "opus": 2,
+   "haiku": 2
+  }
+ ]
+}

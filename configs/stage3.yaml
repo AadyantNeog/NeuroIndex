@@ -1,0 +1,9 @@
+# Chosen on dev splits by scripts/compression.py dev. Do not edit by hand.
+shortlist_multiplier:
+  float32: 1
+  int8: 1
+  int8 + float32: 2
+  binary: 1
+  binary + bits: 2
+  binary + int8: 4
+  binary + float32: 4

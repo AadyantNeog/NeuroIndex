@@ -4,20 +4,31 @@ Hybrid search over 500,000 arXiv computer science and ML abstracts with a fine-t
 answers that cite a paper for every sentence, and a checker that flags sentences their sources may
 not support. Built stage by stage, with every stage measured.
 
+![The web demo. A question about batch normalization is answered in five sentences, and one is flagged because its source credits weight normalization instead.](docs/demo.jpg)
+
+*The answer writer credited batch normalization with a benefit its source claims for weight
+normalization. The checker caught it. This question was picked from the test set to show a catch; see the
+results for how often the checker misses.*
+
 **Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
 terminal. Stage 4 (cited answers and claim checking) works end to end: sentences their source may not
-support are flagged with a reason. The checker still misses some mistakes: see below. Stage 3 (compression) comes later. The arXiv
+support are flagged with a reason. The checker still misses some mistakes: see below. The web demo from
+stage 6 runs locally. Stage 5 (live updates) is still to come. Stage 3 (compression) comes later. The arXiv
 question set and the answer labels were made by AI models, not by hand.
 
 ## Try it
 
 ```
-uv run python scripts/search.py                      # type questions one after another
+uv run python scripts/serve.py                       # web demo at http://127.0.0.1:8321
+uv run python scripts/search.py                      # or in the terminal: search only
 uv run python scripts/search.py "polar code decoding"
 uv run python scripts/ask.py "how do polar codes reduce decoding latency"
 ```
 
-`ask.py` needs [Ollama](https://ollama.com) running with `qwen3.5:4b`.
+The web demo shows papers first, then the answer, then each check as it finishes. It is reachable only from
+your own computer and loads nothing from the internet.
+
+`serve.py` and `ask.py` need [Ollama](https://ollama.com) running with `qwen3.5:4b`.
 
 Each result shows where keyword search and meaning-based search ranked it, and its position before
 reranking. This needs the data and the trained reranker from the steps under Reproduce; add

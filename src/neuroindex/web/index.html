@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>NeuroIndex paper search</title>
+<meta name="viewport" content="width=device-width">
+<style>
+:root{color-scheme:light dark;
+  --band:light-dark(#0b1f4b,#060d1f);--bg:light-dark(#f4f5f7,#0b1428);--panel:light-dark(#fff,#111d38);
+  --ink:light-dark(#111a2e,#e8ecf5);--soft:light-dark(#4d5872,#a5b0c9);--line:light-dark(#d9dde6,#263456);
+  --flag:light-dark(#c00a4e,#ff6fa3);--wash:light-dark(#fde8f0,#3a1230);--link:light-dark(#1b47b8,#9dbbff)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(4vw,16px)}
+header{background:var(--band);color:#fff;padding-block:clamp(24px,4vw,44px)}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:0 0 6px;font-weight:700}
+header p{margin:0 0 20px;color:#c9d4ee;max-width:62ch}
+form{display:flex;flex-wrap:wrap;gap:10px}
+input[type=text]{flex:1 1 320px;height:50px;padding:0 16px;font:inherit;font-size:17px;color:#111a2e;background:#fff;border:0;border-radius:6px}
+button{font:inherit;cursor:pointer;border:0;border-radius:6px}
+#go{height:50px;padding:0 26px;font-weight:600;color:#fff;background:#d10f5a}
+#go:hover{background:#b30a4b}
+label{display:flex;align-items:center;gap:8px;min-height:44px}
+label input{width:18px;height:18px;accent-color:#d10f5a}
+.try{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;color:#c9d4ee}
+.try button{background:none;color:#fff;text-decoration:underline;text-underline-offset:3px;padding:10px 0;text-align:left}
+:focus-visible{outline:3px solid #ff8fb8;outline-offset:2px}
+main{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px clamp(24px,3vw,44px);padding-block:22px 56px;align-items:start}
+main.search{grid-template-columns:minmax(0,1fr)}
+h2{font-size:20px;margin:0 0 4px}
+.note{color:var(--soft);font-size:14px;margin:0 0 16px}
+[hidden]{display:none!important}
+#sentences{list-style:none;margin:0;padding:0}
+#sentences li{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-bottom:10px}
+#sentences li.flag{background:var(--wash);border-color:var(--flag)}
+#sentences p{margin:0;font-size:17px}
+.cite{background:none;color:var(--link);padding:2px 4px;font-size:15px;text-decoration:underline;text-underline-offset:3px}
+.state{display:block;font-size:14px;color:var(--soft);margin-top:6px}
+.flag .state{color:var(--flag);font-weight:600}
+#sentences .why{font-size:15px;color:var(--soft);margin-top:4px}
+#papers{list-style:none;margin:0;padding:0}
+#papers li{border-top:1px solid var(--line);padding:14px 6px;scroll-margin-top:16px}
+#papers li.hit{background:var(--wash)}
+#papers a{color:var(--link);font-weight:600;text-underline-offset:3px}
+.meta{font-size:14px;color:var(--soft);margin-top:4px}
+summary{cursor:pointer;font-size:14px;color:var(--link);padding:6px 0;width:max-content}
+details p{margin:4px 0 0;font-size:15px}
+.times{display:flex;flex-wrap:wrap;gap:6px 30px;margin:10px 0 0}
+.times div{display:flex;flex-direction:column-reverse}
+.times dt{font-size:14px;color:var(--soft)}
+.times dd{margin:0;font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
+#status{min-height:1.55em;margin:22px 0 0;color:var(--soft)}
+#status.bad{color:var(--flag);font-weight:600}
+@media(max-width:820px){main{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>NeuroIndex</h1>
+  <p>Ask about computer science and machine learning. Answers cite arXiv abstracts, and each sentence is checked against the papers it cites.</p>
+  <form id="form">
+    <input type="text" id="question" name="question" maxlength="300" required aria-label="Your question" placeholder="Ask a question or name a topic" autocomplete="off">
+    <button id="go">Ask</button>
+    <label><input type="checkbox" id="only">Search only</label>
+  </form>
+  <div class="try"><span>Try:</span>
+    <button type="button">How does batch normalization speed up training?</button>
+    <button type="button">why language models invent facts</button>
+    <button type="button">best chocolate cake recipe</button>
+  </div>
+</div></header>
+
+<div class="wrap">
+  <p id="status" role="status">{{papers}} papers, searched on this computer.</p>
+  <dl class="times" id="times"></dl>
+  <main id="results" hidden>
+    <section id="answer">
+      <h2 id="heading">Answer</h2>
+      <p class="note" id="note"></p>
+      <ol id="sentences"></ol>
+    </section>
+    <section>
+      <h2>Papers</h2>
+      <p class="note" id="papernote"></p>
+      <ol id="papers"></ol>
+    </section>
+  </main>
+</div>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+const USED = 6;  // papers the answer is written from
+const VERDICT = {
+  supported: ['', 'No issue found'],
+  contradicted: ['flag', 'Check this: its source may say something different'],
+  not_enough: ['flag', 'Check this: its source may not say all of this'],
+  no_citation: ['flag', 'Check this: no source given'],
+  unchecked: ['flag', 'Not checked: the checker did not respond'],
+};
+let running = null;
+
+// Titles, abstracts and model output are always inserted as text, never as HTML.
+function add(parent, tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (cls) node.className = cls;
+  parent.append(node);
+  return node;
+}
+function say(text, bad) { $('status').textContent = text; $('status').classList.toggle('bad', !!bad); }
+function time(name, ms) {
+  const row = add($('times'), 'div');
+  add(row, 'dt', name);
+  add(row, 'dd', ms < 1000 ? `${Math.max(1, Math.round(ms))} ms` : `${(ms / 1000).toFixed(1)} s`);
+}
+function showPapers(papers, onlySearch) {
+  $('papernote').textContent = onlySearch ? 'Best matches first.' : `The answer uses only the first ${USED}.`;
+  papers.forEach((p, i) => {
+    const item = add($('papers'), 'li');
+    item.id = `paper-${i + 1}`;
+    const line = add(item, 'div', `${i + 1}. `);
+    const link = add(line, 'a', p.title);
+    link.href = p.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
+    const place = r => r ? `#${r}` : 'not in top 100';
+    add(item, 'div', `${p.categories.split(' ')[0]} · keyword ${place(p.bm25_rank)} · meaning ${place(p.dense_rank)} · before reranking #${p.search_rank}`, 'meta');
+    const more = add(item, 'details');
+    add(more, 'summary', 'Abstract');
+    add(more, 'p', p.abstract);
+  });
+}
+function point(number) {
+  document.querySelectorAll('#papers .hit').forEach(n => n.classList.remove('hit'));
+  const paper = $(`paper-${number}`);
+  paper.classList.add('hit');
+  paper.scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+function showAnswer(event) {
+  if (!event.answerable) {
+    $('heading').textContent = 'No answer';
+    $('note').textContent = 'The papers found do not answer this question. The closest matches are listed under Papers.';
+    return;
+  }
+  $('note').textContent = 'Checks are automatic. They miss some mistakes and flag some sentences that are fine.';
+  event.sentences.forEach((s, i) => {
+    const item = add($('sentences'), 'li');
+    item.id = `sentence-${i}`;
+    const text = add(item, 'p', s.text + ' ');
+    s.sources.forEach(n => {
+      const cite = add(text, 'button', `[${n}]`, 'cite');
+      cite.type = 'button';
+      cite.setAttribute('aria-label', `Show paper ${n}`);
+      cite.onclick = () => point(n);
+    });
+    add(item, 'span', 'Checking…', 'state');
+  });
+}
+function showCheck(event) {
+  const item = $(`sentence-${event.index}`);
+  const [cls, label] = VERDICT[event.verdict] || VERDICT.unchecked;
+  if (cls) item.classList.add(cls);
+  item.querySelector('.state').textContent = label;
+  if (event.reason) add(item, 'p', event.reason, 'why');
+}
+async function ask(question, onlySearch) {
+  running?.abort();
+  const mine = running = new AbortController();
+  for (const id of ['sentences', 'papers', 'times', 'note']) $(id).textContent = '';
+  $('heading').textContent = 'Answer';
+  $('results').hidden = true;
+  $('results').classList.toggle('search', onlySearch);
+  $('answer').hidden = onlySearch;
+  say('Searching…');
+  let finished = false, waiting = 0;
+  const handle = event => {
+    if (event.type === 'papers') {
+      $('results').hidden = false;
+      showPapers(event.papers, onlySearch);
+      time('Search', event.times.total - (event.times.rerank || 0));
+      time('Rerank', event.times.rerank || 0);
+      say(onlySearch ? `Found in ${Math.round(event.times.total)} ms.` : 'Writing an answer from these papers…');
+      $('note').textContent = onlySearch ? '' : 'Writing…';
+    } else if (event.type === 'answer') {
+      showAnswer(event);
+      time('Write', event.seconds * 1000);
+      waiting = event.sentences.length;
+      say(event.answerable ? `Checking ${waiting} sentences…` : 'The papers found do not answer this question.');
+    } else if (event.type === 'check') {
+      showCheck(event);
+      waiting -= 1;
+      if (waiting) say(`Checking ${waiting} more…`);
+    } else if (event.type === 'done') {
+      finished = true;
+      const total = $('sentences').children.length;
+      if (total) {
+        time('Check', event.check_seconds * 1000);
+        const flagged = document.querySelectorAll('#sentences .flag').length;
+        say(flagged ? `${flagged} of ${total} sentences ${flagged === 1 ? 'needs' : 'need'} a closer look.` : `No issues found in ${total} sentences.`);
+      }
+    } else if (event.type === 'error') {
+      finished = true;
+      $('note').textContent = '';
+      $('heading').textContent = 'No answer';
+      say(event.message, true);
+    }
+  };
+  try {
+    const reply = await fetch('/api/ask', {method: 'POST', signal: mine.signal,
+      headers: {'Content-Type': 'application/json'}, body: JSON.stringify({question, answer: !onlySearch})});
+    if (!reply.ok) throw new Error(`The server replied ${reply.status}.`);
+    const reader = reply.body.pipeThrough(new TextDecoderStream()).getReader();
+    let rest = '';
+    for (;;) {
+      const {value, done} = await reader.read();
+      if (done) break;
+      const lines = (rest + value).split('\n');
+      rest = lines.pop();
+      if (mine === running) lines.filter(Boolean).forEach(line => handle(JSON.parse(line)));
+    }
+    if (!finished) throw new Error('The connection ended early.');
+  } catch (error) {
+    if (error.name === 'AbortError' || mine !== running) return;
+    document.querySelectorAll('#sentences .state').forEach((s, i) => {
+      if (s.textContent === 'Checking…') showCheck({index: i, verdict: 'unchecked'});
+    });
+    say(`${error.message} Is scripts/serve.py still running?`, true);
+  }
+}
+$('form').onsubmit = event => {
+  event.preventDefault();
+  const question = $('question').value.trim();
+  if (question) ask(question, $('only').checked);
+};
+document.querySelectorAll('.try button').forEach(button => button.onclick = () => {
+  $('question').value = button.textContent;
+  ask(button.textContent, $('only').checked);
+});
+}
+</script>
+</body>
+</html>

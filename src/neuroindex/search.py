@@ -48,7 +48,8 @@ class SearchEngine:
                  weight: float | None = 2.0, db: Path = ROOT / "data" / "arxiv.sqlite") -> None:
         self.engine, self.reranker = engine, reranker
         self.depth, self.weight = depth, weight
-        self.db = sqlite3.connect(db)
+        # The web app calls from worker threads, one at a time.
+        self.db = sqlite3.connect(db, check_same_thread=False)
 
     @classmethod
     def load(cls, size: int = 500_000, rerank: bool = True) -> SearchEngine:

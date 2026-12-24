@@ -6,6 +6,8 @@
   python scripts/label.py export 10000 DIR     # write unlabelled pairs as batches for a model
   python scripts/label.py import DIR LABELLER  # read its grades back, recorded under its name
 
+Add --rerank to include the full system with its reranker among the systems compared.
+
 Write one question per line in eval_sets/arxiv_questions.txt *before* looking at any search
 results, otherwise the questions drift towards what the system already does well.
 
@@ -27,6 +29,9 @@ import textwrap
 from collections import Counter
 from pathlib import Path
 
+import numpy as np
+import yaml
+
 from neuroindex.evaluation.metrics import paired_bootstrap, per_query
 from neuroindex.evaluation.record import save
 
@@ -35,6 +40,7 @@ QUESTIONS = ROOT / "eval_sets" / "arxiv_questions.txt"
 LABELS = ROOT / "eval_sets" / "arxiv_labels.jsonl"
 POOL = 10
 HUMAN = "human"
+RERANK = "--rerank" in sys.argv  # also pool and score the full system with the reranker
 GRADES = {"0": "not relevant", "1": "partly: related, but does not answer it",
           "2": "relevant: directly addresses it"}
 
@@ -94,7 +100,22 @@ def papers(positions: list[int]) -> dict[int, tuple[str, str, str]]:
 def rank(size: int, questions: dict[str, str]):
     from neuroindex.retrieval.engine import Engine  # slow import, only when needed
     # Exact search, so labels and scores do not depend on index settings.
-    return Engine(size, search_on="cpu").rank_all(list(questions.values()), POOL)
+    engine, texts = Engine(size, search_on="cpu"), list(questions.values())
+    if not RERANK:
+        return engine.rank_all(texts, POOL)
+    from neuroindex.search import SearchEngine
+    config = yaml.safe_load((ROOT / "configs" / "stage2.yaml").read_text())
+    ranked = engine.rank_all(texts, max(POOL, config["depth"]))
+    from neuroindex.rerank.cross_encoder import CrossEncoder, blend
+    model = CrossEncoder(ROOT / "data" / "models" / config["model"])
+    fetch = SearchEngine(engine, None)._papers
+    after = []
+    for text, found in zip(texts, ranked["hybrid"]):
+        info = fetch(found.tolist())
+        scores = model.score([text] * len(found), [info[d][3] for d in found.tolist()])
+        after.append(blend(found[None, :], scores[None, :], config["depth"], config["weight"])[0])
+    return {**{name: found[:, :POOL] for name, found in ranked.items()},
+            "reranked": np.array(after)[:, :POOL]}
 
 
 def unlabelled(size: int) -> list[tuple[str, str, str, str, str]]:
@@ -170,7 +191,9 @@ def import_grades(folder: Path, labeller: str) -> None:
 
 def summarise(qrels: dict[str, dict[str, int]], runs: dict[str, dict]) -> dict:
     scores = {system: per_query(qrels, {q: run[q] for q in qrels}) for system, run in runs.items()}
-    pairs = (("bm25", "dense"), ("bm25", "hybrid"), ("dense", "hybrid"))
+    pairs = [("bm25", "dense"), ("bm25", "hybrid"), ("dense", "hybrid")]
+    if "reranked" in runs:
+        pairs.append(("hybrid", "reranked"))
     return {
         "questions": len(qrels),
         "systems": {s: {m: round(float(v[m].mean()), 4) for m in ("nDCG@10", "MRR@10")}
@@ -235,12 +258,12 @@ def score(size: int) -> None:
               "questions_without_a_relevant_paper": no_answer,
               "graded": summarise(qrels, runs),
               "strict": summarise({q: docs for q, docs in strict.items() if docs}, runs)}
-    save(f"arxiv_questions_{size}", {"papers": size, "pool_depth": POOL}, result)
+    save(f"arxiv_questions_{size}{'_reranked' if RERANK else ''}", {"papers": size, "pool_depth": POOL}, result)
     print(json.dumps(result, indent=2))
 
 
 if __name__ == "__main__":
-    command, *args = sys.argv[1:]
+    command, *args = (a for a in sys.argv[1:] if a != "--rerank")
     if command == "import":
         import_grades(Path(args[0]), args[1])
     elif command == "export":

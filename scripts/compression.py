@@ -2,6 +2,7 @@
 
   python scripts/compression.py dev     # how long a shortlist does rescoring need? dev splits
   python scripts/compression.py test    # quality on the benchmark test splits, read once
+  python scripts/compression.py sweep   # longer shortlists at 500,000 papers
   python scripts/compression.py scale   # recall, memory and speed at 500,000 arXiv papers
 """
 
@@ -124,5 +125,32 @@ def scale() -> None:
                                "machine_before": machine_before}, results)
 
 
+def sweep() -> None:
+    """The dev splits have at most 64,000 papers. Does their shortlist length suit 500,000?"""
+    machine_before = require_quiet()
+    folder = ROOT / "data" / "compressed"
+    vectors = np.load(folder / "float32_500000.npy", mmap_mode="r")
+    codes = np.load(folder / "int8_500000.npy", mmap_mode="r")
+    queries = Encoder().queries(query_texts()[:400])
+    exact = CompressedRetriever(METHODS[0], vectors)
+    truth = exact.search_vectors(queries, DEPTH)[0]
+    del exact
+    retriever, results = CompressedRetriever(METHODS[5], vectors, int8_codes=codes), {}
+    for multiplier in (4, 10, 20, 40, 80):
+        retriever.multiplier, times, found = multiplier, [], []
+        for i, query in enumerate(queries):
+            began = time.perf_counter()
+            ids, _ = retriever.search_vectors(query[None, :], DEPTH)
+            if i >= 50:
+                times.append((time.perf_counter() - began) * 1000)
+            found.append(ids[0])
+        results[multiplier] = {"shortlist": multiplier * DEPTH, **{
+            f"recall@{k}": round(float(np.mean([len(set(a[:k].tolist()) & set(b[:k].tolist())) / k
+                                               for a, b in zip(truth, found)])), 4)
+            for k in (10, DEPTH)}, "ms": {k: round(v, 1) for k, v in latency_summary(times).items()}}
+        print(json.dumps(results[multiplier]), flush=True)
+    save("compression_sweep", {"method": METHODS[5].name, "machine_before": machine_before}, results)
+
+
 if __name__ == "__main__":
-    {"dev": dev, "test": test, "scale": scale}[sys.argv[1]]()
+    {"dev": dev, "test": test, "scale": scale, "sweep": sweep}[sys.argv[1]]()

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" role="img" aria-label="Memory against recall for compressed embeddings at 500,000 papers. The same numbers are in the README table." font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="920" height="480" fill="#ffffff"/>
+<text x="20.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Binary vectors need 32 times less memory, and rechecking a shortlist recovers the quality</text>
+<circle cx="26" cy="56" r="5" fill="#257de0"/>
+<text x="38.0" y="61.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Compressed vectors alone</text>
+<circle cx="232" cy="56" r="5" fill="#f47230"/>
+<text x="244.0" y="61.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Shortlist rechecked with better vectors</text>
+<text x="26.0" y="92.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Of the true top 10 papers, how many are found</text>
+<line x1="70" x2="420" y1="410" y2="410" stroke="#e4e4e4"/>
+<text x="62.0" y="414.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="70" x2="420" y1="340.0" y2="340.0" stroke="#e4e4e4"/>
+<text x="62.0" y="344.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">25%</text>
+<line x1="70" x2="420" y1="270.0" y2="270.0" stroke="#e4e4e4"/>
+<text x="62.0" y="274.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+<line x1="70" x2="420" y1="200.0" y2="200.0" stroke="#e4e4e4"/>
+<text x="62.0" y="204.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">75%</text>
+<line x1="70" x2="420" y1="130" y2="130" stroke="#e4e4e4"/>
+<text x="62.0" y="134.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<text x="103.5" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">24 MB</text>
+<text x="275.6" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">192 MB</text>
+<text x="390.3" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">768 MB</text>
+<text x="245.0" y="452.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Memory for 500,000 papers (log scale)</text>
+<circle cx="390.3" cy="130.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="398.3" y="118.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Full size 100%</text>
+<circle cx="275.6" cy="133.6" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="275.6" y="121.6" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">int8 99%</text>
+<circle cx="103.5" cy="308.6" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="116.5" y="313.6" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Binary 36%</text>
+<circle cx="103.5" cy="269.9" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="116.5" y="274.9" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Binary, exact query 50%</text>
+<circle cx="103.5" cy="149.0" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="116.5" y="163.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">400 rechecked 93%</text>
+<circle cx="103.5" cy="134.1" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="116.5" y="137.1" font-size="12" fill="#191919" text-anchor="start" font-weight="400">4,000 rechecked 99%</text>
+<text x="486.0" y="92.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">Of the true top 100 papers, how many are found</text>
+<line x1="530" x2="880" y1="410" y2="410" stroke="#e4e4e4"/>
+<text x="522.0" y="414.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0%</text>
+<line x1="530" x2="880" y1="340.0" y2="340.0" stroke="#e4e4e4"/>
+<text x="522.0" y="344.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">25%</text>
+<line x1="530" x2="880" y1="270.0" y2="270.0" stroke="#e4e4e4"/>
+<text x="522.0" y="274.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50%</text>
+<line x1="530" x2="880" y1="200.0" y2="200.0" stroke="#e4e4e4"/>
+<text x="522.0" y="204.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">75%</text>
+<line x1="530" x2="880" y1="130" y2="130" stroke="#e4e4e4"/>
+<text x="522.0" y="134.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">100%</text>
+<text x="563.5" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">24 MB</text>
+<text x="735.6" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">192 MB</text>
+<text x="850.3" y="430.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">768 MB</text>
+<text x="705.0" y="452.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">Memory for 500,000 papers (log scale)</text>
+<circle cx="850.3" cy="130.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="858.3" y="118.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">Full size 100%</text>
+<circle cx="735.6" cy="133.0" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="735.6" y="121.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="400">int8 99%</text>
+<circle cx="563.5" cy="294.6" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="576.5" y="299.6" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Binary 41%</text>
+<circle cx="563.5" cy="269.5" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="576.5" y="274.5" font-size="12" fill="#191919" text-anchor="start" font-weight="400">Binary, exact query 50%</text>
+<circle cx="563.5" cy="209.6" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="576.5" y="223.6" font-size="12" fill="#191919" text-anchor="start" font-weight="400">400 rechecked 72%</text>
+<circle cx="563.5" cy="140.3" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+<text x="576.5" y="143.3" font-size="12" fill="#191919" text-anchor="start" font-weight="400">4,000 rechecked 96%</text>
+</svg>

@@ -14,7 +14,7 @@ results for how often the checker misses.*
 terminal. Stage 4 (cited answers and claim checking) works end to end: sentences their source may not
 support are flagged with a reason. The checker still misses some mistakes: see below. The web demo from
 stage 6 runs locally, and papers can be added, edited and deleted while it runs (stage 5). Stage 3
-(compression) is still to come. The arXiv
+(compression) was done as a study. The arXiv
 question set and the answer labels were made by AI models, not by hand.
 
 ## Try it
@@ -244,6 +244,42 @@ Search alone stays inside the 50 ms target. Reranking takes about 18 ms on a bus
 200 ms on one that has gone idle, so a real user waits around a quarter of a second. The 5 s row
 uses 20 queries, so its p95 is rough.
 
+### Compression
+
+What do smaller vectors cost? int8 keeps one byte per number instead of four; binary keeps one bit. With
+**rechecking**, the small vectors pick a shortlist and more precise vectors, read from disk, put it in
+order.
+
+![Memory against recall. Binary vectors alone find 36% of the true top 10. With 4,000 papers rechecked they find 99%, in 24 MB instead of 768 MB.](docs/compression.svg)
+
+| At 500,000 papers | Memory | On disk | Finds true top 10 | Finds true top 100 | p95 |
+|---|---|---|---|---|---|
+| float32, exact | 768 MB | | 100% | 100% | 36 ms |
+| int8 | 192 MB | | 98.7% | 98.9% | 192 ms |
+| Binary | 24 MB | | 36.2% | 41.2% | 4 ms |
+| Binary, exact query against the bits | 24 MB | | 50.0% | 50.2% | 4 ms |
+| Binary, 400 rechecked with int8 | 24 MB | 192 MB | 93.2% | 71.6% | 4 ms |
+| **Binary, 4,000 rechecked with int8** | **24 MB** | 192 MB | **98.6%** | **96.3%** | **15 ms** |
+
+| nDCG@10 on test splits, hybrid search | SciFact | NFCorpus | LitSearch |
+|---|---|---|---|
+| float32 | 0.726 | 0.360 | 0.487 |
+| int8 | 0.726 | 0.360 | 0.489 |
+| Binary | 0.685 | 0.319 | 0.379 |
+| Binary, 400 rechecked with int8 | 0.727 | 0.357 | 0.475 [-0.023, -0.002] |
+
+- **32 times less memory for almost the same results,** and faster than the exact search it approximates.
+- **At 500,000 papers this is not needed:** 768 MB fits. For all 3.2 million arXiv papers it would be
+  about 155 MB instead of 5 GB, which matters on a laptop.
+- **Negative result:** int8 saves memory but not time. It was five times slower than float32 with the FAISS
+  build used here.
+- **A trap in tuning on small benchmarks:** a shortlist of 400 was as good as any on the dev splits, which
+  have at most 64,000 papers. At 500,000 it finds only 72% of the true top 100; 4,000 are needed.
+- **A trap in the metric:** with 400 rechecked, vector search alone scored the same as float32 on LitSearch,
+  but hybrid search lost 0.012. Merging uses the top 100, where binary had lost papers.
+
+The app still uses HNSW over full vectors: compression is a study here, not a change to the system.
+
 ### Live updates
 
 The main index never changes. New papers go into a small side index, deleted ones onto a hidden list, and
@@ -416,6 +452,8 @@ uv run python -m neuroindex.verify.synthetic --papers 1500   # checker training 
 uv run python scripts/verify_retrain.py train 13 14
 uv run python scripts/verify_fresh.py generate     # then edit, sheet, score
 uv run python scripts/verify_llm.py dev            # then confirm, test stepwise, double
+uv run python scripts/compression.py dev           # then test, scale, sweep
+uv run python scripts/compression_plot.py          # docs/compression.svg
 uv run python scripts/live_eval.py agree           # live updates against a full rebuild
 uv run python scripts/live_eval.py speed
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
@@ -473,6 +511,9 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
 - It judges whether the abstract backs the claim, not whether the claim is true.
 - The checker was trained on 690 pairs and tuned on 227, so small differences between recipes mean
   little.
+- The disk reads behind the compression timings came from files Windows had probably already cached in
+  memory, so a first search after start-up would be slower. Memory for all of arXiv is calculated, not
+  measured.
 - Folding the side index into the main one is not automated. Search is still inside its target at 50,000
   changed papers, but beyond that the index should be rebuilt.
 - Update speed was measured with copies of existing papers under new ids, because every downloaded paper

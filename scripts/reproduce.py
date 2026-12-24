@@ -41,6 +41,11 @@ STEPS: list[list[str]] = [
     ["scripts/rerank_parity.py", "parity"],
     ["scripts/rerank_parity.py", "timing"],
     ["scripts/latency_search.py"],
+    ["scripts/compression.py", "dev"],
+    ["scripts/compression.py", "test"],
+    ["scripts/compression.py", "scale"],
+    ["scripts/compression.py", "sweep"],
+    ["scripts/compression_plot.py"],
     ["scripts/live_eval.py", "agree"],
     ["scripts/live_eval.py", "speed"],
     ["scripts/verify_baseline.py"],
@@ -60,13 +65,15 @@ STEPS: list[list[str]] = [
 # A step is skipped when its output exists, because it refuses to overwrite it.
 SKIP_IF = {"neuroindex.ingest.arxiv": ROOT / "data" / "arxiv.sqlite",
            "scripts/rerank_test.py": ROOT / "results" / "rerank_test.json",
-           "scripts/verify_test.py": ROOT / "results" / "verify_test.json"}
+           "scripts/verify_test.py": ROOT / "results" / "verify_test.json",
+           "scripts/compression.py test": ROOT / "results" / "compression_test.json"}
 
 
 def main() -> None:
     for number, step in enumerate(STEPS, 1):
-        if step[-1] in SKIP_IF and SKIP_IF[step[-1]].exists():
-            print(f"[{number}/{len(STEPS)}] {step[-1]}: output exists, skipping")
+        key = " ".join(step[-2:]) if step[0] == "scripts/compression.py" else step[-1]
+        if key in SKIP_IF and SKIP_IF[key].exists():
+            print(f"[{number}/{len(STEPS)}] {key}: output exists, skipping")
             continue
         print(f"\n[{number}/{len(STEPS)}] {' '.join(step)}", flush=True)
         began = time.perf_counter()

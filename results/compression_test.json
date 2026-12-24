@@ -1,0 +1,458 @@
+{
+  "config": {
+    "float32": 1,
+    "int8": 1,
+    "int8 + float32": 2,
+    "binary": 1,
+    "binary + bits": 2,
+    "binary + int8": 4,
+    "binary + float32": 4
+  },
+  "results": {
+    "scifact": {
+      "float32": {
+        "dense": {
+          "ndcg10": 0.7118,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.726,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        }
+      },
+      "int8": {
+        "dense": {
+          "ndcg10": 0.7119,
+          "change": {
+            "diff": 0.00012046453465762497,
+            "low": -9.623254081165045e-05,
+            "high": 0.0004036983330044663,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.7264,
+          "change": {
+            "diff": 0.00036222144507437696,
+            "low": -0.0010965604123496933,
+            "high": 0.0020999207902862426,
+            "significant": false
+          }
+        }
+      },
+      "int8 + float32": {
+        "dense": {
+          "ndcg10": 0.7118,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.726,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        }
+      },
+      "binary": {
+        "dense": {
+          "ndcg10": 0.6119,
+          "change": {
+            "diff": -0.09983844780655822,
+            "low": -0.12720331411028643,
+            "high": -0.07306737741709791,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.6855,
+          "change": {
+            "diff": -0.040568235342990595,
+            "low": -0.0626358045610492,
+            "high": -0.019182322862188503,
+            "significant": true
+          }
+        }
+      },
+      "binary + bits": {
+        "dense": {
+          "ndcg10": 0.6506,
+          "change": {
+            "diff": -0.061202452172780246,
+            "low": -0.08355446830086428,
+            "high": -0.0397814959080189,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.6985,
+          "change": {
+            "diff": -0.02747731107701395,
+            "low": -0.04406835195977106,
+            "high": -0.011370701631029188,
+            "significant": true
+          }
+        }
+      },
+      "binary + int8": {
+        "dense": {
+          "ndcg10": 0.7127,
+          "change": {
+            "diff": 0.0009880041210446945,
+            "low": 0.0,
+            "high": 0.002939557663149015,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.7274,
+          "change": {
+            "diff": 0.0013636914445421923,
+            "low": 0.0,
+            "high": 0.0036950354981022658,
+            "significant": false
+          }
+        }
+      },
+      "binary + float32": {
+        "dense": {
+          "ndcg10": 0.7118,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.7274,
+          "change": {
+            "diff": 0.0013279107346801365,
+            "low": 0.0,
+            "high": 0.00365925478824021,
+            "significant": false
+          }
+        }
+      }
+    },
+    "nfcorpus": {
+      "float32": {
+        "dense": {
+          "ndcg10": 0.3428,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3602,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        }
+      },
+      "int8": {
+        "dense": {
+          "ndcg10": 0.3423,
+          "change": {
+            "diff": -0.00045924083652477103,
+            "low": -0.0016602845468778266,
+            "high": 0.0002737625569076589,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3597,
+          "change": {
+            "diff": -0.0005367380475562902,
+            "low": -0.0019191359603048617,
+            "high": 0.0004937187047390106,
+            "significant": false
+          }
+        }
+      },
+      "int8 + float32": {
+        "dense": {
+          "ndcg10": 0.3428,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3611,
+          "change": {
+            "diff": 0.0008603929931888266,
+            "low": 4.527366608153766e-05,
+            "high": 0.0019941714110225262,
+            "significant": true
+          }
+        }
+      },
+      "binary": {
+        "dense": {
+          "ndcg10": 0.2843,
+          "change": {
+            "diff": -0.05845708834497197,
+            "low": -0.07280555590066462,
+            "high": -0.04472251928527599,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3188,
+          "change": {
+            "diff": -0.04142623481883922,
+            "low": -0.056504706423759266,
+            "high": -0.027637404215179046,
+            "significant": true
+          }
+        }
+      },
+      "binary + bits": {
+        "dense": {
+          "ndcg10": 0.3075,
+          "change": {
+            "diff": -0.03524103996930175,
+            "low": -0.04783172710452088,
+            "high": -0.023179626601093555,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3375,
+          "change": {
+            "diff": -0.02269720190812446,
+            "low": -0.03507400370421709,
+            "high": -0.011489764154574084,
+            "significant": true
+          }
+        }
+      },
+      "binary + int8": {
+        "dense": {
+          "ndcg10": 0.3415,
+          "change": {
+            "diff": -0.0012210257550696398,
+            "low": -0.003991586841115939,
+            "high": 0.0010317223625364322,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3571,
+          "change": {
+            "diff": -0.0031362698344170933,
+            "low": -0.007098950693565638,
+            "high": 0.00041780663546820627,
+            "significant": false
+          }
+        }
+      },
+      "binary + float32": {
+        "dense": {
+          "ndcg10": 0.3415,
+          "change": {
+            "diff": -0.0012872178199104633,
+            "low": -0.003941050927931963,
+            "high": 0.000755475720622789,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.357,
+          "change": {
+            "diff": -0.0031728457146754725,
+            "low": -0.007079552030845154,
+            "high": 0.0003832579209498048,
+            "significant": false
+          }
+        }
+      }
+    },
+    "litsearch": {
+      "float32": {
+        "dense": {
+          "ndcg10": 0.4284,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.4874,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        }
+      },
+      "int8": {
+        "dense": {
+          "ndcg10": 0.4299,
+          "change": {
+            "diff": 0.0015478110362635157,
+            "low": -0.000433304787822162,
+            "high": 0.004184779370815261,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.489,
+          "change": {
+            "diff": 0.0016030197544618383,
+            "low": -0.00039075527666376623,
+            "high": 0.004190768446942518,
+            "significant": false
+          }
+        }
+      },
+      "int8 + float32": {
+        "dense": {
+          "ndcg10": 0.4284,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.4874,
+          "change": {
+            "diff": 0.0,
+            "low": 0.0,
+            "high": 0.0,
+            "significant": false
+          }
+        }
+      },
+      "binary": {
+        "dense": {
+          "ndcg10": 0.2835,
+          "change": {
+            "diff": -0.14485928723094227,
+            "low": -0.17199902335860245,
+            "high": -0.11849367803878749,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.3793,
+          "change": {
+            "diff": -0.108096672823668,
+            "low": -0.13397824405044112,
+            "high": -0.08253103768374094,
+            "significant": true
+          }
+        }
+      },
+      "binary + bits": {
+        "dense": {
+          "ndcg10": 0.329,
+          "change": {
+            "diff": -0.09932504986054026,
+            "low": -0.12171930224793348,
+            "high": -0.07718470752734022,
+            "significant": true
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.4172,
+          "change": {
+            "diff": -0.07023761459212942,
+            "low": -0.09160999289620253,
+            "high": -0.04979381047385085,
+            "significant": true
+          }
+        }
+      },
+      "binary + int8": {
+        "dense": {
+          "ndcg10": 0.426,
+          "change": {
+            "diff": -0.0023909666513103937,
+            "low": -0.0076964599674811595,
+            "high": 0.002354791856825823,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.4755,
+          "change": {
+            "diff": -0.011931454905901947,
+            "low": -0.02310043627598061,
+            "high": -0.0023076249206461165,
+            "significant": true
+          }
+        }
+      },
+      "binary + float32": {
+        "dense": {
+          "ndcg10": 0.4268,
+          "change": {
+            "diff": -0.0015480418711978686,
+            "low": -0.006569242180824593,
+            "high": 0.0028456747905480986,
+            "significant": false
+          }
+        },
+        "hybrid": {
+          "ndcg10": 0.4747,
+          "change": {
+            "diff": -0.012660585730309723,
+            "low": -0.023878940841382888,
+            "high": -0.003149445219241519,
+            "significant": true
+          }
+        }
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T06:08:34+00:00",
+    "commit": "805e017f0461afc8e0404737f50ef473fabcc417",
+    "uncommitted_changes": false,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

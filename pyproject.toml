@@ -3,6 +3,8 @@ name = "neuroindex"
 version = "0.1.0"
 description = "Hybrid scientific search with claim verification"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "bm25s>=0.3.9",

@@ -1,5 +1,7 @@
 # NeuroIndex
 
+[![tests](https://github.com/AadyantNeog/NeuroIndex/actions/workflows/tests.yml/badge.svg)](https://github.com/AadyantNeog/NeuroIndex/actions/workflows/tests.yml)
+
 Ask a question about computer science or machine learning. NeuroIndex searches 500,000 arXiv abstracts, writes
 an answer that cites a paper for every sentence, and flags sentences their sources may not support. It runs
 entirely on one laptop.
@@ -96,3 +98,7 @@ Measured on an HP Victus laptop: Intel i7-13620H, 16 GB RAM, RTX 4060 Laptop (8 
 [ms-marco-MiniLM-L6-v2](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2),
 [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3),
 [nli-deberta-v3-small](https://huggingface.co/cross-encoder/nli-deberta-v3-small).
+
+## Licence
+
+The code is under the [MIT licence](LICENSE). The datasets and models above keep their own licences.

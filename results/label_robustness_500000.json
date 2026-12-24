@@ -6,11 +6,39 @@
     "pairs_judged_by_both": 50,
     "directly_relevant_or_not": {
       "agreement": 0.7,
-      "kappa": 0.34
+      "kappa": 0.34,
+      "kappa_95_interval": [
+        0.07,
+        0.58
+      ]
     },
     "partly_or_better": {
       "agreement": 0.62,
-      "kappa": 0.05
+      "kappa": 0.05,
+      "kappa_95_interval": [
+        -0.14,
+        0.25
+      ]
+    },
+    "exact_grade": {
+      "agreement": 0.42,
+      "kappa": 0.15,
+      "kappa_95_interval": [
+        -0.03,
+        0.33
+      ]
+    },
+    "ndcg10_with_the_human_grades": {
+      "bm25": 0.7637453156397007,
+      "dense": 0.8242650493187925,
+      "hybrid": 0.8588709474603139,
+      "reranked": 0.8806510710829218
+    },
+    "ndcg10_with_model_grades_only": {
+      "bm25": 0.7640240161335166,
+      "dense": 0.8248750842168299,
+      "hybrid": 0.8594564347920732,
+      "reranked": 0.8811493205107704
     },
     "human_and_model_grades": {
       "human 0, model 0": 2,
@@ -39,8 +67,8 @@
     }
   },
   "environment": {
-    "time_utc": "2026-12-24T06:18:01+00:00",
-    "commit": "e7facfc396034a4bd9565d888e83c720542cbba3",
+    "time_utc": "2026-12-24T12:50:13+00:00",
+    "commit": "5368ae762911c2663b1a43abaf4b6e0aa019275d",
     "uncommitted_changes": true,
     "os": "Windows-11-10.0.26300-SP0",
     "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",

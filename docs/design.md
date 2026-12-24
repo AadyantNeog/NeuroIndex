@@ -83,8 +83,9 @@ memory instead of 5 GB.
 - **Intervals come from resampling questions** (a *paired bootstrap*). If the interval includes zero, the difference could be
   chance and is described that way.
 - **Judges do not see which system found a paper,** and judge before any checker runs.
-- **AI labels are not treated as human ones.** Two AI judges agreed at kappa 0.91, where 0 is chance and 1 is perfect. A person
-  agreed with them at 0.34. When the labels were redrawn at that rate of disagreement, only "hybrid beats keyword search"
+- **AI labels are not treated as human ones.** Two AI judges agreed at kappa 0.91 and 0.85, where 0 is chance and 1 is perfect.
+  A person agreed with one of them at 0.34 (95% interval 0.07 to 0.58, 50 pairs), and found many of the fields hard to judge.
+  Low agreement therefore shows that the labels are uncertain, not that the AI was wrong. When the labels were redrawn at that rate of disagreement, only "hybrid beats keyword search"
   held up well, so the other arXiv findings are not claimed.
 
 ## Left out on purpose

@@ -41,8 +41,10 @@ Search takes 25 ms at p95 when queries arrive with pauses, inside the 50 ms targ
   list differences before judging did.
 - **Exact GPU search won the usual back-to-back speed test** and took 112 ms for a real user, because an idle
   laptop GPU slows its memory down.
-- **Two AI judges agreed with each other far more than a person agreed with them** (kappa 0.91 against 0.34). The
-  arXiv scores are therefore reported with that doubt, and are not in the table above.
+- **Two AI judges agreed with each other far more than a person agreed with one of them.** Kappa, where 0 is chance
+  and 1 is perfect, was 0.91 and 0.85 between the AI judges, against 0.34 for the person (50 pairs, 95% interval 0.07
+  to 0.58). The person found many of the fields hard to judge, so this does not show who was right. The arXiv scores
+  are reported with that doubt, and are not in the table above.
 
 All of it, with intervals and limitations, is in [docs/results.md](docs/results.md). The reasoning behind each
 choice is in [docs/design.md](docs/design.md).
@@ -77,8 +79,8 @@ Measured on an HP Victus laptop: Intel i7-13620H, 16 GB RAM, RTX 4060 Laptop (8 
 
 ## The limits that matter most
 
-- The labels for arXiv relevance and for generated sentences come from AI models, and a person agreed only
-  moderately with the first. The benchmark results do not depend on them.
+- The labels for arXiv relevance and for generated sentences come from AI models. A person checked 50 of the
+  first and often disagreed, but was unsure of many. The benchmark results do not depend on them.
 - "No issue found" does not mean verified. About a third of the writer's own mistakes were missed, in a small sample
   of 9.
 - The reranker helps on computer science questions, not on biomedical ones.

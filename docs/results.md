@@ -295,10 +295,19 @@ judged 50 of the same pairs often disagreed:
 |---|---|---|
 | Claude Opus and Claude Haiku, 60 pairs at 10,000 papers | 97% | 0.91 |
 | Claude Opus and Claude Haiku, 40 pairs at 500,000 papers | 93% | 0.85 |
-| **A person and Claude Haiku, 50 pairs** | **70%** | **0.34** |
+| **A person and Claude Haiku, 50 pairs** | **70%** | **0.34** (95% interval 0.07 to 0.58) |
 
-Two models from one family agreeing says little about whether a person would. The person was usually more
-generous: of 19 papers the model called not relevant, they called 17 at least partly relevant.
+That is the kindest way to compare the person with the model. On "at least partly relevant" kappa was 0.05
+[-0.14, 0.25], and on the exact grade 0.15 [-0.03, 0.33], neither clearly better than chance. The person was
+usually more generous: of 19 papers the model called not relevant, they called 17 at least partly relevant.
+
+**This does not show who was right.** The questions cover many specialist fields, and the person reported that
+they were hard to judge properly. Some of the disagreement is therefore the person's uncertainty and some may be
+the model's error, and 50 pairs cannot separate the two. Two models from one family agreeing does not settle it
+either. It would take judges who know each field.
+
+The person's 50 grades barely affect the scores. Without them, no graded score moves by more than 0.001 at
+500,000 papers or 0.004 at 10,000, and the order of the systems is the same.
 
 So the labels were redrawn 500 times, as if that person had disagreed at the same rate everywhere:
 
@@ -456,7 +465,7 @@ uv run python scripts/label.py judge 100000        # label by hand at another si
 - ONNX Runtime on the GPU was dropped: its memory use grew with varied text lengths until the
   card was full.
 - The arXiv relevance labels, and every judgement of generated sentences, come from AI models. A person checked
-  50 relevance labels and agreed only moderately (kappa 0.34). No person has checked the sentence judgements,
+  50 relevance labels, often disagreed (kappa 0.34, 95% interval 0.07 to 0.58) and found many hard to judge. No person has checked the sentence judgements,
   so the claim checker's scores deserve the same doubt.
 - A sentence that `ask.py` marks "[ok]" is not verified. About a third of the writer's own mistakes were
   missed.

@@ -21,12 +21,17 @@ from neuroindex.evaluation.record import ROOT, save
 DRAWS = 500
 
 
-def agreement(pairs: list[tuple[int, int]], same) -> dict[str, float]:
-    a, b = [same(x) for x, _ in pairs], [same(y) for _, y in pairs]
-    n = len(pairs)
-    share = sum(x == y for x, y in zip(a, b)) / n
-    chance = sum(a.count(v) * b.count(v) for v in set(a) | set(b)) / n**2
-    return {"agreement": round(share, 3), "kappa": round((share - chance) / (1 - chance), 2)}
+def kappa(a: np.ndarray, b: np.ndarray) -> float:
+    chance = sum((a == v).mean() * (b == v).mean() for v in range(3))
+    return ((a == b).mean() - chance) / (1 - chance)
+
+
+def agreement(pairs: list[tuple[int, int]], same) -> dict:
+    a, b = (np.array([int(same(pair[i])) for pair in pairs]) for i in (0, 1))
+    picks = np.random.default_rng(13).integers(0, len(pairs), (10_000, len(pairs)))
+    low, high = np.percentile([kappa(a[i], b[i]) for i in picks], [2.5, 97.5])
+    return {"agreement": round(float((a == b).mean()), 3), "kappa": round(float(kappa(a, b)), 2),
+            "kappa_95_interval": [round(float(low), 2), round(float(high), 2)]}
 
 
 def main(size: int) -> None:
@@ -54,24 +59,32 @@ def main(size: int) -> None:
     base = [(q, d, g) for (q, d), g in model.items() if q in questions and d in inside]
     pairs = [("bm25", "hybrid"), ("dense", "hybrid")]
     pairs += [("hybrid", "reranked")] if "reranked" in runs else []
-    rng, wins = np.random.default_rng(13), {f"{b} vs {a}": [] for a, b in pairs}
-    for _ in range(DRAWS):
+
+    def score(grade_of) -> dict[str, float]:
         qrels: dict[str, dict[str, int]] = {q: {} for q in questions}
         for q, d, g in base:
-            grade = human.get((q, d))
-            if grade is None:
-                grade = int(rng.choice(3, p=said[g]))
-            if grade:
+            if grade := grade_of(q, d, g):
                 qrels[q][d] = grade
         qrels = {q: docs for q, docs in qrels.items() if docs}
-        means = {s: per_query(qrels, {q: run[q] for q in qrels})["nDCG@10"].mean()
-                 for s, run in runs.items()}
+        return {s: float(per_query(qrels, {q: run[q] for q in qrels})["nDCG@10"].mean())
+                for s, run in runs.items()}
+
+    def redrawn(q: str, d: str, g: int) -> int:
+        grade = human.get((q, d))
+        return int(rng.choice(3, p=said[g])) if grade is None else grade
+
+    rng, wins = np.random.default_rng(13), {f"{b} vs {a}": [] for a, b in pairs}
+    for _ in range(DRAWS):
+        means = score(redrawn)
         for a, b in pairs:
             wins[f"{b} vs {a}"].append(means[b] - means[a])
     result = {
         "pairs_judged_by_both": len(both),
         "directly_relevant_or_not": agreement(both, lambda g: g == 2),
         "partly_or_better": agreement(both, lambda g: g > 0),
+        "exact_grade": agreement(both, lambda g: g),
+        "ndcg10_with_the_human_grades": score(lambda q, d, g: human.get((q, d), g)),
+        "ndcg10_with_model_grades_only": score(lambda q, d, g: g),
         "human_and_model_grades": {f"human {h}, model {m}": n
                                    for (h, m), n in sorted(Counter(both).items())},
         "redrawn_labels": {name: {"share_of_draws_with_the_same_winner": round(float(np.mean(

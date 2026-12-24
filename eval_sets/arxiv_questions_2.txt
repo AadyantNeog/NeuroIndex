@@ -1,0 +1,43 @@
+# 40 questions for the second answer test, one per line. Lines starting with # are ignored.
+# Written by Claude Opus from general knowledge, before any search was run on them, on subjects
+# that eval_sets/arxiv_questions.txt does not cover.
+How do diffusion models generate images from text prompts?
+optical flow estimation under fast motion
+How can neural networks compress images better than JPEG?
+face recognition bias across demographic groups
+removing rain and haze from photographs
+How do networks find lanes on the road for self-driving cars?
+medical image segmentation with little labelled data
+learning representations of videos without labels
+What causes catastrophic forgetting when a network learns new tasks, and how is it reduced?
+Bayesian neural networks for uncertainty estimation
+How does batch normalization speed up training?
+quantizing neural networks to low precision
+How can federated learning cope with clients that have very different data?
+explaining the predictions of black box classifiers
+learning from imbalanced classes
+How are Gaussian processes scaled to large datasets?
+offline reinforcement learning from fixed datasets
+How do agents learn to cooperate in multi-agent reinforcement learning?
+machine unlearning methods
+detecting hate speech on social media
+How can language models be made to forget private or copyrighted text?
+coreference resolution with neural models
+How do people measure whether machine translation output is good?
+prompt injection attacks on language model applications
+long context positional encoding for transformers
+generating code from natural language descriptions
+How can toxic outputs from language models be reduced?
+knowledge graph completion with embeddings
+question answering over tables
+simultaneous localization and mapping with cameras
+motion planning for drones in cluttered spaces
+How do robots learn to walk on rough ground?
+caching content at the edge of wireless networks
+low density parity check code decoding
+finding malware with machine learning
+How do smart contracts get hacked and how can bugs be found?
+predicting software defects before release
+cold start problem in recommender systems
+How well do people understand explanations given by AI systems?
+streaming algorithms for counting distinct elements

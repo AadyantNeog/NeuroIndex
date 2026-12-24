@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import json
 import random
+import sqlite3
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -10,8 +12,10 @@ from pathlib import Path
 import numpy as np
 import torch
 
+from neuroindex.ingest.arxiv import clean_latex, order_key
 from neuroindex.verify.checker import MAX_TOKENS, ClaimChecker, windows
-from neuroindex.verify.claims import LABELS, NOT_ENOUGH, Pair, load_pairs
+from neuroindex.verify.claims import LABELS, NOT_ENOUGH, SUPPORTED, Pair, load_pairs
+from neuroindex.verify.synthetic import KINDS, OUT, stated_version
 
 ROOT = Path(__file__).resolve().parents[3]
 MODELS = ROOT / "data" / "models"
@@ -23,6 +27,8 @@ class Settings:
     evidence_only: bool = False  # also train on just the sentences annotators marked
     evidence_removed: bool = False  # and on the abstract without them, as NOT_ENOUGH
     other_abstracts: float = 0.0  # share of claims also paired with an unrelated abstract
+    computer_science: bool = False  # add sentences about arXiv papers (see synthetic.py)
+    scifact_copies: int = 1  # repeat SciFact so the larger synthetic set does not drown it out
     epochs: int = 4
     learning_rate: float = 2e-5
     batch: int = 8
@@ -47,13 +53,46 @@ def examples(pairs: list[Pair], settings: Settings) -> list[tuple[str, str, str]
     return out
 
 
+def synthetic_rows(split: str) -> list[dict]:
+    """Rows written by synthetic.py with their abstracts. One paper in ten is held out for dev."""
+    rows = [json.loads(line) for line in OUT.read_text(encoding="utf-8").splitlines()]
+    rows = [r for r in rows if (int(order_key(r["arxiv_id"])[:8], 16) % 10 == 0) == (split == "dev")]
+    con = sqlite3.connect(ROOT / "data" / "arxiv.sqlite")
+    for row in rows:
+        title, abstract = con.execute("SELECT title, abstract FROM papers WHERE pos = ?",
+                                      (row["pos"],)).fetchone()
+        row["title"], row["abstract"] = title, clean_latex(abstract)
+    con.close()
+    return rows
+
+
+def synthetic_examples(rows: list[dict], seed: int) -> list[tuple[str, str, str, str]]:
+    """(premise, claim, label, kind). "stated" repeats an overreaching sentence against an abstract
+    that does state the detail, so wording alone never gives the label away."""
+    rng, out = random.Random(seed), []
+    for row in rows:
+        premise = f"{row['title']} {row['abstract']}"
+        out += [(premise, row[kind], label, kind) for kind, label in KINDS.items() if kind in row]
+        if "extended_1" in row:
+            changed = stated_version(row["abstract"], row["extended_1"], rng)
+            out.append((f"{row['title']} {changed}", row["extended_1"], SUPPORTED, "stated"))
+        if "faithful_3" in row and rng.random() < 0.2:
+            other = rng.choice(rows)
+            if other is not row:
+                out.append((f"{other['title']} {other['abstract']}", row["faithful_3"], NOT_ENOUGH,
+                            "unrelated"))
+    return out
+
+
 def train(settings: Settings, after_epoch=None) -> tuple[ClaimChecker, dict]:
     """Fine-tune and return the checker. after_epoch(checker, epoch) is called for monitoring."""
     random.seed(settings.seed)
     np.random.seed(settings.seed)
     torch.manual_seed(settings.seed)
     rng, checker = random.Random(settings.seed), ClaimChecker()
-    model, data = checker.model, examples(load_pairs("train"), settings)
+    model, data = checker.model, examples(load_pairs("train"), settings) * settings.scifact_copies
+    if settings.computer_science:
+        data += [e[:3] for e in synthetic_examples(synthetic_rows("train"), settings.seed)]
     column = {label: checker.columns[i] for i, label in enumerate(LABELS)}
     steps = settings.epochs * -(-len(data) // settings.batch)
     optimiser = torch.optim.AdamW(model.parameters(), lr=settings.learning_rate, weight_decay=0.01)

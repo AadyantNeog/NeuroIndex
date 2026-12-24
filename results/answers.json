@@ -1,0 +1,42 @@
+{
+  "config": {
+    "model": "qwen3.5:4b",
+    "papers": 6
+  },
+  "results": {
+    "failed": 0,
+    "arxiv_answered": "50/50",
+    "off_topic_refused": "10/10",
+    "sentences": 277,
+    "verdicts": {
+      "supported": 272,
+      "not_enough": 4,
+      "contradicted": 1
+    },
+    "sentences_with_invented_citations": 0,
+    "sentences_citing_several_papers": 6,
+    "writing_seconds": {
+      "p50": 5.2,
+      "p95": 6.0
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T03:53:55+00:00",
+    "commit": "a1ddb3fd9cc3c4f0ed19d0e9b07c30af1f02f310",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

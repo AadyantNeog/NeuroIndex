@@ -1,0 +1,71 @@
+{
+  "config": {
+    "sheet": 80
+  },
+  "results": {
+    "labels_by": {
+      "claude-opus": 80
+    },
+    "population": {
+      "flagged": 5,
+      "unflagged": 272
+    },
+    "flags_that_were_right": {
+      "count": "0/5",
+      "value": 0.0,
+      "interval": [
+        0.0,
+        0.522
+      ]
+    },
+    "unflagged_sentences_that_were_unsupported": {
+      "count": "3/75",
+      "value": 0.04,
+      "interval": [
+        0.008,
+        0.112
+      ]
+    },
+    "table": {
+      "not_enough judged supported": 3,
+      "supported judged contradicted": 1,
+      "supported judged not_enough": 4,
+      "supported judged supported": 72
+    },
+    "false_sentences": {
+      "count": 54,
+      "verdicts": {
+        "contradicted": 41,
+        "supported": 10,
+        "not_enough": 3
+      },
+      "caught": {
+        "count": "44/54",
+        "value": 0.815,
+        "interval": [
+          0.686,
+          0.907
+        ]
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T03:55:59+00:00",
+    "commit": "a1ddb3fd9cc3c4f0ed19d0e9b07c30af1f02f310",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

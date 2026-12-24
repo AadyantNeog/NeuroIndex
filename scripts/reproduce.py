@@ -46,6 +46,9 @@ STEPS: list[list[str]] = [
     ["scripts/verify_tune.py", "choose"],
     ["scripts/verify_test.py"],
     ["scripts/verify_shortcut.py"],
+    # The judged sentences, labels and false sentences are in eval_sets/, so they are not redrawn.
+    ["scripts/answer_eval.py", "generate"],
+    ["scripts/answer_eval.py", "score"],
     ["-m", "pytest", "-q"],
 ]
 # A step is skipped when its output exists, because it refuses to overwrite it.

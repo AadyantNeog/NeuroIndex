@@ -1,0 +1,58 @@
+{
+  "config": {
+    "style": "stepwise"
+  },
+  "results": {
+    "flagged_natural_bad": {
+      "count": "6/9",
+      "value": 0.667,
+      "interval": [
+        0.299,
+        0.925
+      ]
+    },
+    "flagged_natural_good": {
+      "count": "24/171",
+      "value": 0.14,
+      "interval": [
+        0.092,
+        0.202
+      ]
+    },
+    "flagged_rewritten_bad": {
+      "count": "35/41",
+      "value": 0.854,
+      "interval": [
+        0.708,
+        0.944
+      ]
+    },
+    "flagged_rewritten_good": {
+      "count": "3/31",
+      "value": 0.097,
+      "interval": [
+        0.02,
+        0.258
+      ]
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T05:21:59+00:00",
+    "commit": "d160f1c2675ff9d29f41d772f943c7d7a9490448",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

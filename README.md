@@ -5,8 +5,8 @@ answers that cite a paper for every sentence, and a checker that flags sentences
 not support. Built stage by stage, with every stage measured.
 
 **Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
-terminal. Stage 4 (cited answers and claim checking) works end to end. The checker catches most planted
-mistakes, but **has not yet caught a mistake the answer writer made by itself**: see below. Stage 3 (compression) comes later. The arXiv
+terminal. Stage 4 (cited answers and claim checking) works end to end: sentences their source may not
+support are flagged with a reason. The checker still misses some mistakes: see below. Stage 3 (compression) comes later. The arXiv
 question set and the answer labels were made by AI models, not by hand.
 
 ## Try it
@@ -167,7 +167,7 @@ Both checkers were then compared on 172 fresh sentences: 100 from answers to 40 
 rewritten by Qwen to be careless or wrong. Claude Opus judged all of them, and the labels were
 committed before either checker was run.
 
-| | SciFact only | Retrained (now the default) |
+| | SciFact only | Retrained |
 |---|---|---|
 | Planted mistakes caught | 16 of 41 (39%) | **30 of 41 (73%)** |
 | **The writer's own mistakes caught** | **0 of 6** | **0 of 6** |
@@ -177,14 +177,39 @@ committed before either checker was run.
 
 - **Retraining worked on what it was trained for.** It caught 14 mistakes the old one missed and lost
   none (p = 0.0001).
-- **Negative result:** it still catches none of the mistakes the writer makes unprompted. With the first
-  test, that is 0 of 9.
+- **Negative result:** it caught none of the 6 mistakes the writer made unprompted in this test. On the 3
+  from the first test it caught 2, so 2 of 9 in all. (An earlier version of this page said 0 of 9: that
+  counted the old checker on the first test.)
 - **Why:** those mistakes are of another kind. The writer credits a true statement to the wrong thing,
   such as giving batch normalization a benefit the abstract claims for weight normalization. The
   training data had added details and swapped terms, but not misattribution.
 - **It misses swapped numbers,** such as exchanging the accuracies for two languages.
 - **A dev score that did not carry over:** on held-out synthetic sentences it caught 91% of added details
   and 83% of swaps, well above the 73% on fresh ones.
+
+### Asking the language model to check itself
+
+The same Qwen model that writes the answers was asked to check them, with no training. All checkers were
+scored on the same 252 judged sentences from both tests.
+
+| | Trained checker | Qwen, asked once | **Qwen, asked twice (default)** |
+|---|---|---|---|
+| **The writer's own mistakes caught** | 2 of 9 | **6 of 9** | **6 of 9** |
+| Planted mistakes caught | 30 of 41 | 35 of 41 | 33 of 41 |
+| False alarms on ordinary answer sentences | 5 of 171 (3%) | 24 of 171 (14%) | 13 of 171 (8%) |
+| False alarms on rewrites that were still true | 7 of 31 | 3 of 31 | 1 of 31 |
+| Gives a reason | no | yes | yes |
+| Time to check one answer | well under 1 s | not timed | 12 to 15 s |
+
+- **What made the difference:** asked only for a verdict, Qwen caught 47% of mistakes on held-out
+  sentences. Made to copy the closest source text and list the differences first, it caught 85%.
+- **Asking twice** flags a sentence only if two differently worded prompts both object. The idea came
+  from looking at the judged sentences, so it was confirmed on 223 held-out ones that no prompt had been
+  compared on: false alarms fell from 9 to 5 of 150, for one lost catch in 73.
+- **Negative result:** telling Qwen that leaving out details is fine did not reduce false alarms.
+- **How to read a flag:** mistakes are rare, so of 19 flags on ordinary sentences only 6 were right. A
+  flag means "check this one", which is why the reason is shown.
+- **9 mistakes is a small sample.** The 95% interval for 6 of 9 runs from 30% to 93%.
 
 ### Full search time at 500,000 papers
 
@@ -338,6 +363,7 @@ uv run python scripts/answer_eval.py score
 uv run python -m neuroindex.verify.synthetic --papers 1500   # checker training data, needs Ollama
 uv run python scripts/verify_retrain.py train 13 14
 uv run python scripts/verify_fresh.py generate     # then edit, sheet, score
+uv run python scripts/verify_llm.py dev            # then confirm, test stepwise, double
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
 uv run python scripts/hnsw_effect.py 500000
 uv run python scripts/compare_vector_search.py 500000
@@ -377,10 +403,11 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
   card was full.
 - The reranker's effect on the arXiv corpus itself has not been measured: it brings in papers that
   the arXiv question set has no labels for.
-- A sentence that `ask.py` marks "[ok]" is not verified. The checker has missed every mistake the
-  writer made by itself so far.
-- The retrained checker became the default after the fresh test, so its scores there are not from a
-  model chosen in advance.
+- A sentence that `ask.py` marks "[ok]" is not verified. About a third of the writer's own mistakes were
+  missed.
+- The model that writes the answers also checks them, so the two may share blind spots.
+- The prompt used first was chosen on held-out papers before it saw the judged sentences. The second
+  prompt was written after reading some of its false alarms there.
 - It reads one cited paper at a time, so a sentence that combines two papers can be flagged wrongly.
 - All answer sentences were judged by one AI model, and only 9 natural mistakes were found in 180. Two
   labels in the fresh test were recorded under each other's id and corrected after scoring, which

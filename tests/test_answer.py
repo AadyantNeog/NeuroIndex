@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
-from neuroindex.answer.check import NO_CITATION, check_answer, overall
+from neuroindex.answer.check import NO_CITATION, check_answer, check_answer_with_llm, overall
 from neuroindex.answer.generate import Answer, GenerationError, Sentence, generate, parse
 from neuroindex.search import Result
 from neuroindex.verify.claims import CONTRADICTED, LABELS, NOT_ENOUGH, SUPPORTED
@@ -97,3 +97,18 @@ def test_small_counts_get_wide_intervals_not_false_certainty():
     from answer_eval import share
     assert share(0, 5)["interval"] == [0.0, 0.522]
     assert share(0, 0)["value"] is None
+
+
+def test_llm_check_gives_a_reason_only_for_flagged_sentences():
+    papers = [Result(i, f"id{i}", f"T{i}", "abstract", "cs.IR", "", i, i, i) for i in (1, 2)]
+    answer = Answer(True, (Sentence("fine", (1,)), Sentence("off", (1, 2)), Sentence("bare", ())))
+
+    class Checker:
+        def check(self, sources, sentences):
+            assert sources[0].startswith("T1.")
+            return [{"verdict": SUPPORTED if s == "fine" else NOT_ENOUGH, "differences": "a gap"}
+                    for s in sentences]
+
+    checked = check_answer_with_llm(answer, papers, Checker())
+    assert [(c.verdict, c.reason) for c in checked] == [
+        (SUPPORTED, ""), (NOT_ENOUGH, "a gap"), (NO_CITATION, "")]

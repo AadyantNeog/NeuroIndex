@@ -1,4 +1,4 @@
-# The claim checker used by scripts/ask.py.
+# The trained claim checker, used by scripts/ask.py --checker trained. The default is Qwen (see README).
 # verify-cs: SciFact plus computer science sentences (scripts/verify_retrain.py). It replaced
 # verify-plain, which verify_tune.py chose on SciFact alone, after results/verify_fresh.json.
 model: verify-cs

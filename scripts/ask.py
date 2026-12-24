@@ -12,10 +12,17 @@ import sys
 import textwrap
 import time
 
-from neuroindex.answer.check import NO_CITATION, CheckedSentence, check_answer, load_checker
+from neuroindex.answer.check import (
+    NO_CITATION,
+    CheckedSentence,
+    check_answer,
+    check_answer_with_llm,
+    load_checker,
+)
 from neuroindex.answer.generate import PAPERS, GenerationError, generate
 from neuroindex.search import Result, SearchEngine
 from neuroindex.verify.claims import CONTRADICTED, NOT_ENOUGH, SUPPORTED
+from neuroindex.verify.llm_checker import DoubleChecker
 
 MARKS = {SUPPORTED: "[ok]      ", CONTRADICTED: "[CONFLICT]", NOT_ENOUGH: "[UNPROVEN]",
          NO_CITATION: "[NO SOURCE]"}
@@ -28,6 +35,9 @@ def show(checked: list[CheckedSentence], papers: list[Result]) -> None:
         cites = "".join(f"[{n}]" for n in item.sentence.sources)
         print("\n" + textwrap.fill(f"{MARKS[item.verdict]} {item.sentence.text} {cites}", 96,
                                    subsequent_indent=" " * 11))
+        if item.reason:
+            print(textwrap.fill(f"why: {textwrap.shorten(item.reason, 320)}", 96,
+                                initial_indent=" " * 11, subsequent_indent=" " * 11))
         if item.sentence.invalid_sources:
             print(f"           cites papers that do not exist: {item.sentence.invalid_sources}")
     flagged = sum(item.verdict != SUPPORTED for item in checked)
@@ -43,13 +53,19 @@ def main() -> None:
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("question", nargs="*")
     parser.add_argument("--size", type=int, default=500_000, choices=(10_000, 100_000, 500_000))
+    parser.add_argument("--checker", choices=("qwen", "trained"), default="qwen",
+                        help="qwen finds more mistakes; trained is faster and flags less")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
 
     from transformers.utils import logging
     logging.disable_progress_bar()
-    print(f"Loading {args.size:,} papers and the claim checker...", file=sys.stderr)
-    engine, checker = SearchEngine.load(args.size), load_checker()
+    print(f"Loading {args.size:,} papers...", file=sys.stderr)
+    engine = SearchEngine.load(args.size)
+    if args.checker == "qwen":
+        checker, run_check = DoubleChecker(), check_answer_with_llm
+    else:
+        checker, run_check = load_checker(), check_answer
     engine.search("warm up", 1)
 
     def answer(question: str) -> None:
@@ -62,7 +78,11 @@ def main() -> None:
             print(error)
             return
         marks.append(time.perf_counter())
-        checked = check_answer(made, papers, checker)
+        try:
+            checked = run_check(made, papers, checker)
+        except OSError as error:
+            print(f"The answer was written but could not be checked, so it is not shown: {error}")
+            return
         marks.append(time.perf_counter())
         show(checked, papers)
         search, write, check = (b - a for a, b in itertools.pairwise(marks))

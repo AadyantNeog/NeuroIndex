@@ -59,3 +59,10 @@ def test_no_matches_and_empty_query(make):
     assert engine.search("q")[0] == []
     with pytest.raises(ValueError):
         engine.search("   ")
+
+
+def test_missing_data_gives_a_clear_message(monkeypatch, tmp_path):
+    monkeypatch.setattr("neuroindex.search.DB", tmp_path / "nothing.sqlite")
+    with pytest.raises(FileNotFoundError, match="README"):
+        SearchEngine.load()
+    assert not (tmp_path / "nothing.sqlite").exists()

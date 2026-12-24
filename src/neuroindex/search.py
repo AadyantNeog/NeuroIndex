@@ -18,6 +18,7 @@ if TYPE_CHECKING:
     from neuroindex.retrieval.engine import Engine
 
 ROOT = Path(__file__).resolve().parents[2]
+DB = ROOT / "data" / "arxiv.sqlite"
 STAGES = ("embed", "vectors", "bm25", "merge", "fetch", "rerank", "total")
 
 
@@ -45,11 +46,13 @@ def rank_of(doc: int, ranking: np.ndarray) -> int | None:
 
 class SearchEngine:
     def __init__(self, engine: Engine, reranker: CrossEncoder | None, depth: int = 20,
-                 weight: float | None = 2.0, db: Path = ROOT / "data" / "arxiv.sqlite") -> None:
+                 weight: float | None = 2.0, db: Path = DB) -> None:
         self.engine, self.reranker = engine, reranker
         self.depth, self.weight = depth, weight
         # The web app calls from worker threads, one at a time.
-        self.db = sqlite3.connect(db, check_same_thread=False)
+        # A LiveIndex fetches papers itself, from the main database and the updates together.
+        self.db = (None if hasattr(engine, "fetch")
+                   else sqlite3.connect(db, check_same_thread=False))
 
     @classmethod
     def load(cls, size: int = 500_000, rerank: bool = True, live: bool = False) -> SearchEngine:
@@ -58,6 +61,8 @@ class SearchEngine:
         from neuroindex.rerank.cross_encoder import CrossEncoder
         from neuroindex.retrieval.engine import Engine
 
+        if not DB.exists():
+            raise FileNotFoundError(f"No papers at {DB}. Build the data first: see the README.")
         engine = Engine(size)
         if live:
             from neuroindex.live.index import open_updates

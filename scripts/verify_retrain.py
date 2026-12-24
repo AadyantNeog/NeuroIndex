@@ -28,8 +28,8 @@ from neuroindex.verify.train import (
     train,
 )
 
-SETTINGS = Settings("cs", computer_science=True, scifact_copies=2, epochs=2, batch=16,
-                    learning_rate=3e-5)
+SETTINGS = Settings("cs", computer_science=True, scifact_copies=2, epochs=2,
+                    group_lengths=True)
 
 
 def evaluate(checker: ClaimChecker) -> dict:

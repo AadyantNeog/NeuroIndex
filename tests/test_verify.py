@@ -1,10 +1,12 @@
+import random
+
 import numpy as np
 import pytest
 
 from neuroindex.verify import claims
 from neuroindex.verify.checker import combine, windows
 from neuroindex.verify.scoring import bootstrap, confusion, label_scores
-from neuroindex.verify.train import Settings, examples
+from neuroindex.verify.train import Settings, examples, grouped_by_length
 
 S, C, N = claims.LABELS
 needs_data = pytest.mark.skipif(not claims.FOLDER.exists(), reason="claims not downloaded")
@@ -69,3 +71,10 @@ def test_extra_training_examples_are_labelled_correctly():
     assert ("a b c", "c1", N) in made
     assert ("T2 d e", "c1", N) in made and ("T1 a b c proof", "c2", N) in made
     assert len(examples(pairs, Settings("x"))) == 2
+
+
+def test_grouping_by_length_loses_nothing():
+    data = [("x" * n, "claim", S) for n in range(107)]
+    out = grouped_by_length(data, 8, random.Random(0))
+    assert sorted(out) == sorted(data)
+    assert np.mean([np.ptp([len(e[0]) for e in out[i:i + 8]]) for i in range(0, 104, 8)]) < 20

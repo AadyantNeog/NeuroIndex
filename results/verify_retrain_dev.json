@@ -1,0 +1,66 @@
+{
+  "config": {
+    "name": "cs",
+    "evidence_only": false,
+    "evidence_removed": false,
+    "other_abstracts": 0.0,
+    "computer_science": true,
+    "scifact_copies": 2,
+    "epochs": 2,
+    "learning_rate": 2e-05,
+    "batch": 8,
+    "group_lengths": true,
+    "seed": 13
+  },
+  "results": {
+    "13": {
+      "scifact_dev_macro_f1": 0.7275,
+      "flagged_by_kind": {
+        "faithful": "14/407 = 0.034",
+        "stated": "0/116 = 0.000",
+        "extended": "106/116 = 0.914",
+        "swapped": "97/117 = 0.829",
+        "unrelated": "25/25 = 1.000"
+      },
+      "training": {
+        "examples": 9117,
+        "steps": 2280,
+        "seconds": 406
+      }
+    },
+    "14": {
+      "scifact_dev_macro_f1": 0.7205,
+      "flagged_by_kind": {
+        "faithful": "14/407 = 0.034",
+        "stated": "0/116 = 0.000",
+        "extended": "108/116 = 0.931",
+        "swapped": "93/117 = 0.795",
+        "unrelated": "25/25 = 1.000"
+      },
+      "training": {
+        "examples": 9115,
+        "steps": 2280,
+        "seconds": 410
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T04:59:23+00:00",
+    "commit": "ba287d4f7a76ef2a559bd2990fce0f2695cc9e78",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

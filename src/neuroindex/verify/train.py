@@ -31,7 +31,8 @@ class Settings:
     scifact_copies: int = 1  # repeat SciFact so the larger synthetic set does not drown it out
     epochs: int = 4
     learning_rate: float = 2e-5
-    batch: int = 8
+    batch: int = 8  # 16 overflows 8 GB of GPU memory and crawls
+    group_lengths: bool = False  # batch similar lengths together: less padding, faster
     seed: int = 13
 
 
@@ -84,6 +85,18 @@ def synthetic_examples(rows: list[dict], seed: int) -> list[tuple[str, str, str,
     return out
 
 
+def grouped_by_length(data: list, batch: int, rng: random.Random, pool: int = 16) -> list:
+    """Sort by length inside small shuffled pools, then shuffle the batches."""
+    batches = []
+    for start in range(0, len(data), batch * pool):
+        part = sorted(data[start:start + batch * pool], key=lambda e: len(e[0]))
+        batches += [part[i:i + batch] for i in range(0, len(part), batch)]
+    # The short batch, if any, stays last so that every other batch is full.
+    full = [b for b in batches if len(b) == batch]
+    rng.shuffle(full)
+    return [e for b in full + [b for b in batches if len(b) != batch] for e in b]
+
+
 def train(settings: Settings, after_epoch=None) -> tuple[ClaimChecker, dict]:
     """Fine-tune and return the checker. after_epoch(checker, epoch) is called for monitoring."""
     random.seed(settings.seed)
@@ -103,6 +116,8 @@ def train(settings: Settings, after_epoch=None) -> tuple[ClaimChecker, dict]:
     for epoch in range(1, settings.epochs + 1):
         model.train()
         rng.shuffle(data)
+        if settings.group_lengths:
+            data = grouped_by_length(data, settings.batch, rng)
         for start in range(0, len(data), settings.batch):
             part = data[start:start + settings.batch]
             tokens = checker.tokenizer([p for p, _, _ in part], [c for _, c, _ in part],

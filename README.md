@@ -25,7 +25,7 @@ experiment read the test sets once, after its settings were fixed on separate da
 | **Hybrid search** over BM25 alone | 0.416 to 0.487 on LitSearch, 0.677 to 0.726 on SciFact, 0.324 to 0.360 on NFCorpus | An embedding model and 768 MB of vectors |
 | **Fine-tuned reranker** | 0.487 to 0.537 on LitSearch. No clear change on two biomedical sets | About 18 ms on a busy GPU, 200 ms on an idle one |
 | **Distilling** the reranker from one 25 times larger | 0.522 to 0.537 on LitSearch | 35 minutes of scoring, once |
-| **Approximate index** (HNSW) over exact search | p95 from 57 to 14 ms at 500,000 papers | 2% of the final top 10 changes |
+| **Approximate index** (HNSW) over exact search | p95 from 57 to 13 ms at 500,000 papers | 2% of the final top 10 changes |
 | **Binary vectors** with rechecking | 768 MB down to 24 MB in memory | 1.4% of the true top 10, and 192 MB on disk |
 | **Live updates** instead of a rebuild | One paper added in 14 ms | 0.4% of the top 10 differs from a rebuild |
 | **Claim checking** by the language model | Catches 6 of 9 mistakes the writer made and 33 of 41 planted ones | 12 to 15 s per answer, 8% false alarms |

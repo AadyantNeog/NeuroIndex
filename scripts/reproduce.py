@@ -41,6 +41,8 @@ STEPS: list[list[str]] = [
     ["scripts/rerank_parity.py", "parity"],
     ["scripts/rerank_parity.py", "timing"],
     ["scripts/latency_search.py"],
+    ["scripts/live_eval.py", "agree"],
+    ["scripts/live_eval.py", "speed"],
     ["scripts/verify_baseline.py"],
     ["scripts/verify_tune.py", "plain", "evidence", "evidence-hard"],
     ["scripts/verify_tune.py", "choose"],

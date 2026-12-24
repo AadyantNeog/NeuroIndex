@@ -13,7 +13,8 @@ results for how often the checker misses.*
 **Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
 terminal. Stage 4 (cited answers and claim checking) works end to end: sentences their source may not
 support are flagged with a reason. The checker still misses some mistakes: see below. The web demo from
-stage 6 runs locally. Stage 5 (live updates) is still to come. Stage 3 (compression) comes later. The arXiv
+stage 6 runs locally, and papers can be added, edited and deleted while it runs (stage 5). Stage 3
+(compression) is still to come. The arXiv
 question set and the answer labels were made by AI models, not by hand.
 
 ## Try it
@@ -27,6 +28,14 @@ uv run python scripts/ask.py "how do polar codes reduce decoding latency"
 
 The web demo shows papers first, then the answer, then each check as it finishes. It is reachable only from
 your own computer and loads nothing from the internet.
+
+To change the corpus, give `update.py` one paper per line as JSON. A running demo picks it up at the next
+search:
+
+```
+uv run python scripts/update.py add papers.jsonl     # {"id": "...", "title": "...", "abstract": "..."}
+uv run python scripts/update.py delete 2401.00001
+```
 
 `serve.py` and `ask.py` need [Ollama](https://ollama.com) running with `qwen3.5:4b`.
 
@@ -235,6 +244,38 @@ Search alone stays inside the 50 ms target. Reranking takes about 18 ms on a bus
 200 ms on one that has gone idle, so a real user waits around a quarter of a second. The 5 s row
 uses 20 queries, so its p95 is rough.
 
+### Live updates
+
+The main index never changes. New papers go into a small side index, deleted ones onto a hidden list, and
+an edit is both. A search covers the two and merges them.
+
+**Is it as good as rebuilding?** 100,000 papers were given 11,500 changes (10,000 added, 500 rewritten, 1,000
+deleted) and compared with an index rebuilt from scratch, over 1,000 queries. 658 of those had an added or
+rewritten paper in their top 10.
+
+| Same as a full rebuild | |
+|---|---|
+| Hybrid top 10 | 99.6% |
+| BM25 top 10 | 99.5% |
+| Dense top 10 | 99.9% |
+| Deleted papers returned | 0 |
+
+**What does it cost at 500,000 papers?** (p50 / p95 in ms, back to back, search without reranking)
+
+| Papers in the side index | Search | Add one | Edit one | Delete one |
+|---|---|---|---|---|
+| 0 | 11 / 14 | 14 / 19 | 14 / 17 | 3 / 5 |
+| 1,000 | 12 / 14 | 14 / 17 | 15 / 17 | 3 / 4 |
+| 10,000 | 13 / 15 | 21 / 25 | 21 / 24 | 4 / 4 |
+| 50,000 | 22 / 26 | 44 / 49 | 44 / 49 | 6 / 9 |
+
+- Many papers at once go in at about 600 a second, most of it spent on embedding.
+- **The hard part was BM25.** It weighs a word by how rare it is in the whole collection, so new papers
+  scored on their own could not be compared with old ones. They are scored with the main index's word
+  statistics instead: a copy of an existing paper gets the same score in both.
+- **The price** is that word rarity is frozen until the next full rebuild, which is the likely cause of the 0.5%
+  difference (not tested separately).
+
 ### Search quality on arXiv (10,000 papers, AI-labelled)
 
 50 questions, 887 judged papers. "Strict" counts only papers graded directly relevant.
@@ -375,6 +416,8 @@ uv run python -m neuroindex.verify.synthetic --papers 1500   # checker training 
 uv run python scripts/verify_retrain.py train 13 14
 uv run python scripts/verify_fresh.py generate     # then edit, sheet, score
 uv run python scripts/verify_llm.py dev            # then confirm, test stepwise, double
+uv run python scripts/live_eval.py agree           # live updates against a full rebuild
+uv run python scripts/live_eval.py speed
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
 uv run python scripts/hnsw_effect.py 500000
 uv run python scripts/compare_vector_search.py 500000
@@ -430,6 +473,10 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
 - It judges whether the abstract backs the claim, not whether the claim is true.
 - The checker was trained on 690 pairs and tuned on 227, so small differences between recipes mean
   little.
+- Folding the side index into the main one is not automated. Search is still inside its target at 50,000
+  changed papers, but beyond that the index should be rebuilt.
+- Update speed was measured with copies of existing papers under new ids, because every downloaded paper
+  that was stored is already in the index.
 - There is no "nothing relevant found" cutoff. A nonsense query still returns papers.
 - Indirect wording is still hard. For "making a big model teach a smaller one", five of the first ten
   papers are about knowledge distillation, but the first result is the reverse idea.

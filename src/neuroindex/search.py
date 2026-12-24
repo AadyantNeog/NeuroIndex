@@ -52,20 +52,28 @@ class SearchEngine:
         self.db = sqlite3.connect(db, check_same_thread=False)
 
     @classmethod
-    def load(cls, size: int = 500_000, rerank: bool = True) -> SearchEngine:
+    def load(cls, size: int = 500_000, rerank: bool = True, live: bool = False) -> SearchEngine:
+        """live adds the papers changed with scripts/update.py. Evaluations leave it off, so that
+        their results do not depend on what someone has added."""
         from neuroindex.rerank.cross_encoder import CrossEncoder
         from neuroindex.retrieval.engine import Engine
 
+        engine = Engine(size)
+        if live:
+            from neuroindex.live.index import open_updates
+            engine = open_updates(engine)
         if not rerank:
-            return cls(Engine(size), None)
+            return cls(engine, None)
         config = yaml.safe_load((ROOT / "configs" / "stage2.yaml").read_text())
         path = ROOT / "data" / "models" / config["model"]
         if not path.exists():
             raise FileNotFoundError(f"No trained reranker at {path}. See the README to train it, "
                                     "or search without reranking.")
-        return cls(Engine(size), CrossEncoder(path), config["depth"], config["weight"])
+        return cls(engine, CrossEncoder(path), config["depth"], config["weight"])
 
     def _papers(self, positions: list[int]) -> dict[int, tuple]:
+        if hasattr(self.engine, "fetch"):  # a LiveIndex knows about added and edited papers
+            return self.engine.fetch(positions)
         marks = ",".join("?" * len(positions))
         rows = self.db.execute("SELECT pos, arxiv_id, title, abstract, search_text, categories, "
                                f"updated FROM papers WHERE pos IN ({marks})", positions)
@@ -75,6 +83,8 @@ class SearchEngine:
         """Return the top k papers and how long each stage took, in milliseconds."""
         if not query.strip():
             raise ValueError("The query is empty")
+        if hasattr(self.engine, "refresh"):
+            self.engine.refresh()
         marks = [time.perf_counter()]
         width = self.engine.config["depth"]
         vector = self.engine.dense.encoder.queries([query])

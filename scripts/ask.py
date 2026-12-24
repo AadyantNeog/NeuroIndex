@@ -61,7 +61,7 @@ def main() -> None:
     from transformers.utils import logging
     logging.disable_progress_bar()
     print(f"Loading {args.size:,} papers...", file=sys.stderr)
-    engine = SearchEngine.load(args.size)
+    engine = SearchEngine.load(args.size, live=True)
     if args.checker == "qwen":
         checker, run_check = DoubleChecker(), check_answer_with_llm
     else:

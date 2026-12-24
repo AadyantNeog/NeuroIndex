@@ -47,7 +47,7 @@ def main() -> None:
     from transformers.utils import logging
     logging.disable_progress_bar()
     print(f"Loading {args.size:,} papers...", file=sys.stderr)
-    engine = SearchEngine.load(args.size, rerank=not args.no_rerank)
+    engine = SearchEngine.load(args.size, rerank=not args.no_rerank, live=True)
     engine.search("warm up", 1)  # the first query is always slow; do not charge it to the user
     if args.query:
         show(*engine.search(" ".join(args.query), args.top), not args.no_rerank, args.full)

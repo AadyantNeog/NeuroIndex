@@ -17,7 +17,7 @@ if __name__ == "__main__":
     parser.add_argument("--size", type=int, default=500_000, choices=(10_000, 100_000, 500_000))
     args = parser.parse_args()
     print(f"Loading {args.size:,} papers...", flush=True)
-    engine = SearchEngine.load(args.size)
+    engine = SearchEngine.load(args.size, live=True)
     engine.search("warm up", 1)
     uvicorn.run(create_app(engine, generate, DoubleChecker()), host="127.0.0.1", port=args.port,
                 log_level="warning")

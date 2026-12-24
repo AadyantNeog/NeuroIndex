@@ -15,7 +15,7 @@ from neuroindex.verify.checker import BASE_MODEL, ClaimChecker, decide
 from neuroindex.verify.claims import LABELS, load_pairs
 
 if __name__ == "__main__":
-    config = yaml.safe_load((ROOT / "configs" / "stage4.yaml").read_text())
+    config = yaml.safe_load((ROOT / "configs" / "stage4_scifact.yaml").read_text())
     pairs, rng, results = load_pairs("dev"), random.Random(13), {}
     cited = {}
     for p in pairs:

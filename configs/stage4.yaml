@@ -1,2 +1,4 @@
-# Chosen on dev claims by scripts/verify_tune.py choose. Do not edit by hand.
-model: verify-plain
+# The claim checker used by scripts/ask.py.
+# verify-cs: SciFact plus computer science sentences (scripts/verify_retrain.py). It replaced
+# verify-plain, which verify_tune.py chose on SciFact alone, after results/verify_fresh.json.
+model: verify-cs

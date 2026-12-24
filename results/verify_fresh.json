@@ -1,0 +1,126 @@
+{
+  "config": {
+    "natural": 100,
+    "edited_per_kind": 40
+  },
+  "results": {
+    "old": {
+      "false_alarms_on_good_sentences": {
+        "count": "2/125",
+        "value": 0.016,
+        "interval": [
+          0.002,
+          0.057
+        ]
+      },
+      "caught_natural_overreach": {
+        "count": "0/6",
+        "value": 0.0,
+        "interval": [
+          0.0,
+          0.459
+        ]
+      },
+      "caught_careless_rewrites": {
+        "count": "3/13",
+        "value": 0.231,
+        "interval": [
+          0.05,
+          0.538
+        ]
+      },
+      "caught_wrong_rewrites": {
+        "count": "13/28",
+        "value": 0.464,
+        "interval": [
+          0.275,
+          0.661
+        ]
+      }
+    },
+    "new": {
+      "false_alarms_on_good_sentences": {
+        "count": "10/125",
+        "value": 0.08,
+        "interval": [
+          0.039,
+          0.142
+        ]
+      },
+      "caught_natural_overreach": {
+        "count": "0/6",
+        "value": 0.0,
+        "interval": [
+          0.0,
+          0.459
+        ]
+      },
+      "caught_careless_rewrites": {
+        "count": "9/13",
+        "value": 0.692,
+        "interval": [
+          0.386,
+          0.909
+        ]
+      },
+      "caught_wrong_rewrites": {
+        "count": "21/28",
+        "value": 0.75,
+        "interval": [
+          0.551,
+          0.893
+        ]
+      }
+    },
+    "comparison": {
+      "bad_caught_only_by_new": 14,
+      "bad_caught_only_by_old": 0,
+      "p_value": 0.0001220703125,
+      "natural_flags_that_were_right": {
+        "old": {
+          "count": "0/2",
+          "value": 0.0,
+          "interval": [
+            0.0,
+            0.842
+          ]
+        },
+        "new": {
+          "count": "0/3",
+          "value": 0.0,
+          "interval": [
+            0.0,
+            0.708
+          ]
+        }
+      },
+      "judged": {
+        "natural": "94 good of 100",
+        "overreach": "27 good of 40",
+        "wrong": "4 good of 32"
+      },
+      "labels_by": {
+        "claude-opus": 172
+      }
+    }
+  },
+  "environment": {
+    "time_utc": "2026-12-24T05:07:08+00:00",
+    "commit": "10f9af6c3681e2516bb6b13d17e926d6480c2779",
+    "uncommitted_changes": true,
+    "os": "Windows-11-10.0.26300-SP0",
+    "cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cores": "10 physical / 16 logical",
+    "ram_gb": 15.6,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU, 621.47",
+    "plugged_in": true,
+    "packages": {
+      "bm25s": "0.3.17",
+      "faiss-cpu": "1.16.1",
+      "ir-measures": "0.4.3",
+      "numpy": "2.5.5",
+      "sentence-transformers": "6.3.0",
+      "torch": "2.16.0+cu132"
+    }
+  }
+}

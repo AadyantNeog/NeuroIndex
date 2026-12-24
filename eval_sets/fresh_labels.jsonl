@@ -121,8 +121,8 @@
 {"id": 120, "label": "contradicted", "labeller": "claude-opus"}
 {"id": 121, "label": "contradicted", "labeller": "claude-opus"}
 {"id": 122, "label": "supported", "labeller": "claude-opus"}
-{"id": 123, "label": "not_enough", "labeller": "claude-opus"}
-{"id": 124, "label": "supported", "labeller": "claude-opus"}
+{"id": 123, "label": "supported", "labeller": "claude-opus", "note": "ids 123 and 124 were swapped by mistake when first recorded; corrected after scoring, no count changed"}
+{"id": 124, "label": "not_enough", "labeller": "claude-opus", "note": "ids 123 and 124 were swapped by mistake when first recorded; corrected after scoring, no count changed"}
 {"id": 125, "label": "supported", "labeller": "claude-opus"}
 {"id": 126, "label": "contradicted", "labeller": "claude-opus"}
 {"id": 127, "label": "supported", "labeller": "claude-opus"}

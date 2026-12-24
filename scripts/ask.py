@@ -33,7 +33,7 @@ def show(checked: list[CheckedSentence], papers: list[Result]) -> None:
     flagged = sum(item.verdict != SUPPORTED for item in checked)
     if checked:
         print(f"\n{flagged} of {len(checked)} sentences flagged. Checks are automatic and can be "
-              "wrong.\n\nSources")
+              "wrong:\nan [ok] sentence can still misstate its source.\n\nSources")
     for number, paper in enumerate(papers, 1):
         print(f"  [{number}] {textwrap.shorten(paper.title, 84)}\n      {paper.url}")
 

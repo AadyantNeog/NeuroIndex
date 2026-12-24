@@ -65,7 +65,7 @@ def choose() -> None:
     found = {name: json.loads((ROOT / "results" / f"verify_dev_{name}.json").read_text())["results"]
              for name in VARIANTS}
     best = max(found, key=lambda name: found[name]["macro_f1_mean"])
-    (ROOT / "configs" / "stage4.yaml").write_text(
+    (ROOT / "configs" / "stage4_scifact.yaml").write_text(
         "# Chosen on dev claims by scripts/verify_tune.py choose. Do not edit by hand.\n"
         + yaml.safe_dump({"model": f"verify-{best}"}))
     print({name: r["macro_f1_mean"] for name, r in found.items()}, "->", best)

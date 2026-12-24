@@ -5,8 +5,8 @@ answers that cite a paper for every sentence, and a checker that flags sentences
 not support. Built stage by stage, with every stage measured.
 
 **Status:** stages 1 (search and evaluation) and 2 (reranker) are built, measured and usable from the
-terminal. Stage 4 (cited answers and claim checking) works end to end, but **the checker is not yet
-reliable on generated answers**: see the results below. Stage 3 (compression) comes later. The arXiv
+terminal. Stage 4 (cited answers and claim checking) works end to end. The checker catches most planted
+mistakes, but **has not yet caught a mistake the answer writer made by itself**: see below. Stage 3 (compression) comes later. The arXiv
 question set and the answer labels were made by AI models, not by hand.
 
 ## Try it
@@ -142,7 +142,7 @@ each sentence.
 | Sentences citing a paper that does not exist | 0 of 277 |
 | Writing time, p50 / p95 | 5.2 / 6.0 s |
 
-**How well does the checker work on these sentences?** 80 of the 277 were judged against the full cited
+**How well did the first checker, trained on SciFact alone, work?** 80 of the 277 were judged against the full cited
 abstracts by Claude Opus, before it saw the checker's verdicts.
 
 | | Count | 95% interval |
@@ -157,6 +157,34 @@ abstracts by Claude Opus, before it saw the checker's verdicts.
   missed often swap one technical term, such as "single-depot" for "multiple-depot".
 - **The overreach is subtle:** a detail added that the abstract does not state, not a reversed finding.
 - The low error rate comes mostly from the writer, which stays close to the abstracts.
+
+### Retraining the checker on computer science
+
+The checker was retrained on SciFact plus about 7,000 examples from 1,493 arXiv papers. Qwen wrote
+faithful sentences and near-copies of them, with one unstated detail added or one key term swapped.
+
+Both checkers were then compared on 172 fresh sentences: 100 from answers to 40 new questions, and 72
+rewritten by Qwen to be careless or wrong. Claude Opus judged all of them, and the labels were
+committed before either checker was run.
+
+| | SciFact only | Retrained (now the default) |
+|---|---|---|
+| Planted mistakes caught | 16 of 41 (39%) | **30 of 41 (73%)** |
+| **The writer's own mistakes caught** | **0 of 6** | **0 of 6** |
+| False alarms on ordinary answer sentences | 2 of 94 (2%) | 3 of 94 (3%) |
+| False alarms on rewrites that were still true | 0 of 31 | 7 of 31 |
+| SciFact dev macro F1 | 0.746 | 0.728 |
+
+- **Retraining worked on what it was trained for.** It caught 14 mistakes the old one missed and lost
+  none (p = 0.0001).
+- **Negative result:** it still catches none of the mistakes the writer makes unprompted. With the first
+  test, that is 0 of 9.
+- **Why:** those mistakes are of another kind. The writer credits a true statement to the wrong thing,
+  such as giving batch normalization a benefit the abstract claims for weight normalization. The
+  training data had added details and swapped terms, but not misattribution.
+- **It misses swapped numbers,** such as exchanging the accuracies for two languages.
+- **A dev score that did not carry over:** on held-out synthetic sentences it caught 91% of added details
+  and 83% of swaps, well above the 73% on fresh ones.
 
 ### Full search time at 500,000 papers
 
@@ -307,6 +335,9 @@ uv run python scripts/verify_shortcut.py           # unrelated abstracts, dev
 uv run python scripts/answer_eval.py generate      # answers, needs Ollama
 uv run python scripts/answer_eval.py label         # judge the sampled sentences yourself
 uv run python scripts/answer_eval.py score
+uv run python -m neuroindex.verify.synthetic --papers 1500   # checker training data, needs Ollama
+uv run python scripts/verify_retrain.py train 13 14
+uv run python scripts/verify_fresh.py generate     # then edit, sheet, score
 uv run python scripts/latency.py 500000            # add --pause 1, --search cpu|cuda|hnsw
 uv run python scripts/hnsw_effect.py 500000
 uv run python scripts/compare_vector_search.py 500000
@@ -346,10 +377,14 @@ HP Victus laptop: Intel i7-13620H, 16 GB RAM, NVIDIA RTX 4060 Laptop (8 GB), Win
   card was full.
 - The reranker's effect on the arXiv corpus itself has not been measured: it brings in papers that
   the arXiv question set has no labels for.
-- The claim checker was trained on biomedical claims written by people, and does not carry over well to
-  sentences a language model writes about computer science.
+- A sentence that `ask.py` marks "[ok]" is not verified. The checker has missed every mistake the
+  writer made by itself so far.
+- The retrained checker became the default after the fresh test, so its scores there are not from a
+  model chosen in advance.
 - It reads one cited paper at a time, so a sentence that combines two papers can be flagged wrongly.
-- Only 80 answer sentences were judged, by an AI model, and only 3 were bad. `answer_eval.py label` lets
+- All answer sentences were judged by one AI model, and only 9 natural mistakes were found in 180. Two
+  labels in the fresh test were recorded under each other's id and corrected after scoring, which
+  changed no count. In the first test, 80 sentences were judged and 3 were bad. `answer_eval.py label` lets
   a person judge the same sentences.
 - The false sentences were written by the same model as the answers, from sentences the checker had
   accepted. Six of 60 were dropped for not being clearly false.

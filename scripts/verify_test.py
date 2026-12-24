@@ -22,7 +22,7 @@ RESULT = ROOT / "results" / "verify_test.json"
 def main() -> None:
     if RESULT.exists():
         sys.exit(f"{RESULT.name} exists. The test claims are read once, so this will not run again.")
-    config = yaml.safe_load((ROOT / "configs" / "stage4.yaml").read_text())
+    config = yaml.safe_load((ROOT / "configs" / "stage4_scifact.yaml").read_text())
     pairs, seen = load_pairs("test", final=True), seen_documents()
     inputs = ([p.claim for p in pairs], [p.title for p in pairs], [p.sentences for p in pairs])
     systems = {}

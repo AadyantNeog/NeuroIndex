@@ -49,6 +49,10 @@ STEPS: list[list[str]] = [
     # The judged sentences, labels and false sentences are in eval_sets/, so they are not redrawn.
     ["scripts/answer_eval.py", "generate"],
     ["scripts/answer_eval.py", "score"],
+    ["-m", "neuroindex.verify.synthetic", "--papers", "1500"],
+    ["scripts/verify_retrain.py", "baseline"],
+    ["scripts/verify_retrain.py", "train", "13", "14"],
+    # Scoring the fresh test needs the saved answers in data/answers, which are not in git.
     ["-m", "pytest", "-q"],
 ]
 # A step is skipped when its output exists, because it refuses to overwrite it.

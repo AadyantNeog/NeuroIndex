@@ -6,12 +6,13 @@ Ask a question about computer science or machine learning. NeuroIndex searches 5
 an answer that cites a paper for every sentence, and flags sentences their sources may not support. It runs
 entirely on one laptop.
 
-**[Watch the 72-second demo](docs/demo.mp4)** (no sound; waiting is sped up where marked)
-
-[![The web demo. A question about batch normalization is answered in five sentences, and one is flagged because its source credits weight normalization instead.](docs/demo.jpg)](docs/demo.mp4)
+![The web demo. A question about batch normalization is answered in five sentences. One is flagged, and opening its source shows that the paper is about weight normalization instead.](docs/demo.gif)
 
 *The answer writer credited batch normalization with a benefit its source claims for weight normalization. The
 checker caught it. This question was picked to show a catch; it misses about a third of real mistakes.*
+
+The [full 72-second video](https://github.com/AadyantNeog/NeuroIndex/raw/main/docs/demo.mp4) (3 MB download, no sound) also
+shows a question it refuses to answer.
 
 ```
 question -> keyword search (BM25) ----\

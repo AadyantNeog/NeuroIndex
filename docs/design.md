@@ -19,7 +19,7 @@ took 57 ms at p95 (the time 95% of searches beat). *HNSW* links each vector to i
 graph. It misses 2.5% of the true top 100 and changes 2% of the final top 10. Evaluation still uses exact search, so no
 score depends on index settings.
 
-**Measured with pauses.** Exact search on the GPU won the back-to-back test at 15 ms. With one second between queries it
+**Measured with pauses.** Back to back, exact search on the GPU took 15 ms and HNSW 13 ms. With one second between queries it
 took 112 ms, because an idle laptop GPU lowers its memory speed. HNSW reads little memory, so it stayed at 24 ms.
 
 ## Reranking

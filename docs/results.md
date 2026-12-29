@@ -1,7 +1,7 @@
 # Results in full
 
 Every experiment, including the ones that did not work. The [README](../README.md) has the summary, and
-[design.md](design.md) explains the choices.
+[design.md](design.md) explains the choices. The [study guide](study-guide.md) teaches the ideas behind them.
 
 ### Does the evaluation setup work?
 
@@ -455,6 +455,8 @@ uv run python scripts/label.py judge 100000        # label by hand at another si
   so the claim verifier must not be tuned on SciFact dev.
 - 147 of 300 SciFact test queries, and all 323 NFCorpus ones, share a relevant document with an
   official training query. Those training queries were left out of reranker training.
+- The 500,000-paper index contains the papers whose generated queries trained the reranker. The 50 arXiv questions
+  are different, but its score there may be slightly flattering. The 10,000-paper sample contains none of them.
 - What HNSW costs is measured as agreement with exact search, not as relevance.
 - LitSearch marks about 1.1 papers per query as relevant (dev split), so ranking another good
   paper first counts as an error. This understates every system.

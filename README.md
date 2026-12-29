@@ -44,7 +44,7 @@ Search takes 25 ms at p95 when queries arrive with pauses, inside the 50 ms targ
 - **A claim checker that scored 0.73 on its benchmark caught none of the real mistakes** in the first test on
   generated answers. Retraining it on planted mistakes barely helped with real ones. Asking the language model to
   list differences before judging did.
-- **Exact GPU search won the usual back-to-back speed test** and took 112 ms for a real user, because an idle
+- **Exact GPU search looked fine in the usual back-to-back speed test**, at 15 ms, and took 112 ms for a real user, because an idle
   laptop GPU slows its memory down.
 - **Two AI judges agreed with each other far more than a person agreed with one of them.** Kappa, where 0 is chance
   and 1 is perfect, was 0.91 and 0.85 between the AI judges, against 0.34 for the person (50 pairs, 95% interval 0.07
@@ -52,7 +52,8 @@ Search takes 25 ms at p95 when queries arrive with pauses, inside the 50 ms targ
   are reported with that doubt, and are not in the table above.
 
 All of it, with intervals and limitations, is in [docs/results.md](docs/results.md). The reasoning behind each
-choice is in [docs/design.md](docs/design.md).
+choice is in [docs/design.md](docs/design.md). New to search or machine learning? The
+[study guide](docs/study-guide.md) explains every idea from the beginning.
 
 ## Try it
 
